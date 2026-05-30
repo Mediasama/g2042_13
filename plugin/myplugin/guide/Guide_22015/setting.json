@@ -1,0 +1,17 @@
+{
+  "next_step": 22016,
+  "params": {
+    "bottomTip": {
+      "timerKey": "GuideBuyInnerWallPaper",
+      "showTime": 5,
+      "tip": "guide_lang_decoration_choose_inner_wallpaper"
+    },
+    "hideChatMain": true
+  },
+  "remark": "装修-引导购买内壁纸",
+  "step": 22015,
+  "step_activate_func": "guideBuyInnerWallPaper",
+  "step_effect": 113,
+  "step_listen_key": "tip",
+  "step_listen_type": "CloseUI"
+}

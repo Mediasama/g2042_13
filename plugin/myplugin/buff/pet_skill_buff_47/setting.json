@@ -1,0 +1,16 @@
+{
+    "moveFactor": 0.1,
+    "removeBuff": [
+        "myplugin/pet_skill_buff_47"
+    ],
+    "sync": "other",
+    "skin": {
+        "body": 2
+    },
+    "gravity": -0.08,
+    "actionMap": {
+        "jump2": "run",
+        "base": "run",
+        "jump_fall": "run"
+    }
+}

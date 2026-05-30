@@ -1,0 +1,35 @@
+{
+  "actorName": "g2042_import_red_livingroom_flower1.actor",
+  "base": "fur_base",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "type": "Cylinder",
+        "radius": 0.35,
+        "height": 0.9,
+        "offset": { "x": 0, "y": 0, "z": 0 },
+        "rotation": { "x": 0, "y": 0, "z": 0 }
+    }
+    ],
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

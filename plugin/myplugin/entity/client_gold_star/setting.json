@@ -1,0 +1,31 @@
+{
+    "base": "myplugin/base_game_goods",
+    "actorName": "g2042_star.actor",
+    "disableShadow": true,
+    "collider": {
+        "type": "Compound",
+        "offset": { "x": 0, "y": -0.2, "z": 0 },
+        "rotation": { "x": 0, "y": 0, "z": 0 },
+        "child": [
+            {
+                "type": "Sphere",
+                "radius": 0.9,
+                "offset": { "x": 0, "y": 0, "z": 0 },
+                "rotation": { "x": 0, "y": 0, "z": 0 }
+            }
+        ]
+    },
+    "enterEntityParams": {
+        "playSound": {
+            "sound": "/sound/g2042_star.mp3",
+            "selfOnly": true,
+            "loop": false,
+            "volume": 0.3,
+            "path": "plugin/myplugin/sound/g2042_star.mp3"
+        },
+        "functionName": "pickStar"
+    },
+    "viewDistance": 500,
+    "brightnessScale": 2,
+    "canClick": true
+}

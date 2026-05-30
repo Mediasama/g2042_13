@@ -1,0 +1,19 @@
+{
+    "base": "hand_item_base",
+    "price": {
+        "gold": 0
+    },
+    "rewardParams": {
+        "reason": "hand_item_1",
+        "reward": [
+            {
+                "subKey": "myplugin/hand_buff_1",
+                "event": "BUY_HAND_ITEM",
+                "type": "Event",
+                "desc": "hand_item_1",
+                "rewardIcon": "set:id5_item.json image:img_0_currency_coins",
+                "rewardName": "pet_egg_03_title"
+            }
+        ]
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "base": "decorate_base",
+    "isStatic": 0,
+    "actorName": "test_party.actor",
+    "collision": true,
+    "collider": {
+        "type": "Compound",
+        "offset": { "x": 0, "y": 0, "z": 0 },
+        "rotation": { "x": 0, "y": 0, "z": 0 },
+        "child": []
+    }
+}

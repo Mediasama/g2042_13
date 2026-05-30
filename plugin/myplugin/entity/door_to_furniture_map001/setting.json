@@ -1,0 +1,32 @@
+{
+  "actorName": "empty.actor",
+  "base": "base_door",
+  "enterEntityParams": {
+    "functionName": "teleportMapPos",
+    "pitch": 90,
+    "map": "map001",
+    "pos": {
+      "x": -140.36,
+      "y": 42.11,
+      "z": 165.22
+    },
+    "yaw": -330.09
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  },
+  "collider": {
+    "type": "Compound",
+    "offset": { "x": 0, "y": 0, "z": 0 },
+    "rotation": { "x": 0, "y": 0, "z": 0 },
+    "child": [
+        {
+            "type": "Box",
+            "extent": { "x": 6, "y": 5, "z": 5 },
+            "offset": { "x": 0, "y": 0, "z": 0 },
+            "rotation": { "x": 0, "y": 0, "z": 0 }
+        }
+    ]
+}
+}

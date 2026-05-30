@@ -1,0 +1,46 @@
+{
+  "actorName": "g2042_space_livingroom_sofa_gold_2.actor",
+  "base": "fur_base",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 1.4,
+          "y": 1.5,
+          "z": 1.6
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      }
+    ],
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

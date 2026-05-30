@@ -1,0 +1,196 @@
+{
+  "outHouse": [
+    {
+      "name": "house",
+      "list": [
+      ]
+    }
+  ],
+  "outDecoration": [
+    {
+      "name": "page1",
+      "normalIcon": "set:g2042_decoretion.json image:chb_0_house_top_1",
+      "selectIcon": "set:g2042_decoretion.json image:chb_0_house_top_2",
+      "list": [
+      ]
+    },
+    {
+      "name": "page2",
+      "normalIcon": "set:g2042_decoretion.json image:chb_0_house_middle_1",
+      "selectIcon": "set:g2042_decoretion.json image:chb_0_house_middle_2",
+      "list": [
+      ]
+    },
+    {
+      "name": "page3",
+      "normalIcon": "set:g2042_decoretion.json image:chb_0_house_door1",
+      "selectIcon": "set:g2042_decoretion.json image:chb_0_house_door2",
+      "list": [
+      ]
+    }
+  ],
+  "innerDecoration": [
+    {
+      "name": "livingroom",
+      "normalIcon": "set:g2042_decoretion.json image:chb_0_livingroom_1",
+      "selectIcon": "set:g2042_decoretion.json image:chb_0_livingroom_2",
+      "list": [
+      ]
+    },
+    {
+      "name": "kitchen",
+      "needRedDot": true,
+      "normalIcon": "set:g2042_decoretion.json image:chb_0_restaurant_1",
+      "selectIcon": "set:g2042_decoretion.json image:chb_0_restaurant_2",
+      "list": [
+      ]
+    },
+    {
+      "name": "bathroom",
+      "normalIcon": "set:g2042_decoretion.json image:chb_0_bathroom_1",
+      "selectIcon": "set:g2042_decoretion.json image:chb_0_bathroom_2",
+      "list": [
+      ]
+    },
+    {
+      "name": "bedroom",
+      "needRedDot": true,
+      "normalIcon": "set:g2042_decoretion.json image:chb_0_bedroom_1",
+      "selectIcon": "set:g2042_decoretion.json image:chb_0_bedroom_2",
+      "list": [
+      ]
+    },
+    {
+      "name": "party",
+      "normalIcon": "set:g2042_decoretion.json image:chb_0_pets_1",
+      "selectIcon": "set:g2042_decoretion.json image:chb_0_pets_2",
+      "list": [
+      ]
+    },
+    {
+      "name": "wall",
+      "normalIcon": "set:g2042_decoretion.json image:chb_0_wallpaper_1",
+      "selectIcon": "set:g2042_decoretion.json image:chb_0_wallpaper_2",
+      "list": [
+      ]
+    },
+    {
+      "name": "ground",
+      "needRedDot": true,
+      "normalIcon": "set:g2042_decoretion.json image:chb_0_floor_1",
+      "selectIcon": "set:g2042_decoretion.json image:chb_0_floor_2",
+      "list": [
+      ]
+    }
+  ],
+  "filterClick": {
+    "ChangeHouse-Back": {
+      "conditions": [
+        [
+          {
+            "compareType": "==",
+            "key": "getIsFinishGuideStep",
+            "type": "func",
+            "value": true,
+            "args": [ 21002 ]
+          },
+          {
+            "compareType": "==",
+            "key": "getIsFinishGuideStep",
+            "type": "func",
+            "value": false,
+            "args": [ 22002 ]
+          }
+        ],
+        [
+          {
+            "compareType": "==",
+            "key": "getIsFinishGuideStep",
+            "type": "func",
+            "value": true,
+            "args": [ 22002 ]
+          },
+          {
+            "compareType": "==",
+            "key": "getIsFinishGuideStep",
+            "type": "func",
+            "value": true,
+            "args": [ 22003 ]
+          }
+        ]
+      ]
+    },
+    "ChangeHouse-SwitchInner": {
+      "conditions": [
+        [
+          {
+            "compareType": "==",
+            "key": "getIsFinishGuideStep",
+            "type": "func",
+            "value": true,
+            "args": [ 22010 ]
+          },
+          {
+            "compareType": "==",
+            "key": "getIsFinishGuideStep",
+            "type": "func",
+            "value": true,
+            "args": [ 22011 ]
+          }
+        ]
+      ]
+    },
+    "ChangeHouse-SwitchOut": {
+      "conditions": [
+        [
+          {
+            "compareType": "==",
+            "key": "getIsFinishGuideStep",
+            "type": "func",
+            "value": true,
+            "args": [ 22010 ]
+          },
+          {
+            "compareType": "==",
+            "key": "getIsFinishGuideStep",
+            "type": "func",
+            "value": true,
+            "args": [ 22011 ]
+          }
+        ]
+      ]
+    },
+    "DecorationEdit-Recycle": {
+      "conditions": [
+        [
+          {
+            "compareType": "==",
+            "key": "getIsFinishGuideStep",
+            "type": "func",
+            "value": true,
+            "args": [ 22010 ]
+          },
+          {
+            "compareType": "==",
+            "key": "getIsFinishGuideStep",
+            "type": "func",
+            "value": true,
+            "args": [ 22003 ]
+          }
+        ]
+      ]
+    },
+    "MoneyItems-ShopBtn": {
+      "conditions": [
+        [
+          {
+            "compareType": "==",
+            "key": "getIsFinishGuide",
+            "type": "func",
+            "value": true
+          }
+        ]
+      ]
+    }
+  }
+}

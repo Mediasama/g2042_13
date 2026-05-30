@@ -1,0 +1,12 @@
+{
+    "type":"Buff",
+    "buffCfg": "myplugin/food_item_pizza_47",
+    "target": "self",
+    "buffTime": 3600,
+    "castAction": "eat",
+    "castActionTime": 20,
+    "pos": "itemSkill",
+    "icon": "set:g2042_operation_button.json image:btn_0_pizza_special",
+    "pushImage" : "set:g2042_operation_button.json image:btn_0_pizza_special",
+    "callBackSelfDefineSkill": "eatOvenPizza"
+}

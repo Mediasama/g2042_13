@@ -1,0 +1,17 @@
+{
+    "avoidBuff": [
+        "myplugin/phone_get"
+    ],
+    "skin": {
+        "gun": "g2042_phone"
+    },
+    "removeBuff": [
+        "myplugin/phone_get",
+        "myplugin/phone_play",
+        "myplugin/phone_put_away"
+    ],
+    "actionMap": {
+        "idle": "g2042_phone_open"
+    },
+    "deadRemove": true
+}

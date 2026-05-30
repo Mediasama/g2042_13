@@ -1,0 +1,57 @@
+{
+  "actorName": "g2042_import_red_bathroom_window.actor",
+  "base": "fur_base",
+  "name": "",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 1.5,
+          "y": 0.3,
+          "z": 3.3
+        },
+        "offset": {
+          "x": 1.8,
+          "y": 0,
+          "z": 0.2
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 1.5,
+          "y": 0.3,
+          "z": 3.3
+        },
+        "offset": {
+          "x": -1.8,
+          "y": 0,
+          "z": 0.2
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 5.8,
+          "y": 0.3,
+          "z": 0.3
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -1.55
+        },
+        "type": "Box"
+      }
+    ],
+    "type": "Compound"
+  },
+  "skin": {
+    "body": 1
+  }
+}

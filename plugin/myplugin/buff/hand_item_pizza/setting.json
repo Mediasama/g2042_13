@@ -1,0 +1,13 @@
+{
+    "removeBuff": [
+        "myplugin/hand_item_pizza_",
+        "myplugin/hand_item_pizza_1",
+        "myplugin/hand_item_pizza_2",
+        "myplugin/hand_item_pizza_3"
+    ],
+    "sound": {
+        "sound": "/sound/g2042_eat.mp3",
+        "loop": false,
+        "volume": 1
+    }
+}

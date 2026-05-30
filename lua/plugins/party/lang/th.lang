@@ -1,0 +1,52 @@
+
+
+language_start:party
+
+ui_party_create_room_name=ปาร์ตี้แสนสุข
+ui_party_create_room_desc=ได้โปรดมาเล่นกับฉัน!
+ui_create_a_party=[ปาร์ตี้]▢FF39F3FF{.}▢FF39F3FF สร้างปาร์ตี้ มาเล่นด้วยกันสิ!
+tip_party_new_egg=[ปาร์ตี้]▢FF39F3FF{.}▢FF39F3FF เปิดแล้ว▢FFFF8400 Lava Egg▢FF39F3FF มารับ▢FFFF8400ของขวัญ▢FF39F3FF!
+ui_party_player_max=ปาร์ตี้จัดเต็ม
+ui_party_over=ปาร์ตี้จบแล้ว
+ui_party_almost_over=ปาร์ตี้จะจบลงในหนึ่งนาที
+ui_party_host=เจ้าของบ้าน
+ui_party_kick=เสือกไสไล่ส่ง
+tip_party_leave_confirm=คุณแน่ใจหรือไม่ว่าต้องการออกจากปาร์ตี้
+tip_party_no_party=มาสร้างปาร์ตี้ของคุณเองกันเถอะ!
+gui_party_map_name=บ่อน้ำพุร้อนญี่ปุ่น
+gui_party_remain_time=เวลาที่เหลือของปาร์ตี้: {.}นาที
+
+ui_create_party_fail_3=การสร้างล้มเหลว ข้อผิดพลาด: {.}
+
+ui_lang_show=ภาษา: {.}
+gui_partying_tip=เข้าร่วมงานเลี้ยงของ <▢FFFFD700{.}▢FFFFFFFF>
+ui_party_main_title2=ปาร์ตี้ยอดนิยม
+ui_party_main_title1=ปาร์ตี้ที่ดีที่สุด
+ui_party_main_title3=ปาร์ตี้เพื่อน
+ui_party_main_title5=หาปาร์ตี้
+ui_party_main_create_party=สร้าง
+ui_party_main_setting_party=ติดตั้ง
+ui_party_main_join_btn=เข้าร่วม
+ui_party_help_title=แนะนำเกม
+ui_party_help_content=1. เข้าร่วมปาร์ตี้และพบเพื่อนใหม่มากขึ้น! \n2. สร้างปาร์ตี้และชวนเพื่อนมาเล่นด้วยกัน! \n3. เปิดปาร์ตี้ไข่สัตว์เลี้ยงจำกัด และแบ่งปันความสุขกับเพื่อน ๆ !
+ui_party_create_title1=สร้างปาร์ตี้
+ui_party_create_title2=ชื่อปาร์ตี้
+ui_party_create_title3=คำอธิบายปาร์ตี้
+ui_party_setting_title=การตั้งค่าปาร์ตี้
+
+gui_give_love_fail=ไลค์ล้มเหลว ไลค์ได้วันละครั้งเท่านั้น!
+ui_inability_give_love=ระดับเกาะของคุณต้องมีระดับ 10 ก่อนที่คุณจะชอบมัน!
+gui_give_love_success=ชอบความสำเร็จ!
+ui_create_party_fail_1=อยู่ในปาร์ตี้ของตัวเองแล้ว
+ui_create_party_fail_2=การสร้างปาร์ตี้ล้มเหลว
+ui_abnormal_exit_1=คุณถูกขอให้ออกจากงานปาร์ตี้! ออกโดยอัตโนมัติใน {.} วินาที
+ui_abnormal_exit_2=ปาร์ตี้จบลงแล้ว กลับบ้านได้แล้ว!
+gui_join_party_fail_1=ปาร์ตี้ถึงขีดจำกัดแล้ว โปรดลองอีกครั้งในภายหลัง!
+gui_join_party_fail_2=เข้าร่วมไม่สำเร็จ ปาร์ตี้จบลงแล้ว!
+gui_join_party_fail_3=เข้าร่วมไม่สำเร็จ
+
+tip_party_master_jump_confirm=หากเจ้าของปาร์ตี้ออกไป ปาร์ตี้ปัจจุบันจะสิ้นสุดก่อนเวลาอันควร
+ui_party_main_back_party=กลับไปปาร์ตี้ของฉัน
+ui_party_over_manual=เจ้าของปาร์ตี้ปิดปาร์ตี้ก่อนเวลา
+
+language_end:party

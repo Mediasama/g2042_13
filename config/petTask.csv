@@ -1,0 +1,14 @@
+task_id	typ	speed	reward_item	reward_coin	reward_exp
+任务ID	类型	消除时间(秒)	奖励item	奖励钱	奖励经验
+100	BASE	10		5	100
+101	hungry	5		5	100
+102	thirsty	3		5	100
+103	dirty	16		5	100
+104	fatigue	24		5	100
+105	bored	1.5		5	100
+106	pizza	5		5	100
+107	fruit	5		5	100
+108	dance	12		5	100
+109	airplane	12		5	100
+110	swing	8		5	100
+111	seesaw	8		5	100

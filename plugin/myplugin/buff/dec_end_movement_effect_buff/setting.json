@@ -1,0 +1,13 @@
+{
+   
+	"actionMap": {
+        "idle": "down",
+        "jump2": "down"
+    },
+	"sound": {
+        "volume": 2,
+        "loop": false,
+        "selfOnly": false,
+        "sound": "down.mp3"
+    }
+}

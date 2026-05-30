@@ -1,0 +1,29 @@
+{
+    "skin": {
+        "body": "1"
+    },
+    "autoMove": true,
+    "entityType": 10,
+    "actorName": "g2042_school_basketball.actor",
+    "collider": {
+        "type": "Compound",
+        "offset": { "x": 0, "y": 0, "z": 0 },
+        "rotation": { "x": 0, "y": 0, "z": 0 },
+        "child": [
+            {
+                "type": "Sphere",
+                "radius": 0.2,
+                "offset": { "x": 0, "y": 0, "z": 0 },
+                "rotation": { "x": 0, "y": 0, "z": 0 }
+            }
+        ]
+    },
+    "viewDistance": 100,
+    "clickProps": [
+        {
+            "func": "handBasketball",
+            "cfg": "myplugin/hand_basketball"
+        }
+    ],
+    "base": "basketball_stands"
+}

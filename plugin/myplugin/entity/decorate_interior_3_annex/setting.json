@@ -1,0 +1,107 @@
+{
+    "base": "decorate_base",
+    "actorName": "decorate_interior_3_annex.actor",
+    "collision": true,
+    "collider": {
+        "type": "Compound",
+        "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "child": [
+            {
+                "type": "Compound",
+                "offset": {
+                    "x": -18.8,
+                    "y": 0,
+                    "z": -28.9
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 180,
+                    "z": 0
+                },
+                "child": [
+                    {
+                        "type": "Box",
+                        "extent": {
+                            "x": 3,
+                            "y": 0.2,
+                            "z": 3
+                        },
+                        "offset": {
+                            "x": -24.8,
+                            "y": 1,
+                            "z": -28.5
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": null,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "Box",
+                        "extent": {
+                            "x": 3,
+                            "y": 0.3,
+                            "z": 13
+                        },
+                        "offset": {
+                            "x": -24.8,
+                            "y": 3.4,
+                            "z": -20.9
+                        },
+                        "rotation": {
+                            "x": -22,
+                            "y": null,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "Box",
+                        "extent": {
+                            "x": 3.24,
+                            "y": 0.3,
+                            "z": 3
+                        },
+                        "offset": {
+                            "x": -21.85,
+                            "y": 0.4,
+                            "z": -28.5
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": null,
+                            "z": -22
+                        }
+                    },
+                    {
+                        "type": "Box",
+                        "extent": {
+                            "x": 12,
+                            "y": 1,
+                            "z": 0.15
+                        },
+                        "offset": {
+                            "x": -17.3,
+                            "y": 6.15,
+                            "z": -14.9
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}

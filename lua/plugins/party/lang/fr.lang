@@ -1,0 +1,52 @@
+
+
+language_start:party
+
+ui_party_create_room_name=Bonne fête
+ui_party_create_room_desc=S'il vous plaît, venez jouer avec moi !
+ui_create_a_party=[Fête]▢FF39F3FF{.}▢FF39F3FF a créé une soirée, venez jouer ensemble !
+tip_party_new_egg=[Fête]▢FF39F3FF{.}▢FF39F3FF ouvreFFFF8400 Lava Egg▢FF39F3FF, venez chercher le up▢FFFF8400cadeau▢FF39F3FF !
+ui_party_player_max=La fête est pleine
+ui_party_over=La fête est finie
+ui_party_almost_over=La fête est finie dans une minute
+ui_party_host=Propriétaire
+ui_party_kick=Expulser
+tip_party_leave_confirm=Êtes-vous sûr de vouloir quitter la fête ?
+tip_party_no_party=Venez créer votre propre fête!
+gui_party_map_name=source chaude japonaise
+gui_party_remain_time=Temps restant pour la fête : {.} min
+
+ui_create_party_fail_3=Échec de la création, erreur : {.}
+
+ui_lang_show=Langue: {.}
+gui_partying_tip=Assister à la fête de <▢FFFFD700{.}▢FFFFFFFF>
+ui_party_main_title2=Fêtes populaires
+ui_party_main_title1=Meilleure fête
+ui_party_main_title3=Fête d'amis
+ui_party_main_title5=Trouver une fête
+ui_party_main_create_party=créer
+ui_party_main_setting_party=Mettre en place
+ui_party_main_join_btn=Rejoindre
+ui_party_help_title=Présentation du jeu
+ui_party_help_content=1. Rejoignez la fête et rencontrez plus de nouveaux amis ! \n2. Créez une fête et invitez des amis à jouer ensemble ! \n3. Ouvrez les œufs d'animaux de compagnie limités et partagez le bonheur avec vos amis !
+ui_party_create_title1=Créer une fête
+ui_party_create_title2=Nom de la fête
+ui_party_create_title3=Description de la fête
+ui_party_setting_title=Paramètres de fête
+
+gui_give_love_fail=Comme raté, vous ne pouvez aimer qu'une fois par jour !
+ui_inability_give_love=Le niveau de votre île doit être le niveau 10 pour que vous puissiez l'aimer !
+gui_give_love_success=Comme le succès !
+ui_create_party_fail_1=Déjà dans ma propre fête
+ui_create_party_fail_2=Échec de la création du groupe
+ui_abnormal_exit_1=On vous a demandé de quitter la fête ! Quitter automatiquement dans {.} secondes
+ui_abnormal_exit_2=La fête est finie et vous êtes de retour chez vous !
+gui_join_party_fail_1=Le groupe a atteint la limite supérieure, veuillez réessayer plus tard !
+gui_join_party_fail_2=Échec de l'inscription, la fête est finie !
+gui_join_party_fail_3=Échec de l'adhésion
+
+tip_party_master_jump_confirm=Si le propriétaire de la fête part, la fête en cours se terminera plus tôt
+ui_party_main_back_party=Retour à ma fête
+ui_party_over_manual=Le propriétaire de la fête a fermé la fête plus tôt
+
+language_end:party

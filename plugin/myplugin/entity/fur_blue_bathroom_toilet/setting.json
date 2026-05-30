@@ -1,0 +1,93 @@
+{
+  "actorName": "g2042_import_blue_bathroom_toilet.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "attachPoints": [
+    {
+      "bone": "s_drsf",
+      "name": "s_toilet",
+      "position": {
+        "x": 0,
+        "y": -0.1,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      }
+    }
+  ],
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "height": 0.75,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0.05
+        },
+        "radius": 0.55,
+        "type": "Cylinder"
+      },
+      {
+        "extent": {
+          "x": 1,
+          "y": 1.65,
+          "z": 0.4
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.4
+        },
+        "type": "Box"
+      },
+      {
+        "height": 0.1,
+        "offset": {
+          "x": 0,
+          "y": 1,
+          "z": -0.3
+        },
+        "rotation": { "x": 90, "y": 0, "z": 0 },
+        "radius": 0.6,
+        "type": "Cylinder"
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "ridePos": [
+    {
+      "attachPoint": "s_toilet",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "g2042_toilet"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "view": true,
+      "yaw": 0
+    }
+  ],
+  "skin": {
+    "body": 1
+  }
+}

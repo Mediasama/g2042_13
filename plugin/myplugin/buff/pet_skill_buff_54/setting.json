@@ -1,0 +1,13 @@
+{
+    "gravity": -0.05,
+    "jumpSpeed": 0.5,
+    "removeBuff": [
+        "myplugin/pet_skill_buff_54",
+        "myplugin/pet_skill_buff_54_start"
+    ],
+    "sync": "other",
+    "skin": {
+        "effect": 1
+    },
+    "actorAlpha": 0.7
+}

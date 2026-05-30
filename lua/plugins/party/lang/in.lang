@@ -1,0 +1,52 @@
+
+
+language_start:party
+
+ui_party_create_room_name=Pesta gembira
+ui_party_create_room_desc=Silakan datang dan bermain dengan saya!
+ui_create_a_party=[Pesta]▢FF39F3FF{.}▢FF39F3FF membuat pesta, datang dan bermain bersama!
+tip_party_new_egg=[Party]▢FF39F3FF{.}▢FF39F3FF dibuka▢FFFF8400 Lava Egg▢FF39F3FF, ayo ambil hadiah▢FFFF8400▢FF39F3FF!
+ui_party_player_max=Pestanya penuh
+ui_party_over=Pesta telah berakhir
+ui_party_almost_over=Pesta selesai dalam satu menit
+ui_party_host=Pemilik rumah
+ui_party_kick=Mengeluarkan
+tip_party_leave_confirm=Apakah Anda yakin ingin meninggalkan pesta?
+tip_party_no_party=Datang dan buat pesta Anda sendiri!
+gui_party_map_name=Pemandian air panas Jepang
+gui_party_remain_time=Sisa waktu pesta: {.}mnt
+
+ui_create_party_fail_3=Pembuatan gagal, kesalahan: {.}
+
+ui_lang_show=Bahasa: {.}
+gui_partying_tip=Menghadiri pesta <▢FFFFD700{.}▢FFFFFFFF>
+ui_party_main_title2=Pesta populer
+ui_party_main_title1=Pesta terbaik
+ui_party_main_title3=Pesta teman
+ui_party_main_title5=Temukan pesta
+ui_party_main_create_party=membuat
+ui_party_main_setting_party=Mendirikan
+ui_party_main_join_btn=Ikuti
+ui_party_help_title=Pengenalan permainan
+ui_party_help_content=1. Bergabunglah dengan pesta dan temui lebih banyak teman baru! \n2. Buat pesta dan undang teman untuk bermain bersama! \n3. Buka telur peliharaan terbatas pesta dan bagikan kebahagiaan dengan teman-teman!
+ui_party_create_title1=Buat pesta
+ui_party_create_title2=Nama pesta
+ui_party_create_title3=Deskripsi pesta
+ui_party_setting_title=Pengaturan pesta
+
+gui_give_love_fail=Seperti gagal, Anda hanya bisa menyukai sekali sehari!
+ui_inability_give_love=Level pulau Anda harus level 10 sebelum Anda bisa menyukainya!
+gui_give_love_success=Seperti sukses!
+ui_create_party_fail_1=Sudah di pesta saya sendiri
+ui_create_party_fail_2=Pembuatan pesta gagal
+ui_abnormal_exit_1=Anda diminta untuk meninggalkan pesta! Keluar secara otomatis dalam {.} detik
+ui_abnormal_exit_2=Pesta selesai dan Anda kembali ke rumah Anda!
+gui_join_party_fail_1=Pesta telah mencapai batas atas, silakan coba nanti!
+gui_join_party_fail_2=Gagal bergabung, pesta selesai!
+gui_join_party_fail_3=Gagal bergabung
+
+tip_party_master_jump_confirm=Jika pemilik party pergi, party saat ini akan berakhir lebih awal
+ui_party_main_back_party=Kembali ke pestaku
+ui_party_over_manual=Pemilik pesta menutup pesta lebih awal
+
+language_end:party

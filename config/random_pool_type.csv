@@ -1,0 +1,48 @@
+n_id	s_poolType	n_count	n_weight	s_subKey	n_repeatable
+序号	奖池类型	已经抽奖次数	权重	次级参数	可重复  1
+1	egg_animal_0	0	1000	egg_animal_0_1	
+2	egg_animal_0	1	1000	egg_animal_0_2	
+3	egg_animal_1	0	1000	egg_animal_1_1	
+4	egg_animal_1	1	98	egg_animal_1_2	
+5	egg_animal_1	1	2	egg_animal_1_orange	1
+6	egg_animal_2	0	1000	egg_animal_2_1	
+7	egg_animal_2	1	97	egg_animal_2_2	
+8	egg_animal_2	1	3	egg_animal_2_orange	1
+9	egg_animal_3	0	1000	egg_animal_3_1	
+10	egg_animal_3	1	97	egg_animal_3_2	
+11	egg_animal_3	1	3	egg_animal_3_orange	1
+12	egg_myth	0	1000	egg_myth_orange	
+13	egg_myth	1	1000	egg_myth_orange	
+14	egg_myth	3	1000	egg_myth_orange	
+15	egg_myth	6	1000	egg_myth_orange	
+16	egg_myth	9	1000	egg_myth_orange	
+17	egg_lava	0	1000	egg_lava_all	
+18	egg_lava	1	1000	egg_lava_all	
+19	egg_lava	3	1000	egg_lava_all	
+20	egg_lava	6	1000	egg_lava_all	
+21	egg_cheap	0	1000	egg_cheap_all	
+22	egg_cheap	1	1000	egg_cheap_all	
+23	egg_cheap	3	1000	egg_cheap_all	
+24	egg_cheap	5	1000	egg_cheap_all	
+25	egg_cheap	8	1000	egg_cheap_all	
+26	egg_cheap	11	1000	egg_cheap_all	
+27	egg_cheap_1	0	1000	egg_cheap_1_all	
+28	egg_cheap_1	1	1000	egg_cheap_1_all	
+29	egg_cheap_1	2	1000	egg_cheap_1_orange	
+30	egg_ice	0	1000	egg_ice_all	
+31	egg_ice	1	1000	egg_ice_all	
+32	egg_ice	3	1000	egg_ice_all	
+33	egg_cheap_ice	0	1000	egg_cheap_ice_all	
+34	egg_cheap_ice	1	1000	egg_cheap_ice_all	
+35	egg_cheap_ice	3	1000	egg_cheap_ice_all	
+36	egg_cheap_ice	5	1000	egg_cheap_ice_all	
+37	egg_cheap_ice	8	1000	egg_cheap_ice_all	
+38	egg_cheap_ice	11	1000	egg_cheap_ice_all	
+39	egg_cheap_machine	0	1000	egg_cheap_machine_all	
+40	egg_cheap_machine	1	1000	egg_cheap_machine_all	
+41	egg_cheap_machine	3	1000	egg_cheap_machine_all	
+42	egg_cheap_machine	5	1000	egg_cheap_machine_all	
+43	egg_cheap_machine	8	1000	egg_cheap_machine_all	
+44	egg_cheap_machine	11	1000	egg_cheap_machine_all	
+45	fragment_furniture	0	1000	fragment_furniture_all	
+46	fragment_furniture	1	98	fragment_furniture_all	

@@ -1,0 +1,161 @@
+{
+  "actorName": "g2042_build_chair.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "viewDistance": 100,
+  "attachPoints": [
+    {
+      "bone": "s_yizi_l",
+      "name": "s_yizi_l",
+      "position": {
+        "x": 0,
+        "y": 0.1,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      }
+    },
+    {
+      "bone": "s_yizi_r",
+      "name": "s_yizi_r",
+      "position": {
+        "x": 0,
+        "y": 0.1,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      }
+    }
+  ],
+  "base": "fur_base_outline",
+  "boundingVolume": {
+    "params": [
+      {
+        "params": [
+          -1.1,
+          0,
+          -0.7,
+          1.1,
+          1,
+          0.5
+        ],
+        "type": "VerticalBox"
+      }
+    ],
+    "type": "Composite"
+  },
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 2.1,
+          "y": 0.45,
+          "z": 0.65
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 2.05,
+          "y": 1.15,
+          "z": 0.3
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.3
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      }
+    ],
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "type": "Compound"
+  },
+  "name": "",
+  "ridePos": [
+    {
+      "attachPoint": "s_yizi_l",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rideAction": {
+        "idle": "sit2"
+      },
+      "view": false,
+      "yaw": 90
+    },
+    {
+      "attachPoint": "s_yizi_r",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rideAction": {
+        "idle": "sit2"
+      },
+      "view": false,
+      "yaw": 0
+    }
+  ],
+  "skin": {
+    "body": 1
+  }
+}

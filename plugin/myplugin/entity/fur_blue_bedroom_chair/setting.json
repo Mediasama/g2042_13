@@ -1,0 +1,111 @@
+{
+  "actorName": "g2042_import_blue_bedroom_chair.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "attachPoints": [
+    {
+      "bone": "s_drsf",
+      "name": "s_drsf",
+      "position": {
+        "x": -0.3,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      }
+    }
+  ],
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 1.2,
+          "y": 0.9,
+          "z": 1.1
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0.1
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 1.2,
+          "y": 2.65,
+          "z": 0.4
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.6
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 0.3,
+          "y": 0.7,
+          "z": 0.8
+        },
+        "offset": {
+          "x": 0.7,
+          "y": 0.65,
+          "z": 0.3
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 0.3,
+          "y": 0.7,
+          "z": 0.8
+        },
+        "offset": {
+          "x": -0.7,
+          "y": 0.65,
+          "z": 0.3
+        },
+        "type": "Box"
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "ridePos": [
+    {
+      "attachPoint": "s_drsf",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "view": true,
+      "yaw": 0
+    }
+  ],
+  "skin": {
+    "body": 1
+  }
+}

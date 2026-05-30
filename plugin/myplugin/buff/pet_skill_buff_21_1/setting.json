@@ -1,0 +1,15 @@
+{
+    "removeBuff": [
+        "myplugin/pet_skill_buff_21_1"
+    ],
+    "skin": {
+        "body": 2
+    },
+    "gravity": -0.08,
+    "actionMap": {
+        "jump2": "run",
+        "base": "run",
+        "jump_fall": "run"
+
+    }
+}

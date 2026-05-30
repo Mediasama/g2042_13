@@ -1,0 +1,22 @@
+{
+    "base": "party_random_reward_base",
+    "rewardParams": {
+        "reason": "PARTY_EGG_RANDOM_REWARD_FURNITURE",
+        "reward": [
+            {
+                "subKey": "myplugin/fur_ice_livingroom_table",
+                "event": "ADD_NEW_FUR",
+                "type": "Event"
+            }
+        ]
+    },
+    "obtainRewardDialog_rewardList": [
+        {
+            "actorName": "g2042_ice_livingroom_table.actor"
+        }
+    ],
+    "pickType": "OTHER_ITEMS",
+    "uiParams": {
+        "successOpenUI": "obtainRewardDialog"
+    }
+}

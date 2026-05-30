@@ -1,0 +1,94 @@
+{
+  "actorName": "g2042_space_livingroom_lamp.actor",
+  "base": "fur_base",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "type": "Cylinder",
+        "radius": 0.45,
+        "height": 0.1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "type": "Cylinder",
+        "radius": 0.2,
+        "height": 0.4,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "type": "Cylinder",
+        "radius": 0.1,
+        "height": 3,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "type": "Cylinder",
+        "radius": 0.6,
+        "height": 0.1,
+        "offset": {
+          "x": 0,
+          "y": 2.45,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 10
+        }
+      },
+      {
+          "type": "Sphere",
+          "radius": 0.7,
+          "offset": { "x": 0, "y": 2.7, "z": 0 },
+          "rotation": { "x": 0, "y": 0, "z": 0 }
+      }
+    ],
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

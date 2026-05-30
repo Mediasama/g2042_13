@@ -1,0 +1,194 @@
+{
+    "frames": {
+        "img_0_time_icon": {
+            "frame": {
+                "x": 1,
+                "y": 1,
+                "w": 23,
+                "h": 23
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 23,
+                "h": 23
+            },
+            "sourceSize": {
+                "w": 23,
+                "h": 23
+            }
+        },
+        "img_9_bottom_blue": {
+            "frame": {
+                "x": 25,
+                "y": 1,
+                "w": 64,
+                "h": 56
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 64,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 64,
+                "h": 56
+            }
+        },
+        "img_9_bottom_gold": {
+            "frame": {
+                "x": 90,
+                "y": 1,
+                "w": 32,
+                "h": 32
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 32,
+                "h": 32
+            },
+            "sourceSize": {
+                "w": 32,
+                "h": 32
+            }
+        },
+        "img_9_bottom_green": {
+            "frame": {
+                "x": 25,
+                "y": 1,
+                "w": 64,
+                "h": 56
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 64,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 64,
+                "h": 56
+            }
+        },
+        "img_9_bottom_in": {
+            "frame": {
+                "x": 123,
+                "y": 1,
+                "w": 128,
+                "h": 100
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 128,
+                "h": 100
+            },
+            "sourceSize": {
+                "w": 128,
+                "h": 100
+            }
+        },
+        "img_9_bottom_orange": {
+            "frame": {
+                "x": 25,
+                "y": 1,
+                "w": 64,
+                "h": 56
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 64,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 64,
+                "h": 56
+            }
+        },
+        "img_9_bottom_outer": {
+            "frame": {
+                "x": 1,
+                "y": 102,
+                "w": 212,
+                "h": 150
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 212,
+                "h": 150
+            },
+            "sourceSize": {
+                "w": 212,
+                "h": 150
+            }
+        },
+        "img_9_bottom_purple": {
+            "frame": {
+                "x": 25,
+                "y": 1,
+                "w": 64,
+                "h": 56
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 64,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 64,
+                "h": 56
+            }
+        },
+        "img_9_bottom_red": {
+            "frame": {
+                "x": 25,
+                "y": 1,
+                "w": 64,
+                "h": 56
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 64,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 64,
+                "h": 56
+            }
+        },
+        "img_9_bottom_white": {
+            "frame": {
+                "x": 25,
+                "y": 1,
+                "w": 64,
+                "h": 56
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 64,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 64,
+                "h": 56
+            }
+        }
+    },
+    "meta": {
+        "image": "g2042_probability_card.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 252,
+            "h": 253
+        },
+        "scale": "1",
+        "type": "frame"
+    }
+}

@@ -1,0 +1,46 @@
+{
+  "base": "fur_base_outline",
+  "collision": false,
+  "viewDistance": 300,
+  "actorName": "g2042_party_tveffect.actor",
+    "clickProps": [
+        {
+            "func": "decorationEdit"
+        },
+        {
+          "func": "click_switch"
+        }
+    ],
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Box",
+        "extent": {
+          "x": 11,
+          "y": 5.2,
+          "z": 0.1
+        },
+        "offset": {
+          "x": 0,
+          "y": -2.6,
+          "z": 0
+        }
+      }
+    ]
+  },
+  "tvBuffList": [
+    "myplugin/tv_buff_2",
+    "myplugin/tv_buff_1"
+  ]
+}

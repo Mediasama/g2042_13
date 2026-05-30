@@ -1,0 +1,205 @@
+{
+  "base": "decorate_base",
+  "isStatic": 0,
+  "actorName": "g2042_build_school.actor",
+  "collision": true,
+  "centerBtns": [
+    {
+      "text": "",
+      "image": "set:g2042_common.json image:btn_0_shop",
+      "shopCfg": "myplugin/hand_text_1",
+      "imageSize": {
+        "width": "120",
+        "height": "120"
+      },
+      "widgetFileName": "widget_button_image_center",
+      "enableTextBorder": true
+    }
+  ],
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": -98,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Cylinder",
+        "radius": 1.7,
+        "height": 15,
+        "offset": {
+          "x": 0.8,
+          "y": 0,
+          "z": -7
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "type": "Cylinder",
+        "radius": 1.7,
+        "height": 15,
+        "offset": {
+          "x": -3.7,
+          "y": 0,
+          "z": -6.6
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 5.8,
+          "y": 15,
+          "z": 15
+        },
+        "offset": {
+          "x": -0.7,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 8,
+          "z": 0
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 4,
+          "y": 15,
+          "z": 3
+        },
+        "offset": {
+          "x": -1.5,
+          "y": 0,
+          "z": -7.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 8,
+          "z": 0
+        }
+      },
+      {
+        "type": "Compound",
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 8,
+          "z": 0
+        },
+        "child": [
+          {
+            "type": "Box",
+            "extent": {
+              "x": 4,
+              "y": 0.5,
+              "z": 3.8
+            },
+            "offset": {
+              "x": 2.5,
+              "y": 4.1,
+              "z": 0.8
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          },
+          {
+            "type": "Box",
+            "extent": {
+              "x": 4,
+              "y": 0.5,
+              "z": 3
+            },
+            "offset": {
+              "x": 2.5,
+              "y": 3,
+              "z": 2.9
+            },
+            "rotation": {
+              "x": 60,
+              "y": 0,
+              "z": 0
+            }
+          },
+          {
+            "type": "Box",
+            "extent": {
+              "x": 4,
+              "y": 0.5,
+              "z": 3
+            },
+            "offset": {
+              "x": 2.5,
+              "y": 0.5,
+              "z": -2
+            },
+            "rotation": {
+              "x": 70,
+              "y": 0,
+              "z": 0
+            }
+          },
+          {
+            "type": "Box",
+            "extent": {
+              "x": 4,
+              "y": 0.5,
+              "z": 3
+            },
+            "offset": {
+              "x": 2.5,
+              "y": 3.2,
+              "z": -1.8
+            },
+            "rotation": {
+              "x": 120,
+              "y": 0,
+              "z": 0
+            }
+          },
+          {
+            "type": "Box",
+            "extent": {
+              "x": 4,
+              "y": 0.5,
+              "z": 3
+            },
+            "offset": {
+              "x": 2.5,
+              "y": 0.7,
+              "z": 3.1
+            },
+            "rotation": {
+              "x": 110,
+              "y": 0,
+              "z": 0
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+
+  "removeBuff": [
+    "myplugin/game_none",
+    "myplugin/game_meituan",
+    "myplugin/game_fruit",
+    "myplugin/game_parkour"
+  ]
+}

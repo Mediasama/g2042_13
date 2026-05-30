@@ -1,0 +1,80 @@
+key	func	type	ch_name	description
+上报key	函数名	数据类型(int、string、bool)	中文名	描述
+coins_num	getCurCoinsNum	int	金币数量	玩家当前时刻拥有的金币数量
+gcube_num	getCurGCubeNum	int	金魔方数量	玩家当前时刻拥有的金魔方数量
+pets_num	getCurPetsNum	int	宠物数量	玩家当前时刻拥有宠物数量
+furnitures_numPut	getCurFurniturePutNum	int	放置家具数量	玩家当前时刻当前房子放置家具数量
+furnitures_num	getCurFurnitureNum	int	家具数量	玩家当前时刻拥有家具数量（放置的家具也计算）
+houses_num	getCurHousesNum	int	房屋数量	玩家当前时刻拥有房屋数量
+likes_num	getCurLikesNum	int	被点赞数量	玩家当前时刻拥有被点赞数量
+friends_num	getCurFriendsNum	int	好友数量	玩家当前时刻拥有好友数量
+area	getArea	string	玩家所在区域	玩家当前时刻所在的地图区域（区域需要定制，支持细化区域）
+time	getCurPlayTimeLength	int	游戏时长	玩家此次登陆到此刻在游戏内的总时长（单位：秒）
+areaTime_myhouse	getMyHouseStayTime	int	自己家里的时间	玩家此次登陆到此刻在自己家停留的总时长（单位：秒）
+areaTime_friendshouse	getFriendHouseStayTime	int	好友家里的时间	如上
+areaTime_otherhouse	getOtherHouseStayTime	int	别人家的时间	如上
+areaTime_business	getBusinessStayTime	int	商业区域的时间	如上
+areaTime_resident	getResidentStayTime	int	居住区域的时间	如上
+areaTime_petshop	getPetShopStayTime	int	宠物店的时间	如上
+uiTime_coinBuy	getUICoinBuyStayTime	int	金币购买界面的时间	玩家此次登陆到此刻在金币购买界面停留的总时长（单位：秒）
+uiTime_gcubeBuy		int	金魔方购买界面的时间	如上
+uiTime_phone	getUIPhoneStayTime	int	手机界面的时间	如上
+uiTime_shop		int	商店界面的时间	如上
+uiTime_chat	getUIChatStayTime	int	聊天界面的时间	如上
+uiTime_dance	getUIDanceStayTime	int	跳舞界面的时间	如上
+uiTime_furniture	getUIFurnitureStayTime	int	装修界面的时间	如上
+uiTime_house	getUIHouseStayTime	int	房子更换界面的时间	如上
+uiTime_eggBuy	getUIEggBuyStayTime	int	宠物蛋购买界面的时间	如上
+uiTime_egg	getUIEggStayTime	int	孵蛋界面的时间	如上
+uiTime_petBook	getUIPetBookStayTime	int	宠物图鉴的时间	如上
+uiTime_pet	getUIPetStayTime	int	宠物界面的时间	如上
+uiTime_party		int	派对界面的时间	如上
+uiTime_friend	getUIFriendStayTime	int	好友界面的时间	如上
+uiID	getUiReportName	string	界面ID	玩家此次事件打开的界面ID（只统计部分界面）
+playTime	getCurPlayTimeLength	int	游戏时长	玩家此次登陆到此刻在游戏内的总时长（单位：秒）
+uiTime	getUiOpenLength	int	界面停留时长	玩家此次登陆到此刻界面停留的总时长（单位：秒）
+taskID	getCurBuiltinGameType	string	任务ID	目标任务的自定义的ID
+pet_ID	getCurPetId	string	宠物ID	目标宠物的配置表中的ID
+petLv	getCurPetLv	int	宠物等级	目标宠物的当前等级
+pet_interID	getCurInteraction	string	宠物交互ID	当前跟宠物交互的自定义ID
+pet_eggID	getCurPetEggBoxName	string	宠物蛋ID	目标宠物蛋的entityID
+bornTime	getPetEggBornTime	int	孵化时间	玩家此次任务从接取到完成的总时长（单位：秒）
+petUpgradeTime	getPetUpgradeTime	int	升级时间	玩家距离上一次升级的总时长（单位：秒）
+isVip	getIsVip	string	是否为VIP	玩家当前是否为VIP
+turntable_gotNum	getTurntableGotNum	int	转盘已获得奖励数量	当前转盘已获得奖励数
+turntable_ID		int	转盘奖励ID	当前对应的转盘奖励ID
+shop_ID		int	商城商品ID	目标商城商品ID
+gameType		int	任务ID	目标任务的自定义的ID
+guide_ID		int	引导步骤ID	新手引导步骤ID
+amount		int	数量	
+reward_name		string		
+reward_type		string		
+reward_subKey		string		
+money_type		string	货币类型	消耗的货币类型
+shop_name		string	商品名字	玩家购买商品的名字
+advert_trigger		string	推荐商品广告ID	目标推荐商品广告ID
+shop_type		int	商城内左边页签的ID	shop表内的页签组
+tradingId		int	交易id	
+tradingConsume		table	交易失去内容	
+tradingGain		table	交易获得内容	
+petId		int	交易宠物id	
+petCfgName		string	交易宠物cfg	
+petLevel		int	交易宠物Level	
+petName		string	交易宠物name	
+targetUserId		int	交易对象id	
+bonus_type		int	彩蛋类型 1普通 2高级	彩蛋类型 1普通 2高级
+bonus_scene_id		int	彩蛋id	彩蛋id
+bonus_game_cnt		int	该批次彩蛋领取个数	该批次彩蛋领取个数
+bonus_batch		int	彩蛋批次	彩蛋批次
+game_time		int	游戏时长	游戏时长
+match_id		string	刷新类型	刷新类型
+entrance	int	录像-设置界面内进入录像模式按钮		
+filter	int	录像-特效按钮		
+hideUI	int	录像-隐藏UI		
+hideSetting	int	录像-展开隐藏设置		
+pull	int	录像-收起菜单		
+push	int	录像-展开菜单		
+exit	int	录像-退出录像模式		
+stayVideoTime	int	录像-在录像模式中停留的事件（秒）		
+videoSelectId	string	录像-滤镜/天气/特效的序号		
+videoRecordTime	int	录像-开始录制到结束录制经过的时间(秒)		

@@ -1,0 +1,50 @@
+{
+  "actorName": "g2042_ice_kitchen_oven.actor",
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "buyItem",
+      "shopCfg": "myplugin/hand_food_1"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 1.5,
+          "y": 0.9,
+          "z": 1.2
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      }
+    ],
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "attachPoints": [
+    {
+      "alignWorldYAxis": false,
+      "bone": "s_safa_1",
+      "matchActorOrientation": false,
+      "name": "s_safa_1",
+      "position": {
+        "x": 0.5,
+        "y": -0.45,
+        "z": 0.1
+      },
+      "propagateScaling": false,
+      "rotation": {
+        "x": 0,
+        "y": 270,
+        "z": 0
+      },
+      "scale": 1
+    },
+    {
+      "alignWorldYAxis": false,
+      "bone": "s_safa_2",
+      "matchActorOrientation": false,
+      "name": "s_safa_2",
+      "position": {
+        "x": 0.5,
+        "y": -0.45,
+        "z": 0.1
+      },
+      "propagateScaling": false,
+      "rotation": {
+        "x": 0,
+        "y": 270,
+        "z": 0
+      },
+      "scale": 1
+    }
+  ],
+  "autoRotateColliderBox": true,
+  "brightnessScale": 1.3,
+  "canClick": true,
+  "checkBlockCollision": false,
+  "checkBlockTouchEvent": false,
+  "checkEnterEvent": false,
+  "checkEnterEventOnClient": false,
+  "checkEnterEventOnServer": false,
+  "checkEntityTouchEvent": false,
+  "checkTouchEvent": false,
+  "collision": true,
+  "collisionGroup": 4,
+  "collisionMask": 7,
+  "disableCheckTouch": true,
+  "disableShadow": true,
+  "entityType": 2,
+  "lockRotateBodyPitch": 0,
+  "lockRotateBodyRoll": 0,
+  "lockRotateBodyYaw": 0,
+  "name": "",
+  "ridePos": [
+    {
+      "attachPoint": "s_safa_1",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rideAction": {
+        "idle": "idle"
+      },
+      "view": false,
+      "yaw": 0
+    },
+    {
+      "attachPoint": "s_safa_2",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rideAction": {
+        "idle": "idle"
+      },
+      "view": false,
+      "yaw": 0
+    }
+  ],
+  "rotateFree": true,
+  "rotateNearBoxAngle": false,
+  "rotationYawModlus": 45,
+  "stopChangeYaw": 1,
+  "useAxisRotation": 1,
+  "useStaticCollider": true
+}

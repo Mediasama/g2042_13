@@ -1,0 +1,12 @@
+{
+  "skin": {
+    "custom_hand": "g2042_water_3"
+  },
+  "skill": "myplugin/user_hand_fridge_drink_1",
+  "actionMap": {
+    "sprint": "g2020_balloon_run",
+    "run": "g2020_balloon_walk",
+    "idle": "g2020_balloon_idle",
+    "jump2": "g2042_balloon_jump"
+  }
+}

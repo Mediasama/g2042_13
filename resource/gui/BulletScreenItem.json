@@ -1,0 +1,34 @@
+{
+    "Dialog": {
+        "Window": {
+            "Type": "StaticText",
+            "Name": "BulletScreenItem",
+            "Property": [
+                {
+                    "Name": "Touchable",
+                    "Value": "false"
+                },
+                {
+                    "Name": "Area",
+                    "Value": "{{0,50},{0,50},{0,100},{0,100}}"
+                },
+                {
+                    "Name": "Text",
+                    "Value": "123"
+                },
+                {
+                    "Name": "Font",
+                    "Value": "HT20"
+                },
+                {
+                    "Name": "TextVertAlignment",
+                    "Value": "Centre"
+                },
+                {
+                    "Name": "TextBorder",
+                    "Value": "true"
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,255 @@
+{
+    "base": "decorate_base",
+    "isStatic": 0,
+    "actorName": "g2042_build_pet.actor",
+    "collision": true,
+    "centerBtns": [
+        {
+            "text": "",
+            "image": "set:g2042_common.json image:btn_0_shop",
+            "shopCfg": "myplugin/hand_text_1",
+            "imageSize": {
+                "width": "120",
+                "height": "120"
+            },
+            "widgetFileName": "widget_button_image_center",
+            "enableTextBorder": true
+        }
+    ],
+    "passiveBuffs": [
+        {
+            "name": "myplugin/sound_public_pet1_buff"
+        }
+    ],
+    "collider": {
+        "type": "Compound",
+        "offset": {
+            "x": 0,
+            "y": -12.5,
+            "z": 0
+        },
+        "rotation": {
+            "x": 0,
+            "y": -30,
+            "z": 0
+        },
+        "child": [
+            {
+                "type": "Cylinder",
+                "radius": 8.5,
+                "height": 1,
+                "offset": {
+                    "x": 0,
+                    "y": 15,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Cylinder",
+                "radius": 5.5,
+                "height": 1.5,
+                "offset": {
+                    "x": 0,
+                    "y": 16,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Cylinder",
+                "radius": 3.5,
+                "height": 2.5,
+                "offset": {
+                    "x": 0,
+                    "y": 17.5,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Cylinder",
+                "radius": 1,
+                "height": 2.5,
+                "offset": {
+                    "x": 0,
+                    "y": 20,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Cylinder",
+                "radius": 1.6,
+                "height": 3,
+                "offset": {
+                    "x": -0.35,
+                    "y": 22.5,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Cylinder",
+                "radius": 1.6,
+                "height": 3,
+                "offset": {
+                    "x": -0.35,
+                    "y": 22.5,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Box",
+                "extent": {
+                    "x": 6,
+                    "y": 2,
+                    "z": 2
+                },
+                "offset": {
+                    "x": 0,
+                    "y": 22,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 35,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Box",
+                "extent": {
+                    "x": 6,
+                    "y": 0.3,
+                    "z": 1.5
+                },
+                "offset": {
+                    "x": 0.5,
+                    "y": 22,
+                    "z": -0.1
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 125,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Box",
+                "extent": {
+                    "x": 5,
+                    "y": 5.5,
+                    "z": 0.7
+                },
+                "offset": {
+                    "x": -7,
+                    "y": 21.5,
+                    "z": -2.7
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 50,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Box",
+                "extent": {
+                    "x": 6,
+                    "y": 5.5,
+                    "z": 0.7
+                },
+                "offset": {
+                    "x": -3,
+                    "y": 21.5,
+                    "z": -6
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 30,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Box",
+                "extent": {
+                    "x": 5,
+                    "y": 5.5,
+                    "z": 0.7
+                },
+                "offset": {
+                    "x": 1,
+                    "y": 21.5,
+                    "z": -6.8
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Box",
+                "extent": {
+                    "x": 5,
+                    "y": 5.5,
+                    "z": 0.7
+                },
+                "offset": {
+                    "x": 6,
+                    "y": 21.5,
+                    "z": -3.8
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": -60,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Box",
+                "extent": {
+                    "x": 3,
+                    "y": 5.5,
+                    "z": 0.7
+                },
+                "offset": {
+                    "x": 3.5,
+                    "y": 21.5,
+                    "z": -6
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": -40,
+                    "z": 0
+                }
+            }
+        ]
+    }
+}

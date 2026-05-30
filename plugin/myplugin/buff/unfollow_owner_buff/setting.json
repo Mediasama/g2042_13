@@ -1,0 +1,8 @@
+{
+    "gravity": -100,
+    "moveSpeed": -99,
+    "unfollowOwner": true,
+    "avoidBuff": [
+        "myplugin/unfollow_owner_buff"
+    ]
+}

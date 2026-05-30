@@ -1,0 +1,27 @@
+n_id	s_rewardType	s_rewardEvent	s_rewardSubKey	s_keyName	s_rewardName	s_rewardIcon	s_rewardDescribe	n_countType	n_rewardCount
+序号	物品类型（宠物，家具填Event，金币填Coin）	事件类型（宠物ADD_NEW_PET家具ADD_NEW_PET）	event对应的子信息(宠物填Id，家具填配置myplugin/xxx)	物品的key（金币填gold，家具填家具名，特权约定一个名字）	物品名字（多语言用于UI显示）	物品图标	物品描述	数量类型 （1.数量 2.时间）	物品数量（表示时间的单位：秒   1天=86400）
+1	Coin			gold		set:g2042_common.json image:img_0_gold		1	100
+2	Shop		myplugin/pet_egg_animal_1			set:g2042_pet_egg.json image:g2042_pet_egg_1		1	1
+3	Coin			star		set:g2042_star.json image:img_0_star_pbar		1	10
+4	Coin			gold		set:g2042_common.json image:img_0_gold		1	100
+5	Privilege			privilege_gold		set:g2042_turntable.json image:img_0_vip		2	86400
+6	Coin					set:g2042_common.json image:img_0_gold		1	200
+7	Shop		myplugin/pet_egg_animal_2			set:g2042_pet_egg.json image:g2042_pet_egg_2		1	1
+8	Coin			star		set:g2042_star.json image:img_0_star_pbar		1	15
+9	Coin			gold		set:g2042_common.json image:img_0_gold		1	200
+10	Privilege			g2042_interior_wall_184.tga		set:g2042_wallpaper.json image:g2042_interior_wall_184		2	-1
+11	Coin			gold		set:g2042_common.json image:img_0_gold		1	300
+12	Shop		myplugin/pet_egg_animal_2			set:g2042_pet_egg.json image:g2042_pet_egg_2		1	1
+13	Coin			star		set:g2042_star.json image:img_0_star_pbar		1	20
+14	Coin			gold		set:g2042_common.json image:img_0_gold		1	300
+15	Event	ADD_NEW_FUR	myplugin/fur_ice_livingroom_carpet			set:g2042_furniture.json image:g2042_snow_livingroom_carpet		1	1
+16	Coin			gold		set:g2042_common.json image:img_0_gold		1	400
+17	Shop		myplugin/pet_egg_animal_2			set:g2042_pet_egg.json image:g2042_pet_egg_2		1	1
+18	Coin			star		set:g2042_star.json image:img_0_star_pbar		1	25
+19	Coin			gold		set:g2042_common.json image:img_0_gold		1	400
+20	Event	ADD_NEW_FUR	myplugin/fur_ice_bedroom_bedsidetable			set:g2042_furniture.json image:g2042_snow_bedroom_bedsidetable		1	1
+21	Coin			gold		set:g2042_common.json image:img_0_gold		1	500
+22	Shop	BUY_PET_EGG	myplugin/pet_egg_animal_3			set:g2042_pet_egg.json image:g2042_pet_egg_3		1	1
+23	Coin			star		set:g2042_star.json image:img_0_star_pbar		1	30
+24	Coin			gold		set:g2042_common.json image:img_0_gold		1	500
+25	Event	ADD_NEW_PET	16			set:g2042_pet_icon.json image:pet_icon_16_1		1	1

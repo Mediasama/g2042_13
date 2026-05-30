@@ -1,0 +1,8 @@
+{
+    "type":"Base",
+    "isClick":false,
+    "buffName" : "myplugin/action_base_buff",
+    "cdTime": 0,
+    "castActionTime": 200,
+    "castAction": "idle"
+}

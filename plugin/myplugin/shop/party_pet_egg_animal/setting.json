@@ -1,0 +1,78 @@
+{
+    "preCondition": [
+        {
+            "compType": "==",
+            "value": true,
+            "valueKey": "checkPacketAttachFreezeTimeOver",
+            "failTips": {
+                "showText": "gui_lang_cant_buy_in_freeze_time",
+                "showTime": 40,
+                "type": "centerTip"
+            }
+        },
+        {
+            "compType": "==",
+            "value": false,
+            "valueKey": "checkPetNumOverflow",
+            "failTips": "gui_max_pet_num"
+        }
+    ],
+    "rewardParams": {
+        "reward": [
+            {
+                "subKey": "",
+                "event": "BROAD_CAST_PARTY",
+                "type": "Event"
+            }
+        ]
+    },
+    "base": "pet_egg_base",
+    "actorName": "g2042_pet_egg_party_hatch.actor",
+    "skin": {
+        "body": "1"
+    },
+    "price": {
+        "gDiamonds": 500
+    },
+    "shopDisplay": {
+        "name": "myplugin/party_pet_egg_animal",
+        "dec": "pet_egg_myth_desc",
+        "icon": "set:g2042_pet_egg.json image:g2042_pet_egg_lava_party",
+        "quality": "green",
+        "lang": "gui_max_pet_num"
+    },
+    "randomReward": {
+        "num": 1,
+        "ifReduce": false,
+        "randomPool": true,
+        "obtainRecords": true,
+        "filtrationFun": "filtrationHaveGotShopItem",
+        "sparePool": "egg_lava_all",
+        "normalPool": "egg_lava_all",
+        "poolType": "egg_lava_all"
+    },
+    "info": {
+        "items": [
+            {
+                "quality": 1,
+                "text": "party_pet_shop_animal_random_1"
+            },
+            {
+                "quality": 2,
+                "text": "party_pet_shop_animal_random_2"
+            },
+            {
+                "quality": 3,
+                "text": "party_pet_shop_animal_random_3"
+            },
+            {
+                "quality": 4,
+                "text": "party_pet_shop_animal_random_4"
+            },
+            {
+                "quality": 5,
+                "text": "party_pet_shop_animal_random_5"
+            }
+        ]
+    }
+}

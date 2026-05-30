@@ -1,0 +1,6 @@
+{
+    "type": "npc_say_hi",
+    "ownerPlayAction": {
+        "action": "idle_1"
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "actorName": "g2042_manor_ground.actor",
+    "autoRotateColliderBox": true,
+    "boundingVolume": {
+        "params": [
+            {
+                "params": [
+                    1,
+                    2,
+                    3
+                ],
+                "type": "VerticalBox"
+            }
+        ],
+        "type": "Composite"
+    },
+    "canClick": false
+}

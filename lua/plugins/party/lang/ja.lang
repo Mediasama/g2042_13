@@ -1,0 +1,52 @@
+
+
+language_start:party
+
+ui_party_create_room_name=ハッピーパーティー
+ui_party_create_room_desc=是非遊びにいらしてください！
+ui_create_a_party=[Party]▢FF39F3FF{.}▢FF39F3FFがパーティーを作ったので、一緒に遊びに来てください!
+tip_party_new_egg=[Party]▢FF39F3FF{.}▢FF39F3FFが開店し▢FFFF8400 溶岩の卵▢FF39F3FF
+ui_party_player_max=パーティーは満員です
+ui_party_over=パーティーは終わった
+ui_party_almost_over=パーティーは1分で終わる
+ui_party_host=家主
+ui_party_kick=キックアウト
+tip_party_leave_confirm=本当にパーティーから抜けますか？
+tip_party_no_party=自分だけのパーティを作りに来てください！
+gui_party_map_name=日本の温泉
+gui_party_remain_time=パーティーの残り時間: {.}分
+
+ui_create_party_fail_3=作成に失敗しました。エラー: {.}
+
+ui_lang_show=言語: {.}
+gui_partying_tip=▢FFFFD700{.}サプライ▢FFFFFFFF>のパーティに出席
+ui_party_main_title2=人気のパーティー
+ui_party_main_title1=最高のパーティー
+ui_party_main_title3=フレンズパーティー
+ui_party_main_title5=パーティーを探す
+ui_party_main_create_party=作成する
+ui_party_main_setting_party=セットアップ
+ui_party_main_join_btn=参加する
+ui_party_help_title=ゲーム紹介
+ui_party_help_content=1. パーティーに参加して、新しい友達を増やそう！ \n2. パーティーを作って友達を招待して一緒に遊ぼう! \n3. パーティー限定のペットのたまごを開けて、友達と幸せを分かち合いましょう！
+ui_party_create_title1=パーティーを作る
+ui_party_create_title2=パーティー名
+ui_party_create_title3=パーティーの説明
+ui_party_setting_title=パーティー設定
+
+gui_give_love_fail=失敗したように、1日1回しか好きになれません！
+ui_inability_give_love=好きになるには、島のレベルが 10 になっている必要があります。
+gui_give_love_success=成功のように！
+ui_create_party_fail_1=すでに自分のパーティーで
+ui_create_party_fail_2=パーティの作成に失敗しました
+ui_abnormal_exit_1=パーティーから出るように言われました！ {.} 秒で自動的に終了
+ui_abnormal_exit_2=パーティーが終わり、お家に帰りました！
+gui_join_party_fail_1=パーティーが上限に達しました、後で試してください！
+gui_join_party_fail_2=参加できませんでした、パーティーは終わりです！
+gui_join_party_fail_3=参加できませんでした
+
+tip_party_master_jump_confirm=パーティーオーナーが退場した場合、現在のパーティーは早期に終了します
+ui_party_main_back_party=私のパーティーに戻る
+ui_party_over_manual=パーティーのオーナーが早めにパーティーを閉じた
+
+language_end:party

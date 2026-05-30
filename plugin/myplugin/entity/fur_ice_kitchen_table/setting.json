@@ -1,0 +1,53 @@
+{
+  "actorName": "g2042_ice_kitchen_table.actor",
+  "base": "fur_base",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "height": 0.3,
+        "offset": {
+          "x": 0,
+          "y": 1.2,
+          "z": 0
+        },
+        "radius": 1.5,
+        "type": "Cylinder"
+      },
+      {
+        "height": 0.3,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "radius": 0.6,
+        "type": "Cylinder"
+      },
+      {
+        "height": 1.3,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "radius": 0.3,
+        "type": "Cylinder"
+      }
+    ],
+    "type": "Compound",
+        "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        }
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "actorName": "g2042_party_spasofa.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "attachPoints": [
+    {
+      "bone": "bip01",
+      "name": "s_safa_1",
+      "position": {
+        "x": -0.5,
+        "y": 0.6,
+        "z": -0.07
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "bone": "bip01",
+      "name": "s_safa_2",
+      "position": {
+        "x": 0.5,
+        "y": 0.6,
+        "z": -0.07
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  ],
+  "ridePos": [
+    {
+      "attachPoint": "s_safa_1",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": -0.7,
+        "y": 0.6,
+        "z": -0.07
+      },
+      "rideAction": {
+        "base": "sit2"
+      },
+      "view": false,
+      "yaw": 0
+    },
+    {
+      "attachPoint": "s_safa_2",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": 0.7,
+        "y": 0.6,
+        "z": -0.07
+      },
+      "rideAction": {
+        "base": "sit2"
+      },
+      "view": false,
+      "yaw": 0
+    }
+  ],
+  "base": "fur_base_outline",
+  "collision": true,
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Box",
+        "extent": {
+          "x": 1.5,
+          "y": 0.45,
+          "z": 0.9
+        },
+        "offset": {
+          "x": -1.15,
+          "y": 0,
+          "z": -0.4
+        },
+        "rotation": {
+          "x": 0,
+          "y": 8,
+          "z": 0
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 1.5,
+          "y": 0.45,
+          "z": 0.9
+        },
+        "offset": {
+          "x": 1.2,
+          "y": 0,
+          "z": -0.2
+        },
+        "rotation": {
+          "x": 0,
+          "y": -20,
+          "z": 0
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 1.5,
+          "y": 0.45,
+          "z": 0.9
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.45
+        },
+        "rotation": {
+          "x": 0,
+          "y": -3,
+          "z": 0
+        }
+      }
+    ]
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

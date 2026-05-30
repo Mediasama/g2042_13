@@ -1,0 +1,29 @@
+idx	cfgName	pos	ry	type	map
+升序	配置地址	x,y,z	yaw	类型(2:美团顾客 # 3:捡水果 #)	地图(默认map001)
+1	myplugin/builtin_game_meituan_npc_01	-161,40.11,136	0	2	
+2	myplugin/builtin_game_meituan_npc_02	-168,40.11,168	73	2	
+3	myplugin/builtin_game_meituan_npc_03	-185,40.11,222	-130	2	
+4	myplugin/builtin_game_meituan_npc_04	-122,40.11,218	113	2	
+5	myplugin/builtin_game_meituan_npc_05	-92,40.11,166	52	2	
+6	myplugin/builtin_game_meituan_npc_06	-94,40.11,137	44	2	
+7	myplugin/builtin_game_meituan_npc_07	-140,40.11,97	20	2	
+8	myplugin/builtin_game_meituan_npc_08	-189,40.11,90	-13	2	
+9	myplugin/builtin_game_meituan_npc_09	-127,40.11,170	40	2	
+10	myplugin/builtin_game_fruit_producer_apple	-136.39,40.11,91.11	90.3	3	
+11	myplugin/builtin_game_fruit_producer_apple	-145.52,40.11,88.14	103.58	3	
+13	myplugin/builtin_game_fruit_producer_apple	-159.2,40.11,87.01	85	3	
+14	myplugin/builtin_game_fruit_producer_apple	-133.5,40.11,210.6	64.42	3	
+15	myplugin/builtin_game_fruit_producer_apple	-148.24,40.11,216.35	69.73	3	
+16	myplugin/builtin_game_fruit_producer_apple	-162.07,40.11,216.1	94.29	3	
+18	myplugin/builtin_game_fruit_producer_watermelon	-183,40.11,197.96	138.09	3	
+19	myplugin/builtin_game_fruit_producer_watermelon	-186.81,40.11,188.11	157.34	3	
+20	myplugin/builtin_game_fruit_producer_watermelon	-189.75,40.11,177.68	163.31	3	
+21	myplugin/builtin_game_fruit_producer_watermelon	-193.14,40.11,133	184.55	3	
+22	myplugin/builtin_game_fruit_producer_watermelon	-190.03,40.11,122.37	200.47	3	
+23	myplugin/builtin_game_fruit_producer_watermelon	-184.7,40.11,110.6	206.45	3	
+24	myplugin/builtin_game_fruit_producer_pineapple	-177.6,40.11,135.98	307.33	3	
+25	myplugin/builtin_game_fruit_producer_pineapple	-167.02,40.11,141.98	277.46	3	
+26	myplugin/builtin_game_fruit_producer_pineapple	-156.55,40.11,143.35	280.78	3	
+27	myplugin/builtin_game_fruit_producer_pineapple	-155.9,40.11,161.15	358.43	3	
+28	myplugin/builtin_game_fruit_producer_pineapple	-166.41,40.11,162.05	444.04	3	
+29	myplugin/builtin_game_fruit_producer_pineapple	-179.89,40.11,172.58	381.66	3	

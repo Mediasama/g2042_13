@@ -1,0 +1,28 @@
+{
+  "actorName": "g2042_pizza_material_1.actor",
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "buyItem",
+      "shopCfg": "myplugin/food_pizza_test"
+    }
+  ],
+  "name": "",
+  "collider": {
+    "child": [
+      {
+        "type": "Box",
+        "extent": { "x": 4.7, "y": 0.2, "z": 1.5 },
+        "offset": { "x": 0, "y": 0, "z": 0 },
+        "rotation": { "x": 0, "y": 0, "z": 0 }
+    }
+    ],
+    "type": "Compound"
+  },
+  "skin": {
+    "body": 1
+  }
+}

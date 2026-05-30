@@ -1,0 +1,163 @@
+{
+  "actorName": "g2042_space_livingroom_chair.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "attachPoints": [
+    {
+      "alignWorldYAxis": false,
+      "bone": "s_dengzi_1",
+      "matchActorOrientation": false,
+      "name": "s_dengzi_1",
+      "position": {
+        "x": -0.2,
+        "y": 0,
+        "z": 0
+      },
+      "propagateScaling": false,
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      },
+      "scale": 1
+    }
+  ],
+  "ridePos": [
+    {
+      "attachPoint": "s_dengzi_1",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rideAction": {
+        "idle": "idle"
+      },
+      "view": false,
+      "yaw": 0
+    }
+  ],
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 1.7,
+          "y": 0.7,
+          "z": 1.6
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 1.7,
+          "y": 1.5,
+          "z": 0.6
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.5
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "type": "Cylinder",
+        "radius": 0.85,
+        "height": 0.6,
+        "offset": {
+          "x": 0,
+          "y": 1.3,
+          "z": -0.8
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 0.4,
+          "y": 0.3,
+          "z": 1.1
+        },
+        "offset": {
+          "x": 0.8,
+          "y": 0.7,
+          "z": 0.3
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 0.4,
+          "y": 0.3,
+          "z": 1.1
+        },
+        "offset": {
+          "x": -0.8,
+          "y": 0.7,
+          "z": 0.3
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ],
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

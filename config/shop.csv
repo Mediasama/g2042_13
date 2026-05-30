@@ -1,0 +1,14 @@
+n_id	n_tabId	n_sortId	s_shopName
+序号	页签组	排序	shop fullname
+201	3	1	myplugin/privilege_gold
+202	3	2	myplugin/gift_furniture_ice
+301	1	1	myplugin/pet_egg_myth
+302	2	2	myplugin/pet_egg_animal
+303	2	3	myplugin/pet_egg_animal_1
+304	2	4	myplugin/pet_egg_animal_2
+305	2	5	myplugin/pet_egg_animal_3
+306	1	4	myplugin/pet_egg_cheap
+307	1	5	myplugin/pet_egg_cheap_1
+308	2	1	myplugin/pet_egg_ice
+309	1	3	myplugin/pet_egg_cheap_ice
+310	1	2	myplugin/pet_egg_cheap_machine

@@ -1,0 +1,85 @@
+{
+  "base": "fur_base",
+  "viewDistance": 200,
+  "collision": false,
+  "actorName": "g2042_pet_47_3.actor",
+    "passiveBuffs": [
+        {
+            "name": "myplugin/ride_pet_buff_3"
+        }
+    ],
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Box",
+        "extent": {
+          "x": 2,
+          "y": 3,
+          "z": 2
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  "attachPoints": [
+    {
+            "name": "ride1",
+            "bone": "Bip001_Spine",
+      "position": {
+                "x": 0.2,
+                "y": -0.1,
+                "z": 0.1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 150,
+        "z": 90
+      }
+    }
+  ],
+  "ridePos": [
+    {
+      "attachPoint": "ride1",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "riding"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0.5,
+        "z": 0
+      },
+      "rideAction": {},
+      "view": false,
+      "yaw": 0
+    }
+  ]
+}

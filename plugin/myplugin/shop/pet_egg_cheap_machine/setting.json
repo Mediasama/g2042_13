@@ -1,0 +1,52 @@
+{
+    "base": "pet_egg_base",
+    "actorName": "g2042_pet_egg_machine.actor",
+    "skin": {
+        "body": "1"
+    },
+    "price": {
+        "gDiamonds": 15
+    },
+    "shopDisplay": {
+        "name": "pet_egg_cheap_machine_name",
+        "dec": "pet_egg_cheap_desc",
+        "icon": "set:g2042_pet_icon_new.json image:g2042_pet_egg_machine",
+        "quality": "purple",
+        "originalPrice": 30,
+        "lang": "gui_max_pet_num"
+    },
+    "randomReward": {
+        "num": 1,
+        "ifReduce": false,
+        "randomPool": true,
+        "obtainRecords": true,
+        "filtrationFun": "filtrationHaveGotShopItem",
+        "sparePool": "egg_cheap_machine_all",
+        "normalPool": "egg_cheap_machine_all",
+        "poolType": "egg_cheap_machine"
+    },
+    "info": {
+        "items": [
+            {
+                "quality": 1,
+                "text": "pet_shop_cheap_random_1"
+            },
+            {
+                "quality": 2,
+                "text": "pet_shop_cheap_random_2"
+            },
+            {
+                "quality": 3,
+                "text": "pet_shop_cheap_random_3"
+            },
+            {
+                "quality": 4,
+                "text": "pet_shop_cheap_random_4"
+            },
+            {
+                "quality": 5,
+                "text": "pet_shop_cheap_random_5"
+            }
+        ]
+    }
+}

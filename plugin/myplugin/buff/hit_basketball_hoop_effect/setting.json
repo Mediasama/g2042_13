@@ -1,0 +1,26 @@
+{
+    "sync": "all",
+    "removeBuff": [
+        "myplugin/hit_basketball_hoop_effect"
+    ],
+    "effect": {
+        "effect": "g2042_basketball_score.effect",
+        "once": true,
+        "pos": {
+            "x": 0,
+            "y":0.2,
+            "z": 0
+        },
+        "yaw": 0
+    },
+    "sound": {
+        "sound": "/sound/g2042_basketball_score.mp3",
+        "loop": true,
+        "volume": 1.5,
+        "rollOffType": "LINEAR",
+        "distance": [
+          10,
+          40
+        ]
+      }
+}

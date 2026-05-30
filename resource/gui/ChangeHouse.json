@@ -1,0 +1,832 @@
+{
+    "Dialog": {
+        "Window": {
+            "Type": "Layout",
+            "Name": "ChangeHouse",
+            "Property": [
+                {
+                    "Name": "Touchable",
+                    "Value": "false"
+                },
+                {
+                    "Name": "Area",
+                    "Value": "{{0,0},{0,0},{1,0},{1,0}}"
+                }
+            ],
+            "Window": [
+                {
+                    "Type": "Button",
+                    "Name": "ChangeHouse-Back",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,0},{0,0},{0,107},{0,95}}"
+                        },
+                        {
+                            "Name": "NormalImage",
+                            "Value": "set:g2042_common.json image:btn_0_back"
+                        },
+                        {
+                            "Name": "PushedImage",
+                            "Value": "set:g2042_common.json image:btn_0_back"
+                        },
+                        {
+                            "Name": "TextHorzAlignment",
+                            "Value": "Centre"
+                        },
+                        {
+                            "Name": "TextVertAlignment",
+                            "Value": "Centre"
+                        },
+                        {
+                            "Name": "PushBrightness",
+                            "Value": "0.25 0.25 0.25 0"
+                        }
+                    ]
+                },
+                {
+                    "Type": "Layout",
+                    "Name": "ChangeHouse-HouseList",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,-21},{0,97},{0,258},{0,707}}"
+                        },
+                        {
+                            "Name": "HorizontalAlignment",
+                            "Value": "Right"
+                        },
+                        {
+                            "Name": "LayoutBackImage",
+                            "Value": "set:g2042_decoretion.json image:img_9_tabboard"
+                        }
+                    ],
+                    "Window": [
+                        {
+                            "Type": "StaticImage",
+                            "Name": "ChangeHouse-Bg",
+                            "Property": [
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,0},{0,0},{1,0},{1,0}}"
+                                },
+                                {
+                                    "Name": "StretchType",
+                                    "Value": "NineGrid"
+                                },
+                                {
+                                    "Name": "StretchOffset",
+                                    "Value": "25 100 30 30"
+                                },
+                                {
+                                    "Name": "ImageName",
+                                    "Value": "set:g2042_decoretion.json image:img_9_listboard"
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Layout",
+                            "Name": "ChangeHouse-Content",
+                            "Property": [
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,22},{0,13},{0,171},{0,593}}"
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Layout",
+                            "Name": "ChangeHouse-ClassContent",
+                            "Property": [
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,-7},{0,0},{0,82},{0,563}}"
+                                },
+                                {
+                                    "Name": "VerticalAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "HorizontalAlignment",
+                                    "Value": "Right"
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "StaticImage",
+                            "Name": "ChangeHouse-GuideChooseContent",
+                            "Property": [
+                                {
+                                    "Name": "Touchable",
+                                    "Value": "false"
+                                },
+                                {
+                                    "Name": "Visible",
+                                    "Value": "false"
+                                },
+                                {
+                                    "Name": "EffectFileName",
+                                    "Value": "g2042_ui_yindao_shouzhi_02.effect"
+                                },
+                                {
+                                    "Name": "EffectScale",
+                                    "Value": "0.29 0.09"
+                                },
+                                {
+                                    "Name": "EffectOffset",
+                                    "Value": "0 -0.3 0"
+                                },
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0.078853,0},{0.0213115,0},{0.612903,0},{0.972132,0}}"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "Type": "Layout",
+                    "Name": "ChangeHouse-BuyFur",
+                    "Property": [
+                        {
+                            "Name": "Visible",
+                            "Value": "false"
+                        },
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,-60},{0,-15},{0,182},{0,98}}"
+                        },
+                        {
+                            "Name": "VerticalAlignment",
+                            "Value": "Bottom"
+                        },
+                        {
+                            "Name": "HorizontalAlignment",
+                            "Value": "Centre"
+                        }
+                    ],
+                    "Window": [
+                        {
+                            "Type": "StaticImage",
+                            "Name": "ChangeHouse-BuyButtonBg",
+                            "Property": [
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,0},{0,0},{1,0},{1,0}}"
+                                },
+                                {
+                                    "Name": "VerticalAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "HorizontalAlignment",
+                                    "Value": "Right"
+                                },
+                                {
+                                    "Name": "StretchType",
+                                    "Value": "NineGrid"
+                                },
+                                {
+                                    "Name": "StretchOffset",
+                                    "Value": "24 24 24 24"
+                                },
+                                {
+                                    "Name": "ImageName",
+                                    "Value": "set:g2042_decoretion.json image:img_9_tabboard"
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Button",
+                            "Name": "ChangeHouse-Cancel",
+                            "Property": [
+                                {
+                                    "Name": "Visible",
+                                    "Value": "false"
+                                },
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,12},{0,5},{0,86},{0,79}}"
+                                },
+                                {
+                                    "Name": "NormalImage",
+                                    "Value": "set:g2042_decoretion.json image:btn_0_cancel"
+                                },
+                                {
+                                    "Name": "PushedImage",
+                                    "Value": "set:g2042_decoretion.json image:btn_0_cancel"
+                                },
+                                {
+                                    "Name": "TextHorzAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "TextVertAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "PushBrightness",
+                                    "Value": "0.25 0.25 0.25 0"
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Button",
+                            "Name": "ChangeHouse-BuyIcon",
+                            "Property": [
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,-12},{0,5},{0,62},{0,79}}"
+                                },
+                                {
+                                    "Name": "HorizontalAlignment",
+                                    "Value": "Right"
+                                },
+                                {
+                                    "Name": "NormalImage",
+                                    "Value": "set:g2042_decoretion.json image:btn_0_buy_big"
+                                },
+                                {
+                                    "Name": "PushedImage",
+                                    "Value": "set:g2042_decoretion.json image:btn_0_buy_big"
+                                },
+                                {
+                                    "Name": "TextHorzAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "TextVertAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "PushBrightness",
+                                    "Value": "0.25 0.25 0.25 0"
+                                }
+                            ],
+                            "Window": [
+                                {
+                                    "Type": "StaticImage",
+                                    "Name": "ChangeHouse-GuideBuy",
+                                    "Property": [
+                                        {
+                                            "Name": "Touchable",
+                                            "Value": "false"
+                                        },
+                                        {
+                                            "Name": "Visible",
+                                            "Value": "false"
+                                        },
+                                        {
+                                            "Name": "EffectFileName",
+                                            "Value": "g2042_ui_yindao_shouzhi.effect"
+                                        },
+                                        {
+                                            "Name": "EffectScale",
+                                            "Value": "0.5 0.5"
+                                        },
+                                        {
+                                            "Name": "EffectOffset",
+                                            "Value": "0 -0.5 0"
+                                        },
+                                        {
+                                            "Name": "Area",
+                                            "Value": "{{0,0},{0,0},{1,0},{1,0}}"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "StaticImage",
+                            "Name": "ChangeHouse-PriceBg",
+                            "Property": [
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,0},{0,-7},{0,100},{0,20}}"
+                                },
+                                {
+                                    "Name": "VerticalAlignment",
+                                    "Value": "Bottom"
+                                },
+                                {
+                                    "Name": "HorizontalAlignment",
+                                    "Value": "Right"
+                                }
+                            ],
+                            "Window": [
+                                {
+                                    "Type": "StaticImage",
+                                    "Name": "ChangeHouse-PriceIcon",
+                                    "Property": [
+                                        {
+                                            "Name": "Area",
+                                            "Value": "{{0.0674157,0},{0,0},{0.325843,0},{0.92,0}}"
+                                        },
+                                        {
+                                            "Name": "VerticalAlignment",
+                                            "Value": "Centre"
+                                        },
+                                        {
+                                            "Name": "ImageName",
+                                            "Value": "set:g2042_common.json image:img_0_gold"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "Type": "StaticText",
+                                    "Name": "ChangeHouse-PriceCount",
+                                    "Property": [
+                                        {
+                                            "Name": "Area",
+                                            "Value": "{{0.0224719,0},{-0.04,0},{0.696629,0},{1.0764,0}}"
+                                        },
+                                        {
+                                            "Name": "VerticalAlignment",
+                                            "Value": "Centre"
+                                        },
+                                        {
+                                            "Name": "HorizontalAlignment",
+                                            "Value": "Right"
+                                        },
+                                        {
+                                            "Name": "TextVertAlignment",
+                                            "Value": "Bottom"
+                                        },
+                                        {
+                                            "Name": "TextCharaterRotation",
+                                            "Value": "false"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "Type": "Layout",
+                    "Name": "ChangeHouse-OutOrInner",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,117},{0,4},{0,335},{0,101}}"
+                        }
+                    ],
+                    "Window": [
+                        {
+                            "Type": "StaticImage",
+                            "Name": "ChangeHouse-BtnBg",
+                            "Property": [
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,0},{0,0},{1,0},{1,0}}"
+                                },
+                                {
+                                    "Name": "StretchType",
+                                    "Value": "NineGrid"
+                                },
+                                {
+                                    "Name": "StretchOffset",
+                                    "Value": "25 25 25 25"
+                                },
+                                {
+                                    "Name": "ImageName",
+                                    "Value": "set:g2042_decoretion.json image:img_9_tabboard"
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Button",
+                            "Name": "ChangeHouse-SwitchInner",
+                            "Property": [
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,30},{0,20},{0,93},{0,83}}"
+                                },
+                                {
+                                    "Name": "NormalImage",
+                                    "Value": "set:g2042_decoretion.json image:chb_0_indoor_1"
+                                },
+                                {
+                                    "Name": "PushedImage",
+                                    "Value": "set:g2042_decoretion.json image:chb_0_indoor_1"
+                                },
+                                {
+                                    "Name": "TextHorzAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "TextVertAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "PushBrightness",
+                                    "Value": "0.25 0.25 0.25 0"
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Button",
+                            "Name": "ChangeHouse-SwitchOut",
+                            "Property": [
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,-35},{0,20},{0,28},{0,83}}"
+                                },
+                                {
+                                    "Name": "HorizontalAlignment",
+                                    "Value": "Right"
+                                },
+                                {
+                                    "Name": "NormalImage",
+                                    "Value": "set:g2042_decoretion.json image:chb_0_outdoor_1"
+                                },
+                                {
+                                    "Name": "PushedImage",
+                                    "Value": "set:g2042_decoretion.json image:chb_0_outdoor_1"
+                                },
+                                {
+                                    "Name": "TextHorzAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "TextVertAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "PushBrightness",
+                                    "Value": "0.25 0.25 0.25 0"
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "StaticImage",
+                            "Name": "ChangeHouse-GuideInner",
+                            "Property": [
+                                {
+                                    "Name": "Touchable",
+                                    "Value": "false"
+                                },
+                                {
+                                    "Name": "EffectFileName",
+                                    "Value": "g2042_light_03.effect"
+                                },
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,0},{0,-2},{0,50},{0,48}}"
+                                },
+                                {
+                                    "Name": "HorizontalAlignment",
+                                    "Value": "Centre"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "Type": "Layout",
+                    "Name": "ChangeHouse-CameraSliderMask",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,27},{0,0},{0,85},{0,260}}"
+                        },
+                        {
+                            "Name": "VerticalAlignment",
+                            "Value": "Centre"
+                        }
+                    ]
+                },
+                {
+                    "Type": "Slider",
+                    "Name": "ChangeHouse-CameraSlider",
+                    "Property": [
+                        {
+                            "Name": "Material",
+                            "Value": "CullBackLinear"
+                        },
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,37},{0,0},{0,75},{0,210}}"
+                        },
+                        {
+                            "Name": "VerticalAlignment",
+                            "Value": "Centre"
+                        },
+                        {
+                            "Name": "StretchType",
+                            "Value": "TopBottom"
+                        },
+                        {
+                            "Name": "StretchOffset",
+                            "Value": "30 30 40 40"
+                        },
+                        {
+                            "Name": "Progress",
+                            "Value": "0.5"
+                        },
+                        {
+                            "Name": "ProgressBackImage",
+                            "Value": "set:g2042_decoretion.json image:sbar_9_board"
+                        },
+                        {
+                            "Name": "ProgressHeaderImage",
+                            "Value": "set:g2042_decoretion.json image:sbar_0_magnifier"
+                        },
+                        {
+                            "Name": "ProgressVetical",
+                            "Value": "true"
+                        },
+                        {
+                            "Name": "ProgressDirectionReverse",
+                            "Value": "true"
+                        },
+                        {
+                            "Name": "QuickSlide",
+                            "Value": "false"
+                        }
+                    ]
+                },
+                {
+                    "Type": "Button",
+                    "Name": "ChangeHouse-ChangeFloor",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,353},{0,15},{0,417},{0,79}}"
+                        },
+                        {
+                            "Name": "NormalImage",
+                            "Value": "set:g2042_decoretion.json image:chb_0_floor_1_19"
+                        },
+                        {
+                            "Name": "PushedImage",
+                            "Value": "set:g2042_decoretion.json image:chb_0_floor_1_19"
+                        },
+                        {
+                            "Name": "TextHorzAlignment",
+                            "Value": "Centre"
+                        },
+                        {
+                            "Name": "TextVertAlignment",
+                            "Value": "Centre"
+                        },
+                        {
+                            "Name": "PushBrightness",
+                            "Value": "0.25 0.25 0.25 0"
+                        }
+                    ]
+                },
+                {
+                    "Type": "Button",
+                    "Name": "ChangeHouse-BulletScreen",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,23},{0,-15},{0,183},{0,59}}"
+                        },
+                        {
+                            "Name": "VerticalAlignment",
+                            "Value": "Bottom"
+                        },
+                        {
+                            "Name": "NormalImage",
+                            "Value": "set:g2042_decoretion.json image:btn_0_bullet_screens_off"
+                        },
+                        {
+                            "Name": "PushedImage",
+                            "Value": "set:g2042_decoretion.json image:btn_0_bullet_screens_off"
+                        },
+                        {
+                            "Name": "TextHorzAlignment",
+                            "Value": "Centre"
+                        },
+                        {
+                            "Name": "TextVertAlignment",
+                            "Value": "Centre"
+                        },
+                        {
+                            "Name": "PushBrightness",
+                            "Value": "0.25 0.25 0.25 0"
+                        }
+                    ],
+                    "Window": [
+                        {
+                            "Type": "StaticText",
+                            "Name": "ChangeHouse-BulletScreen-OffText",
+                            "Property": [
+                                {
+                                    "Name": "Touchable",
+                                    "Value": "false"
+                                },
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,30},{0,2},{0,84},{0,25}}"
+                                },
+                                {
+                                    "Name": "VerticalAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "HorizontalAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "Text",
+                                    "Value": "OFF"
+                                },
+                                {
+                                    "Name": "TextColor",
+                                    "Value": "0.223529 0.952941 1 1"
+                                },
+                                {
+                                    "Name": "TextHorzAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "TextVertAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "TextCharaterRotation",
+                                    "Value": "false"
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "StaticText",
+                            "Name": "ChangeHouse-BulletScreen-OnText",
+                            "Property": [
+                                {
+                                    "Name": "Touchable",
+                                    "Value": "false"
+                                },
+                                {
+                                    "Name": "Visible",
+                                    "Value": "false"
+                                },
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,31},{0,3},{0,71},{0,26}}"
+                                },
+                                {
+                                    "Name": "VerticalAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "Text",
+                                    "Value": "ON"
+                                },
+                                {
+                                    "Name": "TextColor",
+                                    "Value": "0.298039 0.141176 0.701961 1"
+                                },
+                                {
+                                    "Name": "TextHorzAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "TextVertAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "TextCharaterRotation",
+                                    "Value": "false"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "Type": "Layout",
+                    "Name": "ChangeHouse-ShieldClick",
+                    "Property": [
+                        {
+                            "Name": "Visible",
+                            "Value": "false"
+                        },
+                        {
+                            "Name": "AlwaysOnTop",
+                            "Value": "true"
+                        },
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,0},{0,0},{1,0},{1,0}}"
+                        }
+                    ],
+                    "Window": [
+                        {
+                            "Type": "Layout",
+                            "Name": "ShieldClick_Left",
+                            "Property": [
+                                {
+                                    "Name": "BackgroundColor",
+                                    "Value": "0 0 0 0.588235"
+                                },
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,0},{0,0},{0,190},{1,0}}"
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Layout",
+                            "Name": "ShieldClick_Top",
+                            "Property": [
+                                {
+                                    "Name": "BackgroundColor",
+                                    "Value": "0 0 0 0.588235"
+                                },
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,0},{0,0},{1,-190},{0,100}}"
+                                },
+                                {
+                                    "Name": "HorizontalAlignment",
+                                    "Value": "Right"
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Layout",
+                            "Name": "ShieldClick_Bottom",
+                            "Property": [
+                                {
+                                    "Name": "BackgroundColor",
+                                    "Value": "0 0 0 0.588235"
+                                },
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,0},{0,0},{1,-190},{0,100}}"
+                                },
+                                {
+                                    "Name": "VerticalAlignment",
+                                    "Value": "Bottom"
+                                },
+                                {
+                                    "Name": "HorizontalAlignment",
+                                    "Value": "Right"
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Layout",
+                            "Name": "ShieldClick_Right",
+                            "Property": [
+                                {
+                                    "Name": "BackgroundColor",
+                                    "Value": "0 0 0 0.588235"
+                                },
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,0},{0,0},{0,300},{1,-200}}"
+                                },
+                                {
+                                    "Name": "VerticalAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "HorizontalAlignment",
+                                    "Value": "Right"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "Type": "Button",
+                    "Name": "ChangeHouse-CleanBullet",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,196},{0,-13},{0,270},{0,61}}"
+                        },
+                        {
+                            "Name": "VerticalAlignment",
+                            "Value": "Bottom"
+                        },
+                        {
+                            "Name": "NormalImage",
+                            "Value": "set:g2042_decoretion.json image:btn_0_bullet_screens_write_delete"
+                        },
+                        {
+                            "Name": "PushedImage",
+                            "Value": "set:g2042_decoretion.json image:btn_0_bullet_screens_write_delete"
+                        },
+                        {
+                            "Name": "TextHorzAlignment",
+                            "Value": "Centre"
+                        },
+                        {
+                            "Name": "TextVertAlignment",
+                            "Value": "Centre"
+                        },
+                        {
+                            "Name": "PushBrightness",
+                            "Value": "0.25 0.25 0.25 0"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

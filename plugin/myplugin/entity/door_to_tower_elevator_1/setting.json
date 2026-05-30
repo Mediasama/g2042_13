@@ -1,0 +1,14 @@
+{
+    "base": "elevator_base",
+    "enterEntityParams": {
+        "functionName": "teleportMapPos",
+        "map": "map001",
+        "pos": {
+            "x": 44,
+            "y": 46.1,
+            "z": 247
+        },
+        "pitch": 0,
+        "yaw": 0
+    }
+}

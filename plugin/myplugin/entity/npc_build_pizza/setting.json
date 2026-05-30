@@ -1,0 +1,85 @@
+{
+    "base": "decorate_base",
+    "isStatic": 0,
+    "actorName": "g2042_build_pizza.actor",
+    "collision": true,
+    "collider": {
+        "type": "Compound",
+        "offset": {
+            "x": 0,
+            "y": -12.5,
+            "z": 0
+        },
+        "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "child": [
+            {
+                "type": "Box",
+                "extent": {
+                    "x": 3,
+                    "y": 5,
+                    "z": 4
+                },
+                "offset": {
+                    "x": 0,
+                    "y": 14,
+                    "z": 0.2
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Sphere",
+                "radius": 9,
+                "offset": {
+                    "x": 0,
+                    "y": -2,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            }
+        ]
+    },
+    "interactionUI": {
+        "cfgKey": "interactionUI",
+        "centerBtns": [
+            {
+                "text": "",
+                "image": "set:g2042_common.json image:btn_0_shop",
+                "shopCfg": "myplugin/hand_pizza_1",
+                "imageSize": {
+                    "width": "120",
+                    "height": "120"
+                },
+                "widgetFileName": "widget_button_image_center",
+                "enableTextBorder": true
+            }
+        ],
+        "followParams": {
+            "followScenePos": false,
+            "offset": {
+                "x": 1.5,
+                "y": 4.5,
+                "z": 0
+            }
+        }
+    },
+    "interaction": {
+        "radius": 8,
+        "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        }
+    }
+}

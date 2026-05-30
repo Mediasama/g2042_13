@@ -1,0 +1,23 @@
+{
+  "next_step": 21013,
+  "params": {
+    "openUI": {
+      "uiData": [
+        {
+          "detailText": "guide_lang_final_1",
+          "name": "gui_lang_pilot"
+        },
+        {
+          "detailText": "guide_lang_final_2",
+          "name": "gui_lang_pilot"
+        }
+      ],
+      "uiName": "npcDialog"
+    }
+  },
+  "remark": "结尾-NPC对话",
+  "save_step": 21013,
+  "step": 21012,
+  "step_listen_key": "npcDialog",
+  "step_listen_type": "CloseUI"
+}

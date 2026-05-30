@@ -1,0 +1,6 @@
+{
+  "skin": {
+    "custom_hand": "g2042_food_2"
+  },
+  "skill": "myplugin/user_hand_pizza_eat"
+}

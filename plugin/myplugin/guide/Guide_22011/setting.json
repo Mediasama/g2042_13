@@ -1,0 +1,17 @@
+{
+  "next_step": 22012,
+  "params": {
+    "_bottomTip": {
+      "tip": "guide_lang_decoration_choose_other_wallpaper",
+      "timerKey": "ShowOutDecorationEffect"
+    },
+    "hideChatMain": true
+  },
+  "remark": "装修-引导更换壁纸",
+  "step": 22011,
+  "step_activate_func": "showFreeChoiceEffect",
+  "step_effect": 105,
+  "step_end_func": "closeFreeChoiceEffect",
+  "step_listen_key": "buyFur",
+  "step_listen_type": "BuySuccess"
+}

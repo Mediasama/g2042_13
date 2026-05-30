@@ -1,0 +1,50 @@
+{
+    "frames": {
+        "img_0_fruit_illustrations": {
+            "frame": {
+                "x": 1,
+                "y": 1,
+                "w": 536,
+                "h": 613
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 536,
+                "h": 613
+            },
+            "sourceSize": {
+                "w": 536,
+                "h": 613
+            }
+        },
+        "img_0_pizza_illustrations": {
+            "frame": {
+                "x": 538,
+                "y": 1,
+                "w": 626,
+                "h": 641
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 626,
+                "h": 641
+            },
+            "sourceSize": {
+                "w": 626,
+                "h": 641
+            }
+        }
+    },
+    "meta": {
+        "image": "g2042_little_game_reward_bg.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 1165,
+            "h": 643
+        },
+        "scale": "1",
+        "type": "frame"
+    }
+}

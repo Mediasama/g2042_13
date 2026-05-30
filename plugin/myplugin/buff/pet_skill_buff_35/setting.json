@@ -1,0 +1,9 @@
+{
+  "removeBuff": [
+      "myplugin/pet_skill_buff_35"
+  ],
+  "sync": "other",
+    "skin":{
+        "body":2
+    }
+}

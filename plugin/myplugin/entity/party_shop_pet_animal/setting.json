@@ -1,0 +1,131 @@
+{
+  "actorName": "g2042_pet_egg_party.actor",
+  "viewDistance": 200,
+  "brightnessScale": 1.3,
+  "canClick": true,
+  "collider": {
+    "child": [
+      {
+        "height": 2.4,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "radius": 1,
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Cylinder"
+      }
+    ],
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "type": "Compound"
+  },
+  "collision": true,
+  "collisionGroup": 2,
+  "collisionMask": 29,
+  "interaction": {
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "radius": 5
+  },
+  "entityType": 15,
+  "destroyDropItem": {
+    "delaySeconds": 90,
+    "confirmMsg": {
+      "leftText": "cancel",
+      "rightText": "sure",
+      "msgText": "gui_lang_sure_delete_drop_items",
+      "titleText": "gui_delete_delete_drop_items_title"
+    }
+  },
+  "impactOfShopConsumption": {
+    "freezeSeconds": 30,
+    "buff": {
+      "path": "myplugin/party_shop_pet_animal_hatching",
+      "sec": 30
+    },
+    "showRewardActor": {
+      "durationSeconds": 30,
+      "offset": {
+        "x": 0,
+        "y": 4.5,
+        "z": 0.25
+      }
+    },
+    "skill": {
+      "delaySeconds": 4,
+      "path": "myplugin/party_shoot_rewards"
+    },
+    "cacheDropRandomItems": [
+      {
+        "num": 4,
+        "poolType": "PET_EGG",
+        "pickLimitNum": 1
+      },
+      {
+        "num": 12,
+        "poolType": "OTHER_ITEMS",
+        "pickLimitNum": 2
+      }
+    ]
+  },
+  "interactionUI": {
+    "centerBtns": [
+      {
+        "customCheckCanShow": {
+          "conditions": [
+            {
+              "args": [
+                23013
+              ],
+              "compareType": "==",
+              "key": "getIsFinishGuideStep",
+              "objType": "other",
+              "type": "func",
+              "value": true
+            }
+          ],
+          "funcName": "CheckShowBuyEggInteractionUI"
+        },
+        "enableTextBorder": true,
+        "image": "set:g2042_common.json image:btn_0_shop",
+        "imageSize": {
+          "height": "80",
+          "width": "80"
+        },
+        "shopCfg": "myplugin/party_pet_egg_animal",
+        "text": "",
+        "widgetFileName": "widget_button_image_center"
+      }
+    ],
+    "cfgKey": "interactionUI",
+    "followParams": {
+      "followScenePos": false,
+      "offset": {
+        "x": -0.8,
+        "y": 1.1,
+        "z": 0
+      }
+    }
+  },
+  "name": "",
+  "skin": {
+    "body": "1"
+  }
+}

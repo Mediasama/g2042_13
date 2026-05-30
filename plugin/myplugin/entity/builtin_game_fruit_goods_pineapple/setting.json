@@ -1,0 +1,24 @@
+{
+    "base": "myplugin/base_game_goods",
+    "skin": {
+        "body": "1"
+    },
+    "autoMove": true,
+    "actorName": "g2042_fruit_grape.actor",
+    "boundingVolume": {
+        "type": "Composite",
+        "params": [
+            {
+                "type": "VerticalBox",
+                "params": [
+                    2,
+                    2,
+                    2
+                ]
+            }
+        ]
+    },
+    "enterEntityParams": {
+        "functionName": "touchFruit"
+    }
+}

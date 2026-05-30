@@ -1,0 +1,31 @@
+{
+  "price": {
+    "gDiamonds": 60
+  },
+  "shopDisplay": {
+    "dec": "vip_desc",
+    "name": "vip_name",
+    "icon": "set:g2042_shop_item.json image:img_0_coin_privilege",
+    "quality": "orange"
+  },
+  "rewardParams": {
+    "reward": [
+      {
+        "name": "privilege_gold",
+        "type": "Privilege",
+        "rewardIcon": "set:id5_item.json image:img_0_currency_coins",
+        "count": 604800
+      }
+    ]
+  },
+  "type": "MoneyShop",
+  "uiParams": {
+      "confirmUIName": "shopDialog",
+      "args": {
+          "title": "buy_confirm_tip",
+          "content": "buy_privilege_gold_contents",
+          "confirm": "buy_sure",
+          "cancel": "buy_cancel"
+      }
+  }
+}

@@ -1,0 +1,14 @@
+{
+    "moveFactor": 0.3,
+    "removeBuff": [
+        "myplugin/pet_skill_buff_43"
+    ],
+    "sync": "other",
+    "skin": {
+        "body": 2
+    },
+    "actionMap": {
+        "run": "run1",
+        "jump": "jump1"
+    }
+}

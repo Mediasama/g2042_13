@@ -1,0 +1,217 @@
+{
+  "limit": {
+    "num": 1
+  },
+  "price": {
+    "gDiamonds": 999
+  },
+  "shopDisplay": {
+    "dec": "gift_furniture_space_dec",
+    "name": "gift_furniture_sapce_name",
+    "icon": "set:g2042_house.json image:house_3",
+    "originalPrice": 1132,
+    "quality": "orange",
+    "lang": "gui_not_can_buy"
+  },
+  "reportType": "shopNormal",
+  "rewardParams": {
+    "reward": [
+      {
+        "name": "house_auth_3",
+        "type": "Privilege",
+        "rewardIcon": "set:g2042_house.json image:house_3",
+        "count": -1
+      },
+      {
+        "subKey": "myplugin/fur_space_livingroom_sofa1",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_livingroom_sofa2",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_livingroom_chair",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_livingroom_carpet",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_livingroom_lamp",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_livingroom_table",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_livingroom_clock",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_livingroom_tv",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_kitchen_fridge",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_kitchen_table",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_kitchen_chair",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_kitchen_washstand",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_kitchen_oven",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_kitchen_bread",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_kitchen_cooktop",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_bathroom_hook",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_bathroom_bathtub",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_bathroom_toilet",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_bathroom_cabinet",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_bathroom_washstand",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_bathroom_window",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_bathroom_shower",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_bathroom_tube",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_bedroom_singlebed",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_bedroom_doublebed",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_bedroom_cabinet",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_bedroom_bedsidetable",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_bedroom_table",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_bedroom_chair",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_space_bedroom_window",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      }
+    ]
+  },
+  "type": "MoneyShop",
+  "uiParams": {
+      "confirmUIName": "shopDialog",
+      "args": {
+          "title": "buy_confirm_tip",
+          "content": "buy_furniture_ice_contents",
+          "confirm": "buy_sure",
+          "cancel": "buy_cancel"
+      }
+  }
+}

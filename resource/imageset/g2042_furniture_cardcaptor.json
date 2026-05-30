@@ -1,0 +1,680 @@
+{
+    "frames": {
+        "g2042_cardcaptor_bathroom_window": {
+            "frame": {
+                "x": 1,
+                "y": 1,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_cardcaptor_bedroom_bedsidetable": {
+            "frame": {
+                "x": 118,
+                "y": 1,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_cardcaptor_bedroom_bookshelf1": {
+            "frame": {
+                "x": 235,
+                "y": 1,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_cardcaptor_bedroom_bookshelf2": {
+            "frame": {
+                "x": 352,
+                "y": 1,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_cardcaptor_bedroom_cabinet": {
+            "frame": {
+                "x": 469,
+                "y": 1,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_cardcaptor_bedroom_clock": {
+            "frame": {
+                "x": 586,
+                "y": 1,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_cardcaptor_bedroom_lamp": {
+            "frame": {
+                "x": 703,
+                "y": 1,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_cardcaptor_bedroom_pillow": {
+            "frame": {
+                "x": 820,
+                "y": 1,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_cardcaptor_bedroom_singlebed": {
+            "frame": {
+                "x": 937,
+                "y": 1,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_cardcaptor_kitchen_chair": {
+            "frame": {
+                "x": 1054,
+                "y": 1,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_cardcaptor_kitchen_cooktop": {
+            "frame": {
+                "x": 1171,
+                "y": 1,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_cardcaptor_kitchen_table": {
+            "frame": {
+                "x": 1288,
+                "y": 1,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_cardcaptor_livingroom_carpet": {
+            "frame": {
+                "x": 1405,
+                "y": 1,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_cardcaptor_livingroom_gate": {
+            "frame": {
+                "x": 1,
+                "y": 124,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_cardcaptor_livingroom_sofa": {
+            "frame": {
+                "x": 118,
+                "y": 124,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_cardcaptor_livingroom_table": {
+            "frame": {
+                "x": 235,
+                "y": 124,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_cardcaptor_livingroom_toy1": {
+            "frame": {
+                "x": 352,
+                "y": 124,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_cardcaptor_livingroom_toy2": {
+            "frame": {
+                "x": 469,
+                "y": 124,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_cardcaptor_livingroom_toy3": {
+            "frame": {
+                "x": 586,
+                "y": 124,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_gilded_bathroom_carpet": {
+            "frame": {
+                "x": 703,
+                "y": 124,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_gilded_bedroom_bedsidetable": {
+            "frame": {
+                "x": 820,
+                "y": 124,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_gilded_bedroom_cabinet": {
+            "frame": {
+                "x": 937,
+                "y": 124,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_gilded_bedroom_lamp": {
+            "frame": {
+                "x": 1054,
+                "y": 124,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_gilded_bedroom_pillow": {
+            "frame": {
+                "x": 1171,
+                "y": 124,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_gilded_bedroom_singlebed": {
+            "frame": {
+                "x": 1288,
+                "y": 124,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_gilded_kitchen_chair": {
+            "frame": {
+                "x": 1405,
+                "y": 124,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_gilded_kitchen_flower": {
+            "frame": {
+                "x": 1,
+                "y": 247,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_gilded_kitchen_grass": {
+            "frame": {
+                "x": 118,
+                "y": 247,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_gilded_kitchen_table": {
+            "frame": {
+                "x": 235,
+                "y": 247,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_gilded_livingroom_carpet": {
+            "frame": {
+                "x": 352,
+                "y": 247,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_gilded_livingroom_chair": {
+            "frame": {
+                "x": 469,
+                "y": 247,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_gilded_livingroom_gate": {
+            "frame": {
+                "x": 586,
+                "y": 247,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_gilded_livingroom_lamp": {
+            "frame": {
+                "x": 703,
+                "y": 247,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_gilded_livingroom_sofa": {
+            "frame": {
+                "x": 820,
+                "y": 247,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_gilded_livingroom_table": {
+            "frame": {
+                "x": 937,
+                "y": 247,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_gilded_livingroom_toy": {
+            "frame": {
+                "x": 1054,
+                "y": 247,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        },
+        "g2042_gilded_livingroom_tvtable": {
+            "frame": {
+                "x": 1171,
+                "y": 247,
+                "w": 116,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 116,
+                "h": 122
+            },
+            "sourceSize": {
+                "w": 116,
+                "h": 122
+            }
+        }
+    },
+    "meta": {
+        "image": "g2042_furniture_cardcaptor.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 1522,
+            "h": 370
+        },
+        "scale": "1",
+        "type": "frame"
+    }
+}

@@ -1,0 +1,139 @@
+{
+  "limit": {
+    "num": 1
+  },
+  "price": {
+    "gDiamonds": 999
+  },
+  "shopDisplay": {
+    "dec": "gift_furniture_ice_dec",
+    "name": "gift_furniture_ice_name",
+    "icon": "set:g2042_shop_item.json image:img_0_snowhouse_gift",
+    "originalPrice": 1132,
+    "quality": "orange",
+    "lang": "gui_not_can_buy"
+  },
+  "reportType": "shopNormal",
+  "rewardParams": {
+    "reward": [
+      {
+        "name": "house_auth_5",
+        "type": "Privilege",
+        "rewardIcon": "set:id5_item.json image:img_0_currency_coins",
+        "count": -1
+      },
+      {
+        "subKey": "myplugin/fur_ice_livingroom_sofa",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_ice_livingroom_carpet",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_ice_livingroom_table",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_ice_livingroom_clock",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_ice_livingroom_tv",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_ice_kitchen_fridge",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_ice_kitchen_table",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_ice_kitchen_chair",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_ice_kitchen_oven",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_ice_bathroom_hook",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_ice_bathroom_toilet",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_ice_bathroom_window",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_ice_bathroom_shower",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_ice_bedroom_doublebed",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_ice_bedroom_cabinet",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_ice_bedroom_bedsidetable",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_ice_bedroom_window",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      }
+    ]
+  },
+  "type": "MoneyShop",
+  "uiParams": {
+      "confirmUIName": "shopDialog",
+      "args": {
+          "title": "buy_confirm_tip",
+          "content": "buy_furniture_ice_contents",
+          "confirm": "buy_sure",
+          "cancel": "buy_cancel"
+      }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "price": {
+    "gDiamonds": 288
+  },
+  "shopDisplay": {
+    "?advertisingImg": "左侧大的宣传图",
+    "advertisingImg": "set:g2042_advertising.json image:img_0_illustrations_1",
+    "?valueDesc": "价值标题多语言",
+    "valueDesc": "gui_recommend_hatch_value",
+    "coinName": "gDiamonds",
+    "bottomTips": "gui_recommend_bottom_tips_hatch",
+    "rewardTitle": "gui_recommend_reward_title_hatch"
+  },
+  "?triggerLimitShopName": "限制触发的商品名字 这里填触发器的名字，根据需求确定",
+  "triggerLimitShopName": "pet_hatch_level_3",
+  "?triggerPetHatch": "购买哪个孵化器就触发， 填触发器名字",
+  "triggerPetHatch": "pet_hatch_002",
+  "?buyEggTrigger": "购买哪个宠物蛋触发， 填宠物蛋配置 myplugin/xxxx",
+  "buyEggTrigger": "myplugin/pet_egg_animal_2",
+  "?triggerCount": "各个条件的触发次数配置",
+  "triggerCount": {
+    "?buyEgg": "购买宠物蛋时触发次数",
+    "buyEgg": 0,
+    "?buyPetHatch": "购买孵化器时触发次数",
+    "buyPetHatch": 0,
+    "?accHatch": "加速孵化时触发次数",
+    "accHatch": 0
+  },
+  "rewardParams": {
+    "reward": [
+      {
+        "name": "pet_hatch_003",
+        "type": "Privilege",
+        "rewardIcon": "set:g2042_shop_item.json image:img_0_incubators_3",
+        "count": -1,
+        "?frameImg": "物品边框图片 蓝色，绿色，紫色...",
+        "frameImg": "set:g2042_transaction.json image:img_9_purple",
+        "bg": "set:g2042_pet_bag.json image:img_0_card_purple"
+      }
+    ]
+  },
+  "type": "MoneyShop",
+  "uiParams": {
+      "confirmUIName": "shopDialog",
+      "args": {
+          "title": "buy_confirm_tip",
+          "content": "buy_recommend_hatch_contents",
+          "confirm": "buy_sure",
+          "cancel": "buy_cancel"
+      }
+  },
+  "triggerRate": 1,
+  "showTime": 0,
+  "entranceIcon": "set:g2042_main_interface.json image:btn_0_loop"
+}

@@ -1,0 +1,26 @@
+{
+  "next_step": 25004,
+  "params": {
+    "openUI": {
+      "uiData": [
+        {
+          "detailText": "guide_lang_decoration_final_1",
+          "name": "gui_lang_pilot"
+        },
+        {
+          "detailText": "guide_lang_decoration_final_2",
+          "name": "gui_lang_pilot"
+        }
+      ],
+      "uiName": "npcDialog"
+    }
+  },
+  "remark": "完成装修引导-去宠物引导的NPC对话",
+  "step": 25002,
+  "step_also_finish": [
+    24002
+  ],
+  "step_listen_key": "npcDialog",
+  "step_listen_type": "CloseUI",
+  "step_strong_guide_cant_change_by_area": true
+}

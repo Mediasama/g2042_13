@@ -1,0 +1,860 @@
+{
+  "uiActorLight": {
+    "subLightColor": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "mainLightColor": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "brightness": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "ambientLightColor": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    }
+  },
+  "skyBox": [
+    {
+      "texture": [
+        "myplugin/sky/PT_right.png",
+        "myplugin/sky/PT_left.png",
+        "myplugin/sky/PT_top.png",
+        "myplugin/sky/PT_bottom.png",
+        "myplugin/sky/PT_back.png",
+        "myplugin/sky/PT_front.png"
+      ]
+    }
+  ],
+  "sceneName": "dixing",
+  "region": {
+    "pet_area": {
+      "regionCfg": "myplugin/region_pet_shop",
+      "box": {
+        "min": {
+          "x": -100,
+          "y": 0,
+          "z": -100
+        },
+        "max": {
+          "x": 511,
+          "y": 511,
+          "z": 511
+        }
+      }
+    },
+    "bgm_area": {
+      "regionCfg": "myplugin/bgm_region_public",
+      "box": {
+        "min": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "max": {
+          "x": 511,
+          "y": 511,
+          "z": 511
+        }
+      }
+    }
+  },
+  "moveDownGravity": 0.3,
+  "maxCanMoveSlope": 30,
+  "isGridTerraria": true,
+  "initPos": {
+    "x": 121.42,
+    "y": 59.66,
+    "z": 79.69,
+    "yaw": 90
+  },
+  "entity": [
+    {
+      "cfg": "myplugin/fur_blue_kitchen_bread",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 75.519996643066,
+        "y": 61.200000762939,
+        "z": 103
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_red_kitchen_bread",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 73.900001525879,
+        "y": 61.200000762939,
+        "z": 102
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/pet_sleep_feeder",
+      "ry": 726.15997314453,
+      "rr": 0,
+      "pos": {
+        "x": 77.76000213623,
+        "y": 60,
+        "z": 96.129997253418
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/pet_food_feeder",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 76.76000213623,
+        "y": 60,
+        "z": 98.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/pet_water_feeder",
+      "ry": 120,
+      "rr": 0,
+      "pos": {
+        "x": 76,
+        "y": 60,
+        "z": 97
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/pet_bath_feeder",
+      "ry": 120,
+      "rr": 0,
+      "pos": {
+        "x": 78.76000213623,
+        "y": 60,
+        "z": 98.129997253418
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/pet_dance_feeder",
+      "ry": 162.25999450684,
+      "rr": 0,
+      "pos": {
+        "x": 81.870002746582,
+        "y": 61.25,
+        "z": 53.430000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/pet_dance_feeder",
+      "ry": 162.25999450684,
+      "rr": 0,
+      "pos": {
+        "x": 77.870002746582,
+        "y": 61.25,
+        "z": 54.430000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/pet_fruit_feeder",
+      "ry": 636.15997314453,
+      "rr": 0,
+      "pos": {
+        "x": 66.76000213623,
+        "y": 59.650001525879,
+        "z": 94.120002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/pet_pizza_feeder",
+      "ry": -150,
+      "rr": 0,
+      "pos": {
+        "x": 65.76000213623,
+        "y": 59.650001525879,
+        "z": 91.120002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/door_to_jump_server",
+      "ry": 85.74,
+      "rr": 0,
+      "pos": {
+        "x": 130.63,
+        "y": 59.66,
+        "z": 79.88
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/door_to_jump_server",
+      "ry": 85.74,
+      "rr": 0,
+      "pos": {
+        "x": 130.63,
+        "y": 59.66,
+        "z": 79.88
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_airplane",
+      "ry": 315,
+      "rr": 0,
+      "pos": {
+        "x": 108.69000244141,
+        "y": 59.599998474121,
+        "z": 53.689998626709
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_airplane",
+      "ry": 375,
+      "rr": 0,
+      "pos": {
+        "x": 110.69000244141,
+        "y": 59.590000152588,
+        "z": 57.680000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_airplane",
+      "ry": 255,
+      "rr": 0,
+      "pos": {
+        "x": 104.69000244141,
+        "y": 59.590000152588,
+        "z": 52.799999237061
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/pet_airplane_feeder",
+      "ry": 375,
+      "rr": 0,
+      "pos": {
+        "x": 107.69000244141,
+        "y": 59.900001525879,
+        "z": 59
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/pet_airplane_feeder",
+      "ry": 225,
+      "rr": 0,
+      "pos": {
+        "x": 103.69000244141,
+        "y": 59.900001525879,
+        "z": 55.689998626709
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/pet_swing_feeder",
+      "ry": -158,
+      "rr": 0,
+      "pos": {
+        "x": 98.190002441406,
+        "y": 60.130001068115,
+        "z": 58.400001525879
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/pet_swing_feeder",
+      "ry": 22,
+      "rr": 0,
+      "pos": {
+        "x": 100.19000244141,
+        "y": 60.130001068115,
+        "z": 52.400001525879
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_swing",
+      "ry": -38,
+      "rr": 0,
+      "pos": {
+        "x": 97.190002441406,
+        "y": 60.130001068115,
+        "z": 52.400001525879
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_swing",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 95.199996948242,
+        "y": 60.130001068115,
+        "z": 56.200000762939
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/pet_seesaw_feeder",
+      "ry": 225,
+      "rr": 0,
+      "pos": {
+        "x": 108.69000244141,
+        "y": 60.130001068115,
+        "z": 64.699996948242
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/pet_seesaw_feeder",
+      "ry": 91.039993286133,
+      "rr": 0,
+      "pos": {
+        "x": 114.30000305176,
+        "y": 60.130001068115,
+        "z": 62.799999237061
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_water",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 90.01000213623,
+        "y": 60.28,
+        "z": 79.870002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_spaeffect",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 90.01000213623,
+        "y": 60.099998474121,
+        "z": 79.870002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_foodchair",
+      "ry": 60,
+      "rr": 0,
+      "pos": {
+        "x": 72.300003051758,
+        "y": 59.900001525879,
+        "z": 98.900001525879
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_foodchair",
+      "ry": 60,
+      "rr": 0,
+      "pos": {
+        "x": 79.699996948242,
+        "y": 59.900001525879,
+        "z": 90.800003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_foodchair",
+      "ry": -60,
+      "rr": 0,
+      "pos": {
+        "x": 70.199996948242,
+        "y": 59.900001525879,
+        "z": 99
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_foodchair",
+      "ry": 180,
+      "rr": 0,
+      "pos": {
+        "x": 83.599998474121,
+        "y": 59.900001525879,
+        "z": 99.300003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_foodchair",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 78.5,
+        "y": 59.900001525879,
+        "z": 92.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_foodchair",
+      "ry": 60,
+      "rr": 0,
+      "pos": {
+        "x": 83.300003051758,
+        "y": 59.900001525879,
+        "z": 93.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_foodchair",
+      "ry": -60,
+      "rr": 0,
+      "pos": {
+        "x": 77.5,
+        "y": 59.900001525879,
+        "z": 90.800003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_foodchair",
+      "ry": -60,
+      "rr": 0,
+      "pos": {
+        "x": 81.099998474121,
+        "y": 59.900001525879,
+        "z": 93.300003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_foodchair",
+      "ry": 180,
+      "rr": 0,
+      "pos": {
+        "x": 82.099998474121,
+        "y": 59.900001525879,
+        "z": 95.099998474121
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_foodchair",
+      "ry": 60,
+      "rr": 0,
+      "pos": {
+        "x": 84.699996948242,
+        "y": 59.900001525879,
+        "z": 97.650001525879
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_foodchair",
+      "ry": 60,
+      "rr": 0,
+      "pos": {
+        "x": 72.650001525879,
+        "y": 59.900001525879,
+        "z": 94.699996948242
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_foodchair",
+      "ry": 180,
+      "rr": 0,
+      "pos": {
+        "x": 71.5,
+        "y": 59.900001525879,
+        "z": 96.300003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_foodchair",
+      "ry": -60,
+      "rr": 0,
+      "pos": {
+        "x": 82.5,
+        "y": 59.900001525879,
+        "z": 97.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_foodchair",
+      "ry": 180,
+      "rr": 0,
+      "pos": {
+        "x": 71.199996948242,
+        "y": 59.900001525879,
+        "z": 100.69999694824
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_foodchair",
+      "ry": -60,
+      "rr": 0,
+      "pos": {
+        "x": 70.5,
+        "y": 59.900001525879,
+        "z": 94.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_drinkshop",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 78.5,
+        "y": 60,
+        "z": 104
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_party_petchair_1",
+      "ry": 60,
+      "rr": 0,
+      "pos": {
+        "x": 109.5,
+        "y": 60.530001068115,
+        "z": 98.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_party_petchair_2",
+      "ry": 120,
+      "rr": 0,
+      "pos": {
+        "x": 109.5,
+        "y": 60.130001068115,
+        "z": 103
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_party_petchair_3",
+      "ry": 150,
+      "rr": 0,
+      "pos": {
+        "x": 105.90000152588,
+        "y": 60.130001068115,
+        "z": 105.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_party_petchair_4",
+      "ry": 30,
+      "rr": 0,
+      "pos": {
+        "x": 106.59999847412,
+        "y": 60.130001068115,
+        "z": 96
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_moviesofa",
+      "ry": -170.89999389648,
+      "rr": 0,
+      "pos": {
+        "x": 77.5,
+        "y": 61.25,
+        "z": 58.849998474121
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_moviesofa",
+      "ry": -170.89999389648,
+      "rr": 0,
+      "pos": {
+        "x": 77.26000213623,
+        "y": 61.25,
+        "z": 61.380001068115
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_moviesofa",
+      "ry": 160,
+      "rr": 0,
+      "pos": {
+        "x": 81.5,
+        "y": 61.25,
+        "z": 58.700000762939
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_moviesofa",
+      "ry": -227.5,
+      "rr": 0,
+      "pos": {
+        "x": 86.26000213623,
+        "y": 61.25,
+        "z": 58.380001068115
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_moviesofa",
+      "ry": -225,
+      "rr": 0,
+      "pos": {
+        "x": 85,
+        "y": 61.25,
+        "z": 56.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_moviesofa",
+      "ry": -200.89999389648,
+      "rr": 0,
+      "pos": {
+        "x": 82.449996948242,
+        "y": 61.25,
+        "z": 61
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_tveffect",
+      "ry": -18.10000038147,
+      "rr": 0,
+      "pos": {
+        "x": 80,
+        "y": 66.589996337891,
+        "z": 53.400001525879
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_spasofa",
+      "ry": -67,
+      "rr": 0,
+      "pos": {
+        "x": 87.300003051758,
+        "y": 60.840000152588,
+        "z": 75.800003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_spasofa",
+      "ry": -105,
+      "rr": 0,
+      "pos": {
+        "x": 86.400001525879,
+        "y": 60.849998474121,
+        "z": 81.400001525879
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/party_blackboard",
+      "ry": -122.0,
+      "rr": 0.0,
+      "pos": {
+        "x": 103.69999694824,
+        "y": 60.549999237061,
+        "z": 73.5
+      },
+      "pitch": 0.0
+    },
+    {
+      "cfg": "myplugin/g2042_party_spachair",
+      "ry": -170,
+      "rr": 0,
+      "pos": {
+        "x": 92.5,
+        "y": 61.130001068115,
+        "z": 90.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_spachair",
+      "ry": -190,
+      "rr": 0,
+      "pos": {
+        "x": 96.800003051758,
+        "y": 61.130001068115,
+        "z": 90.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_spachair",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 94.599998474121,
+        "y": 61.130001068115,
+        "z": 90.599998474121
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/party_shop_pet_animal",
+      "ry": -985.88000488281,
+      "rr": 0,
+      "pos": {
+        "x": 101.01000213623,
+        "y": 60.130001068115,
+        "z": 100.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/decorate_ground_party",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 90,
+        "y": 61,
+        "z": 80
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_party_springsit",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 101.5,
+        "y": 59.650001525879,
+        "z": 79.910003662109
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/g2042_party_springsit",
+      "ry": 120.0,
+      "rr": 0.0,
+      "pos": {
+        "x": 100.44999694824,
+        "y": 59.650001525879,
+        "z": 82.790000915527
+      },
+      "pitch": 0.0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/g2042_party_springsit",
+      "ry": 150,
+      "rr": 0,
+      "pos": {
+        "x": 98.910003662109,
+        "y": 59.650001525879,
+        "z": 84.779998779297
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/g2042_party_springsit",
+      "ry": 160,
+      "rr": 0,
+      "pos": {
+        "x": 96.720001220703,
+        "y": 59.650001525879,
+        "z": 86.199996948242
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/g2042_party_springsit",
+      "ry": 180,
+      "rr": 0,
+      "pos": {
+        "x": 93.800003051758,
+        "y": 59.650001525879,
+        "z": 86.48999786377
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/g2042_party_springsit",
+      "ry": 60,
+      "rr": 0,
+      "pos": {
+        "x": 100.66999816895,
+        "y": 59.650001525879,
+        "z": 77.150001525879
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/g2042_party_springsit",
+      "ry": 40,
+      "rr": 0,
+      "pos": {
+        "x": 99.01000213623,
+        "y": 59.650001525879,
+        "z": 75.019996643066
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/g2042_party_springsit",
+      "ry": 250,
+      "rr": 0,
+      "pos": {
+        "x": 88.199996948242,
+        "y": 59.650001525879,
+        "z": 81.339996337891
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/g2042_party_springsit",
+      "ry": 300,
+      "rr": 0,
+      "pos": {
+        "x": 88.680000305176,
+        "y": 59.650001525879,
+        "z": 78.440002441406
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/g2042_party_springsit",
+      "ry": 330,
+      "rr": 0,
+      "pos": {
+        "x": 90.800003051758,
+        "y": 59.650001525879,
+        "z": 75.059997558594
+      },
+      "pitch": 0,
+      "isNew": true
+    }
+  ]
+}

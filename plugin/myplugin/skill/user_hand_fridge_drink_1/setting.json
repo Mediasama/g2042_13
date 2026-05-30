@@ -1,0 +1,12 @@
+{
+    "type":"Buff",
+    "buffCfg": "myplugin/hand_item_water_1",
+    "target": "self",
+    "buffTime": 10,
+    "castAction": "drink",
+    "castActionTime": 20,
+    "pos": "itemSkill",
+    "icon": "set:g2042_operation_button.json image:btn_0_drink_ordinary",
+    "pushImage" : "set:g2042_operation_button.json image:btn_0_drink_ordinary",
+    "callBackSelfDefineSkill": "useHandItems"
+}

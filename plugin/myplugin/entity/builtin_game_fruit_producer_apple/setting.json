@@ -1,0 +1,64 @@
+{
+    "base": "builtin_game_fruit_producer_base",
+    "isStatic": 0,
+    "actorName": "empty.actor",
+    "viewDistance": 170,
+    "disableShadow": true,
+    "canClick": true,
+    "isClick": true,
+    "collision": true,
+    "autoRotateColliderBox": true,
+    "skin": {
+        "body": "1"
+    },
+  "edgeConfig": {
+    "color": [
+      1,
+      1,
+      0.4,
+      1
+    ],
+    "lineWidth": 0.15,
+    "distance": 16
+  },
+    "FruitType": 1,
+    "goodsCfg": "myplugin/builtin_game_fruit_goods_apple",
+  "goodsArea": [
+    {
+      "x": -0.25,
+      "y": 0,
+      "z": -1.25
+    },
+    {
+      "x": -1.2,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+    "boundingVolume": {
+        "type": "Composite",
+        "params": [
+            {
+                "type": "Box",
+                "params": [
+                    0,
+                    0,
+                    0
+                ]
+            }
+        ]
+    },
+    "clickProps": [
+        {
+            "func": "shakeTree",
+            "buff": {
+                "path": "myplugin/gravity_buff"
+            }
+        }
+    ]
+}

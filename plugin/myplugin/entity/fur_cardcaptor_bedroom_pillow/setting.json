@@ -1,0 +1,31 @@
+{
+  "actorName": "g2042_cardcaptor_bedroom_pillow.actor",
+  "base": "fur_base",
+  "name": "",
+  "skin": {
+    "body": 1
+  },
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 1.2,
+          "y": 0.23,
+          "z": 1.2
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      }
+    ],
+    "type": "Compound"
+  }
+}

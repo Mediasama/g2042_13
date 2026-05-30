@@ -1,0 +1,18 @@
+{
+  "price": {
+    "gold": 0
+  },
+  "reportType": "shopNormal",
+  "rewardParams": {
+    "reason": "BUILTIN_GAME_REWARD",
+    "reward": [
+      {
+        "bg": "set:id5_common.json image:img_0_currency_coins",
+        "count": 300,
+        "name": "gold",
+        "type": "Coin"
+      }
+    ]
+  },
+  "type": "MoneyShop"
+}

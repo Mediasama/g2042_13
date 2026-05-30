@@ -1,0 +1,6 @@
+{
+    "type": "Base",
+    "isResetBaseAction": true,
+    "castActionTime": 59,
+    "castAction": "g2042_money"
+}

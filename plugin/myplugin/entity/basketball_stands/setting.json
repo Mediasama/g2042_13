@@ -1,0 +1,50 @@
+{
+    "name": "",
+    "entityType": 13,
+    "autoRotateColliderBox": true,
+    "brightnessScale": 1.3,
+    "canClick": true,
+    "checkBlockCollision": false,
+    "checkBlockTouchEvent": false,
+    "checkEnterEvent": false,
+    "checkEnterEventOnClient": false,
+    "checkEnterEventOnServer": false,
+    "checkEntityTouchEvent": false,
+    "checkTouchEvent": false,
+    "collision": true,
+    "reboundMissile": true,
+    "collisionGroup": 4,
+    "collisionMask": 7,
+    "disableCheckTouch": true,
+    "disableShadow": true,
+    "edgeConfig": {
+        "color": [
+            1,
+            1,
+            0.4,
+            1
+        ],
+        "lineWidth": 0.035,
+        "distance": 5
+    },
+    "actorName": "g2042_school_shelf.actor",
+    "boundingVolume": {
+        "type": "Composite",
+        "params": [
+            {
+                "type": "VerticalBox",
+                "params": [
+                    2.8,
+                    0.9,
+                    1
+                ]
+            }
+        ]
+    },
+    "clickProps": [
+        {
+            "func": "handBasketball",
+            "cfg": "myplugin/hand_basketball"
+        }
+    ]
+}

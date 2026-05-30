@@ -1,0 +1,12 @@
+key	map	maxX	maxY	maxZ	minX	minY	minZ
+区域名（用于上报区分）	地图名	maxX	maxY	maxZ	minX	minY	minZ
+plaza	map001	-55	100	500	-500	10	-500
+home	map001	500	100	500	-55	10	-500
+fountain	map001	-157	100	180	-208	10	138
+dance	map001	-241	100	188	-216	10	106
+ball	map001	-108	100	164	-133	10	141
+drink	map001	-108	100	131	-119	10	100
+pizza	map001	-149	100	213	-161	10	185
+tower	map001	82	200	165	40	10	137
+pet_store	map_pet	200	100	200	-200	0	-200
+furniture_store	map_furniture	200	100	200	-200	0	-200

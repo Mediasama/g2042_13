@@ -1,0 +1,10 @@
+{
+  "moveFactor": 0.3,
+  "removeBuff": [
+      "myplugin/pet_skill_buff_17"
+  ],
+  "sync": "other",
+    "skin":{
+        "body":2
+    }
+}

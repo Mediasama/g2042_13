@@ -1,0 +1,50 @@
+{
+    "frames": {
+        "icon_token_g2042_1": {
+            "frame": {
+                "x": 1,
+                "y": 1,
+                "w": 128,
+                "h": 128
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 128,
+                "h": 128
+            },
+            "sourceSize": {
+                "w": 128,
+                "h": 128
+            }
+        },
+        "icon_token_g2042_2": {
+            "frame": {
+                "x": 130,
+                "y": 1,
+                "w": 32,
+                "h": 32
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 32,
+                "h": 32
+            },
+            "sourceSize": {
+                "w": 32,
+                "h": 32
+            }
+        }
+    },
+    "meta": {
+        "image": "g2042_cash_coupon_icon.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 162,
+            "h": 129
+        },
+        "scale": "1",
+        "type": "frame"
+    }
+}

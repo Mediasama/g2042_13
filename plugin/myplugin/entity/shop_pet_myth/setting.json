@@ -1,0 +1,89 @@
+{
+    "actorName": "g2042_pet_egg_animal_lv5.actor",
+    "name": "",
+    "skin": {
+        "body": "1"
+    },
+    "brightnessScale": 1.3,
+    "canClick": true,
+    "collision": true,
+    "collisionGroup": 2,
+    "collisionMask": 5,
+    "collider": {
+        "type": "Compound",
+        "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "child": [
+            {
+                "type": "Cylinder",
+                "radius": 0.7,
+                "height": 1.7,
+                "offset": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            }
+        ]
+    },
+    "interactionUI": {
+        "cfgKey": "interactionUI",
+        "centerBtns": [
+            {
+                "text": "",
+                "image": "set:g2042_common.json image:btn_0_shop",
+                "shopCfg": "myplugin/pet_egg_myth",
+                "imageSize": {
+                    "width": "120",
+                    "height": "120"
+                },
+                "customCheckCanShow": {
+                    "funcName": "CheckShowBuyEggInteractionUI",
+                    "conditions": [
+                        {
+                            "compareType": "==",
+                            "key": "getIsFinishGuideStep",
+                            "objType": "other",
+                            "type": "func",
+                            "value": true,
+                            "args": [
+                                23013
+                            ]
+                        }
+                    ]
+                },
+                "widgetFileName": "widget_button_image_center",
+                "enableTextBorder": true
+            }
+        ],
+        "followParams": {
+            "followScenePos": false,
+            "offset": {
+                "x": -0.8,
+                "y": 1.1,
+                "z": 0
+            }
+        }
+    },
+    "interaction": {
+        "radius": 5,
+        "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        }
+    }
+}

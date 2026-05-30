@@ -1,0 +1,22 @@
+{
+    "price": {
+        "gold": 150
+    },
+    "rewardParams": {
+        "reason": "fur_buy_pet_feeder_bath",
+        "reward": [
+            {
+                "subKey": "myplugin/fur_pet_bath_feeder",
+                "event": "ADD_NEW_FUR",
+                "type": "Event",
+                "rewardIcon": "set:g2042_furniture.json image:g2042_space_pet_bath",
+                "rewardName": "pet_feeder_bath_title",
+                "tab": ["set:g2042_universal_purchase.json image:img_0_takeabath"]
+            }
+        ]
+    },
+    "type": "MoneyShop",
+    "uiParams": {
+        "confirmUIName": "buyConfirm"
+    }
+}

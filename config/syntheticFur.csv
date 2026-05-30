@@ -1,0 +1,14 @@
+n_id	s_type	n_furId	s_icon	n_sort	s_rewardType	s_rewardEvent	s_rewardSubKey
+唯一ID	商品类型	家具id	家具图标	排序 （越大越在前）	物品类型	事件类型	event对应的子信息
+1	SyntheticShop	310610	set:g2042_furniture.json image:g2042_space_gold_livingroom_sofa_1	1	Event	ADD_NEW_FUR	myplugin/fur_spacegold_livingroom_sofa_1
+2	SyntheticShop	310611	set:g2042_furniture.json image:g2042_space_gold_livingroom_sofa_2	2	Event	ADD_NEW_FUR	myplugin/fur_spacegold_livingroom_sofa_2
+3	SyntheticShop	310630	set:g2042_furniture.json image:g2042_space_gold_livingroom_carpet	3	Event	ADD_NEW_FUR	myplugin/fur_spacegold_livingroom_carpet
+4	SyntheticShop	310650	set:g2042_furniture.json image:g2042_space_gold_livingroom_table	4	Event	ADD_NEW_FUR	myplugin/fur_spacegold_livingroom_table
+5	SyntheticShop	310670	set:g2042_furniture.json image:g2042_space_gold_livingroom_tv	5	Event	ADD_NEW_FUR	myplugin/fur_spacegold_livingroom_tv
+6	SyntheticShop	320610	set:g2042_furniture.json image:g2042_space_gold_kitchen_fridge	6	Event	ADD_NEW_FUR	myplugin/fur_spacegold_kitchen_fridge
+7	SyntheticShop	320620	set:g2042_furniture.json image:g2042_space_gold_kitchen_table	7	Event	ADD_NEW_FUR	myplugin/fur_spacegold_kitchen_table
+8	SyntheticShop	320630	set:g2042_furniture.json image:g2042_space_gold_kitchen_chair	8	Event	ADD_NEW_FUR	myplugin/fur_spacegold_kitchen_chair
+9	SyntheticShop	330670	set:g2042_furniture.json image:g2042_space_gold_bathroom_shower	9	Event	ADD_NEW_FUR	myplugin/fur_spacegold_bathroom_shower
+10	SyntheticShop	340620	set:g2042_furniture.json image:g2042_space_gold_bedroom_doublebed	10	Event	ADD_NEW_FUR	myplugin/fur_spacegold_bedroom_doublebed
+11	SyntheticShop	340630	set:g2042_furniture.json image:g2042_space_gold_bedroom_cabinet	11	Event	ADD_NEW_FUR	myplugin/fur_spacegold_bedroom_cabinet
+12	SyntheticShop	340640	set:g2042_furniture.json image:g2042_space_gold_bedroom_bedsidetable	12	Event	ADD_NEW_FUR	myplugin/fur_spacegold_bedroom_bedsidetable

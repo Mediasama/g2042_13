@@ -1,0 +1,40 @@
+{
+    "base": "party_random_reward_base",
+    "actorName": "g2042_pet_egg_animal_lv4.actor",
+    "shopCfg": "myplugin/party_random_reward_animal_4",
+    "passiveBuffs": [
+        {
+            "name": "myplugin/change_scale_partyitem_egg"
+        }
+    ],
+    "collider": {
+        "child": [
+            {
+                "height": 1.7,
+                "offset": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "radius": 0.7,
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "type": "Cylinder"
+            }
+        ],
+        "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "type": "Compound"
+    }
+}

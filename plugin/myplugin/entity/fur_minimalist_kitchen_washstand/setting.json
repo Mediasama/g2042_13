@@ -1,0 +1,31 @@
+{
+  "actorName": "g2042_minimalist_kitchen_washstand.actor",
+  "base": "fur_base",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 3.95,
+          "y": 1.55,
+          "z": 2.2
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

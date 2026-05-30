@@ -1,0 +1,11 @@
+{
+    "base": "hand_item_base",
+    "price": {
+        "gold": 0
+    },
+    "randomReward":{
+        "num": 1,
+        "ifReduce": false,
+        "poolType": "hand_pizza_1"
+    }
+}

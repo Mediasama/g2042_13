@@ -1,0 +1,15 @@
+{
+  "params": {
+    "area": "Business",
+    "step1": 25003
+  },
+  "remark": "判断在是否要手机手指特效",
+  "step": 25004,
+  "step_activate_func": "choosePhoneEffectGuide",
+  "step_also_finish": [
+    24004
+  ],
+  "step_listen_key": "choosePhoneEffectGuide",
+  "step_listen_type": "Special",
+  "step_strong_guide_cant_change_by_area": true
+}

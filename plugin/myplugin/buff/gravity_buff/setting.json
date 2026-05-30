@@ -1,0 +1,9 @@
+{
+	"removeBuff": [
+		"myplugin/weightlessness_buff"
+	],
+	"avoidBuff": [
+		"myplugin/gravity_buff"
+	],
+	"gravity": 0.08
+}

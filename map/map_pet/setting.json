@@ -1,0 +1,667 @@
+{
+  "uiActorLight": {
+    "subLightColor": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "mainLightColor": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "brightness": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "ambientLightColor": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    }
+  },
+  "region": {
+    "pet_area": {
+      "regionCfg": "myplugin/region_pet_shop",
+      "box": {
+        "min": {
+          "x": -100,
+          "y": 0,
+          "z": -100
+        },
+        "max": {
+          "x": 511,
+          "y": 511,
+          "z": 511
+        }
+      }
+    },
+    "bgm_area": {
+      "regionCfg": "myplugin/bgm_region_public",
+      "box": {
+        "min": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "max": {
+          "x": 511,
+          "y": 511,
+          "z": 511
+        }
+      }
+    }
+  },
+  "skyBox": [
+    {
+      "transition": 0,
+      "time": 0,
+      "texture": [
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png"
+      ]
+    }
+  ],
+  "entity": [
+    {
+      "cfg": "myplugin/door_to_pet_map001",
+      "ry": 0,
+      "pos": {
+        "x": 30,
+        "y": 11,
+        "z": 30
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_build_pet_shinei",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 30,
+        "y": 11.010000228882,
+        "z": 30
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/pet_food_feeder",
+      "ry": 240,
+      "rr": 0,
+      "pos": {
+        "x": 27.120000839233,
+        "y": 11.800000190735,
+        "z": 32.299999237061
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/pet_sleep_feeder",
+      "ry": 30,
+      "rr": 0,
+      "pos": {
+        "x": 28.89999961853,
+        "y": 11.800000190735,
+        "z": 33.599998474121
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/pet_bath_feeder",
+      "ry": -30,
+      "rr": 0,
+      "pos": {
+        "x": 31.10000038147,
+        "y": 11.800000190735,
+        "z": 33.599998474121
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/pet_atlas_board",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 30.290000915527,
+        "y": 11.010000228882,
+        "z": 14.89999961853
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/pet_water_feeder",
+      "ry": 120,
+      "rr": 0,
+      "pos": {
+        "x": 32.900001525879,
+        "y": 11.800000190735,
+        "z": 32.200000762939
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/shop_pet_feeder_food",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 30.5,
+        "y": 12,
+        "z": 43.5
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/shop_pet_feeder_water",
+      "ry": 180,
+      "rr": 0,
+      "pos": {
+        "x": 29.5,
+        "y": 12,
+        "z": 44
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/shop_pet_feeder_sleep",
+      "ry": 150,
+      "rr": 0,
+      "pos": {
+        "x": 38.200000762939,
+        "y": 12,
+        "z": 40.5
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/shop_pet_feeder_bath",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 21.638679504395,
+        "y": 12.020000457764,
+        "z": 40.887619018555
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_36",
+      "ry": 180,
+      "rr": 0,
+      "pos": {
+        "x": 4.8200001716614,
+        "y": 12.5,
+        "z": 37.299999237061
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_30",
+      "ry": 240,
+      "rr": 0,
+      "pos": {
+        "x": 1,
+        "y": 12.5,
+        "z": 34.700000762939
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_16",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": -0.30000001192093,
+        "y": 12.5,
+        "z": 30.049999237061
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_18",
+      "ry": -60,
+      "rr": 0,
+      "pos": {
+        "x": 1.0199999809265,
+        "y": 12.270000457764,
+        "z": 25.479999542236
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_house_ground",
+      "ry": 0,
+      "pos": {
+        "x": 100,
+        "y": 11,
+        "z": 100
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/decorate_pet_robot",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 43.639999389648,
+        "y": 11.020000457764,
+        "z": 30
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_showcase_animal",
+      "ry": -20,
+      "rr": 0,
+      "pos": {
+        "x": 25,
+        "y": 11.270000457764,
+        "z": 18
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_showcase_animal",
+      "ry": 120,
+      "rr": 0,
+      "pos": {
+        "x": 18.879999160767,
+        "y": 11.270000457764,
+        "z": 23.659999847412
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/shop_pet_animal",
+      "ry": 110,
+      "rr": 0,
+      "pos": {
+        "x": 18.870000839233,
+        "y": 12.10000038147,
+        "z": 23.629999160767
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/shop_pet_animal_2",
+      "ry": -30,
+      "rr": 0,
+      "pos": {
+        "x": 25,
+        "y": 12.10000038147,
+        "z": 18
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_showcase_animal",
+      "ry": 140,
+      "rr": 0,
+      "pos": {
+        "x": 21.440000534058,
+        "y": 11.270000457764,
+        "z": 20.329999923706
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/shop_pet_animal_1",
+      "ry": 130,
+      "rr": 0,
+      "pos": {
+        "x": 21.440000534058,
+        "y": 12.10000038147,
+        "z": 20.319999694824
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_display_2",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 30,
+        "y": 12.699999809265,
+        "z": 16.60000038147
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_display_1",
+      "ry": -30,
+      "rr": 0,
+      "pos": {
+        "x": 23.530000686646,
+        "y": 13.5,
+        "z": 17.360000610352
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_display_1",
+      "ry": -50,
+      "rr": 0,
+      "pos": {
+        "x": 19.89999961853,
+        "y": 13.5,
+        "z": 20.200000762939
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_display_1",
+      "ry": -66,
+      "rr": 0,
+      "pos": {
+        "x": 17.049999237061,
+        "y": 13.5,
+        "z": 24
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/shop_pet_animal_display_1",
+      "ry": -50,
+      "rr": 0,
+      "pos": {
+        "x": 20.049999237061,
+        "y": 14.800000190735,
+        "z": 20.35000038147
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/shop_pet_animal_display",
+      "ry": -66,
+      "rr": 0,
+      "pos": {
+        "x": 17.270000457764,
+        "y": 14.800000190735,
+        "z": 24.040000915527
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/shop_pet_animal_display_2",
+      "ry": -30,
+      "rr": 0,
+      "pos": {
+        "x": 23.639999389648,
+        "y": 14.800000190735,
+        "z": 17.540000915527
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_showcase_animal",
+      "ry": 25,
+      "rr": 0,
+      "pos": {
+        "x": 34.299999237061,
+        "y": 11.270000457764,
+        "z": 18
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/shop_pet_animal_3",
+      "ry": 25,
+      "rr": 0,
+      "pos": {
+        "x": 34.299999237061,
+        "y": 12.10000038147,
+        "z": 18
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_display_1",
+      "ry": 33,
+      "rr": 0,
+      "pos": {
+        "x": 36.650001525879,
+        "y": 13.5,
+        "z": 17.5
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/shop_pet_animal_display_3",
+      "ry": 33,
+      "rr": 0,
+      "pos": {
+        "x": 36.549999237061,
+        "y": 14.800000190735,
+        "z": 17.680000305176
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_showcase_animal",
+      "ry": 60,
+      "rr": 0,
+      "pos": {
+        "x": 41.299999237061,
+        "y": 11.270000457764,
+        "z": 23.639999389648
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/shop_pet_myth",
+      "ry": 50,
+      "rr": 0,
+      "pos": {
+        "x": 41.290000915527,
+        "y": 12.10000038147,
+        "z": 23.629999160767
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_display_1",
+      "ry": 65,
+      "rr": 0,
+      "pos": {
+        "x": 43,
+        "y": 13.5,
+        "z": 24.60000038147
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/shop_pet_myth_display",
+      "ry": 65,
+      "rr": 0,
+      "pos": {
+        "x": 42.819999694824,
+        "y": 14.800000190735,
+        "z": 24.64999961853
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/pet_sleep_feeder",
+      "ry": 120,
+      "rr": 0,
+      "pos": {
+        "x": 40.380001068115,
+        "y": 12.189999580383,
+        "z": 37.720001220703
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/pet_food_feeder",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 33.900001525879,
+        "y": 12.189999580383,
+        "z": 43.360000610352
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_showcase_furniture",
+      "ry": -60,
+      "rr": 0,
+      "pos": {
+        "x": 40.380001068115,
+        "y": 11.270000457764,
+        "z": 37.720001220703
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_showcase_furniture",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 33.900001525879,
+        "y": 11.270000457764,
+        "z": 43.360000610352
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_showcase_furniture",
+      "ry": 30,
+      "rr": 0,
+      "pos": {
+        "x": 26.120000839233,
+        "y": 11.270000457764,
+        "z": 43.380001068115
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/pet_water_feeder",
+      "ry": 15,
+      "rr": 0,
+      "pos": {
+        "x": 26.120000839233,
+        "y": 12.180000305176,
+        "z": 43.380001068115
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/pet_bath_feeder",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 19.5,
+        "y": 12.189999580383,
+        "z": 37.900001525879
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_showcase_furniture",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 19.5,
+        "y": 11.270000457764,
+        "z": 37.900001525879
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_display_1",
+      "ry": 50,
+      "rr": 0,
+      "pos": {
+        "x": 40.599998474121,
+        "y": 13.5,
+        "z": 20.39999961853
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_pet_showcase_animal",
+      "ry": 45,
+      "rr": 0,
+      "pos": {
+        "x": 38.400001525879,
+        "y": 11.270000457764,
+        "z": 20.39999961853
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/shop_pet_cheap_ice",
+      "ry": 45,
+      "rr": 0,
+      "pos": {
+        "x": 38.400001525879,
+        "y": 12.10000038147,
+        "z": 20.389999389648
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/shop_pet_cheap_display",
+      "ry": 50.0,
+      "rr": 0.0,
+      "pos": {
+        "x": 40.450000762939,
+        "y": 14.800000190735,
+        "z": 20.549999237061
+      },
+      "pitch": 0.0,
+      "isNew": true
+    }
+  ]
+}

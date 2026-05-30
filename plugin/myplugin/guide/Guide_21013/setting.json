@@ -1,0 +1,17 @@
+{
+  "params": {
+    "openUI": {
+      "uiData": {
+        "detail": "guide_picture_text_7",
+        "img": "set:g2042_newbie_guide.json image:img_0_comic013",
+        "title": "guide_picture_title_7"
+      },
+      "uiName": "graphic"
+    }
+  },
+  "remark": "结尾-图文",
+  "save_step": "FINISH",
+  "step": 21013,
+  "step_listen_key": "graphic",
+  "step_listen_type": "CloseUI"
+}

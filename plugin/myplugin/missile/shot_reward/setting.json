@@ -1,0 +1,16 @@
+{
+    "boundingVolume": {
+        "params": [1,1,1],
+        "type": "Box"
+    },
+    "autoRotateColliderBox": true,
+    "modelMesh": "g2042_gift.mesh",
+    "trackCamera": false,
+    "canHitRider": true,
+    "collideEntity": 1,
+    "collisionGroup": 1,
+    "collisionMask": 6,
+    "lifeTime": 12,
+    "moveSpeed": 0.6,
+    "gravity": 0.09
+}

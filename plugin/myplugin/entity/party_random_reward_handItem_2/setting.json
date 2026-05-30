@@ -1,0 +1,27 @@
+{
+    "base": "party_random_reward_base",
+    "actorName": "g2042_party_pizza.actor",
+    "shopCfg": "myplugin/party_random_reward_handItem_2",
+    "collider": {
+        "type": "Compound",
+        "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "child": [
+            {
+                "type": "Cylinder",
+                "radius": 2,
+                "height": 3,
+                "offset": { "x": 0, "y": 0, "z": -0.2 },
+                "rotation": { "x": 0, "y": 0, "z": 0 }
+            }
+        ]
+    }
+}

@@ -1,0 +1,11 @@
+n_id	n_activityId	n_sortId	n_limitCounts	s_giftName	n_initPrice	n_finalPrice	s_percent	s_giftContent	n_giftNum	s_giftIcon
+礼包ID	所属的活动ID	排序ID	限购次数	礼包名称多语言	原价	实际价格	显示折扣比	奖励物品 #隔开	物品数量	多个奖励显示的图标
+			 -1无数次					对应limited_time_gift_item的awardId		
+4001	40001	1	-1	pet_name_47	500	249	-50%	1	1	
+4002	40001	2	-1	pet_name_36	500	199	-60%	2	1	
+4003	40001	3	-1	gift_furniture_ice_name	999	299	-70%	3	1	
+4004	40002	4	-1	pet_name_58	1200	799	-33%	40011	1	
+4005	40002	5	-1	pet_name_61	1200	799	-33%	40012	1	
+4006	40002	6	-1	pet_name_44	500	249	-50%	40013	1	
+4007	40002	7	-1	gift_furniture_sapce_name	599	299	-50%	40014	1	
+4008	40002	8	-1	gift_furniture_moka_name	599	299	-50%	40015	1	

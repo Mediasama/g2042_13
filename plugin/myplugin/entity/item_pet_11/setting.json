@@ -1,0 +1,34 @@
+{
+  "base": "fur_base",
+  "viewDistance": 200,
+  "collision": false,
+  "actorName": "g2042_pet_11_1.actor",
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Box",
+        "extent": {
+          "x": 2,
+          "y": 3,
+          "z": 2
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  }
+}

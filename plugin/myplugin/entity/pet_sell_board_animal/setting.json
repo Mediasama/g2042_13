@@ -1,0 +1,52 @@
+{
+    "actorName": "empty.actor",
+    "name": "",
+    "disableCheckTouch": true,
+    "checkBlockCollision": false,
+    "checkBlockTouchEvent": false,
+    "checkEnterEvent": false,
+    "checkEnterEventOnClient": false,
+    "checkEnterEventOnServer": false,
+    "checkEntityTouchEvent": false,
+    "checkTouchEvent": false,
+    "sceneUI": {
+        "key": "petSellBoard",
+        "width": 12.8,
+        "rotate": {
+            "x": 0,
+            "y": 180,
+            "z": 0
+        },
+        "position": {
+            "x": 0,
+            "y": 2,
+            "z": 0
+        },
+        "info": {
+            "shopName": "myplugin/pet_egg_animal",
+            "title": "pet_shop_animal_random_title",
+            "items": [
+                {
+                    "quality": 1,
+                    "text": "pet_shop_animal_random_1"
+                },
+                {
+                    "quality": 2,
+                    "text": "pet_shop_animal_random_2"
+                },
+                {
+                    "quality": 3,
+                    "text": "pet_shop_animal_random_3"
+                },
+                {
+                    "quality": 4,
+                    "text": "pet_shop_animal_random_3"
+                },
+                {
+                    "quality": 5,
+                    "text": "pet_shop_animal_random_3"
+                }
+            ]
+        }
+    }
+}

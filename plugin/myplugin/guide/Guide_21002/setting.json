@@ -1,0 +1,18 @@
+{
+  "next_step": 21015,
+  "params": {
+    "openUI": {
+      "uiData": [
+        {
+          "detailText": "guide_lang_welcome_join_game_3",
+          "name": "gui_lang_pilot"
+        }
+      ],
+      "uiName": "npcDialog"
+    }
+  },
+  "remark": "开场-NPC对话1",
+  "step": 21002,
+  "step_listen_key": "npcDialog",
+  "step_listen_type": "CloseUI"
+}

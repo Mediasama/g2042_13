@@ -1,0 +1,410 @@
+{
+    "frames": {
+        "btn_0_actionchoice_normal": {
+            "frame": {
+                "x": 208,
+                "y": 1,
+                "w": 97,
+                "h": 93
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 97,
+                "h": 93
+            },
+            "sourceSize": {
+                "w": 97,
+                "h": 93
+            }
+        },
+        "btn_0_actionchoice_on": {
+            "frame": {
+                "x": 306,
+                "y": 1,
+                "w": 97,
+                "h": 93
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 97,
+                "h": 93
+            },
+            "sourceSize": {
+                "w": 97,
+                "h": 93
+            }
+        },
+        "btn_0_actionplay_normal": {
+            "frame": {
+                "x": 66,
+                "y": 1,
+                "w": 64,
+                "h": 76
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 64,
+                "h": 76
+            },
+            "sourceSize": {
+                "w": 64,
+                "h": 76
+            }
+        },
+        "btn_0_actionplay_on": {
+            "frame": {
+                "x": 1,
+                "y": 1,
+                "w": 64,
+                "h": 76
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 64,
+                "h": 76
+            },
+            "sourceSize": {
+                "w": 64,
+                "h": 76
+            }
+        },
+        "btn_0_analogstick_normal": {
+            "frame": {
+                "x": 131,
+                "y": 1,
+                "w": 76,
+                "h": 76
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 76,
+                "h": 76
+            },
+            "sourceSize": {
+                "w": 76,
+                "h": 76
+            }
+        },
+        "btn_0_balloon_ordinary": {
+            "frame": {
+                "x": 425,
+                "y": 104,
+                "w": 105,
+                "h": 102
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 105,
+                "h": 102
+            },
+            "sourceSize": {
+                "w": 105,
+                "h": 102
+            }
+        },
+        "btn_0_balloon_special": {
+            "frame": {
+                "x": 319,
+                "y": 104,
+                "w": 105,
+                "h": 102
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 105,
+                "h": 102
+            },
+            "sourceSize": {
+                "w": 105,
+                "h": 102
+            }
+        },
+        "btn_0_basketball_normal": {
+            "frame": {
+                "x": 637,
+                "y": 104,
+                "w": 118,
+                "h": 118
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 118,
+                "h": 118
+            },
+            "sourceSize": {
+                "w": 118,
+                "h": 118
+            }
+        },
+        "btn_0_basketball_on": {
+            "frame": {
+                "x": 756,
+                "y": 104,
+                "w": 118,
+                "h": 118
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 118,
+                "h": 118
+            },
+            "sourceSize": {
+                "w": 118,
+                "h": 118
+            }
+        },
+        "btn_0_drink_ordinary": {
+            "frame": {
+                "x": 213,
+                "y": 104,
+                "w": 105,
+                "h": 102
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 105,
+                "h": 102
+            },
+            "sourceSize": {
+                "w": 105,
+                "h": 102
+            }
+        },
+        "btn_0_drink_special": {
+            "frame": {
+                "x": 107,
+                "y": 104,
+                "w": 105,
+                "h": 102
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 105,
+                "h": 102
+            },
+            "sourceSize": {
+                "w": 105,
+                "h": 102
+            }
+        },
+        "btn_0_jump_normal": {
+            "frame": {
+                "x": 368,
+                "y": 223,
+                "w": 179,
+                "h": 179
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 179,
+                "h": 179
+            },
+            "sourceSize": {
+                "w": 179,
+                "h": 179
+            }
+        },
+        "btn_0_noeating_normal": {
+            "frame": {
+                "x": 120,
+                "y": 223,
+                "w": 118,
+                "h": 118
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 118,
+                "h": 118
+            },
+            "sourceSize": {
+                "w": 118,
+                "h": 118
+            }
+        },
+        "btn_0_noeating_on": {
+            "frame": {
+                "x": 1,
+                "y": 223,
+                "w": 118,
+                "h": 118
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 118,
+                "h": 118
+            },
+            "sourceSize": {
+                "w": 118,
+                "h": 118
+            }
+        },
+        "btn_0_pickup_cancel": {
+            "frame": {
+                "x": 722,
+                "y": 1,
+                "w": 105,
+                "h": 102
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 105,
+                "h": 102
+            },
+            "sourceSize": {
+                "w": 105,
+                "h": 102
+            }
+        },
+        "btn_0_pizza_ordinary": {
+            "frame": {
+                "x": 404,
+                "y": 1,
+                "w": 105,
+                "h": 102
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 105,
+                "h": 102
+            },
+            "sourceSize": {
+                "w": 105,
+                "h": 102
+            }
+        },
+        "btn_0_pizza_special": {
+            "frame": {
+                "x": 510,
+                "y": 1,
+                "w": 105,
+                "h": 102
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 105,
+                "h": 102
+            },
+            "sourceSize": {
+                "w": 105,
+                "h": 102
+            }
+        },
+        "btn_0_ride_normal": {
+            "frame": {
+                "x": 1,
+                "y": 104,
+                "w": 105,
+                "h": 102
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 105,
+                "h": 102
+            },
+            "sourceSize": {
+                "w": 105,
+                "h": 102
+            }
+        },
+        "btn_0_ride_on": {
+            "frame": {
+                "x": 616,
+                "y": 1,
+                "w": 105,
+                "h": 102
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 105,
+                "h": 102
+            },
+            "sourceSize": {
+                "w": 105,
+                "h": 102
+            }
+        },
+        "btn_0_skill": {
+            "frame": {
+                "x": 531,
+                "y": 104,
+                "w": 105,
+                "h": 102
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 105,
+                "h": 102
+            },
+            "sourceSize": {
+                "w": 105,
+                "h": 102
+            }
+        },
+        "img_0_bottom_action": {
+            "frame": {
+                "x": 239,
+                "y": 223,
+                "w": 128,
+                "h": 103
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 128,
+                "h": 103
+            },
+            "sourceSize": {
+                "w": 128,
+                "h": 103
+            }
+        },
+        "img_0_bottom_analogstick_normal": {
+            "frame": {
+                "x": 548,
+                "y": 223,
+                "w": 227,
+                "h": 227
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 227,
+                "h": 227
+            },
+            "sourceSize": {
+                "w": 227,
+                "h": 227
+            }
+        }
+    },
+    "meta": {
+        "image": "g2042_operation_button.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 875,
+            "h": 451
+        },
+        "scale": "1",
+        "type": "frame"
+    }
+}

@@ -1,0 +1,38 @@
+{
+  "actorName": "g2042_minimalist_bedroom_bedsidetable.actor",
+  "base": "fur_base",
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 1.35,
+          "y": 1.35,
+          "z": 1.2
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+          "type": "Cylinder",
+          "radius": 0.4,
+          "height": 2.2,
+          "offset": { "x": 0, "y": 0, "z": 0 },
+          "rotation": { "x": 0, "y": 0, "z": 0 }
+      }
+    ],
+    "type": "Compound"
+  },
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

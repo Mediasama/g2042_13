@@ -1,0 +1,12 @@
+{
+    "type":"Buff",
+    "buffCfg": "myplugin/hand_item_pizza",
+    "target": "self",
+    "buffTime": 40,
+    "castAction": "eat",
+    "castActionTime": 20,
+    "pos": "itemSkill",
+    "icon": "set:g2042_operation_button.json image:btn_0_pizza_ordinary",
+    "pushImage" : "set:g2042_operation_button.json image:btn_0_pizza_ordinary",
+    "callBackSelfDefineSkill": "useHandItems"
+}

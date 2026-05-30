@@ -1,0 +1,7 @@
+{
+    "attachPointIndex": 1,
+    "removeBuff": [
+        "myplugin/use_attach_point_index_1"
+    ],
+    "clearRideRemove": true
+}

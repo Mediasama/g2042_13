@@ -1,0 +1,10 @@
+{
+  "params": {
+    "step1": 25002
+  },
+  "remark": "装修判断是否执行25002",
+  "step": 22006,
+  "step_activate_func": "checkExecutePhoneGuide",
+  "step_listen_key": "checkExecutePhoneGuide",
+  "step_listen_type": "Special"
+}

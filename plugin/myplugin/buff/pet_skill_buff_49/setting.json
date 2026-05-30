@@ -1,0 +1,12 @@
+{
+    "jumpSpeed": 0.5,
+    "removeBuff": [
+        "myplugin/pet_skill_buff_49",
+        "myplugin/pet_skill_buff_49_start"
+    ],
+    "sync": "other",
+    "skin": {
+        "effect": 1
+    },
+    "actorAlpha": 0.6
+}

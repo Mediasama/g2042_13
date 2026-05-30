@@ -1,0 +1,48 @@
+{
+    "base": "decorate_base",
+    "isStatic": 0,
+    "actorName": "empty.actor",
+    "collision": true,
+        "centerBtns": [
+            {
+                "text": "",
+                "image": "set:g2042_common.json image:btn_0_shop",
+                "shopCfg": "myplugin/hand_text_1",
+                "imageSize": {
+                    "width": "120",
+                    "height": "120"
+                },
+                "widgetFileName": "widget_button_image_center",
+                "enableTextBorder": true
+            }
+        ],
+    "collider": {
+        "type": "Compound",
+        "offset": {
+            "x": 0,
+            "y": -12.5,
+            "z": 0
+        },
+        "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "child": [
+            {
+                "type": "Sphere",
+                "radius": 15,
+                "offset": {
+                    "x": 0,
+                    "y": -14.08,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            }
+        ]
+    }
+}

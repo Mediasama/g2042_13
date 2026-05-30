@@ -1,0 +1,19 @@
+{
+    "forPlayer": true,
+    "avoidBuff": [
+        "myplugin/roller_run_buff"
+    ],
+    "moveFactor": 1,
+    "skin": {
+        "custom_shoes": "g2042_skate"
+    },
+    "actionMap": {
+        "sprint": "g2042_skate",
+        "run": "g2042_skate",
+        "g2042_pizza_run": "g2042_pizza_skate",
+        "g2042_pizza_walk": "g2042_pizza_skate"
+    },
+    "skateCamera":{
+        "skateCameraDis": 0.3
+    }
+}

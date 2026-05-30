@@ -1,0 +1,39 @@
+{
+    "actorName": "g2020_fru_chairs4.actor",
+    "name": "",
+    "skin": {
+        "body": "12"
+    },
+    "interactionUI": {
+        "cfgKey": "interactionUI",
+        "centerBtns": [
+            {
+                "text": "",
+                "image": "set:g2042_common.json image:btn_0_shop",
+                "shopCfg": "myplugin/hand_text_1",
+                "imageSize": {
+                    "width": "60",
+                    "height": "60"
+                },
+                "widgetFileName": "widget_button_image_center",
+                "enableTextBorder": true
+            }
+        ],
+        "followParams": {
+            "followScenePos": false,
+            "offset": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            }
+        }
+    },
+    "interaction": {
+        "radius": 5,
+        "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        }
+    }
+}

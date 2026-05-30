@@ -1,0 +1,52 @@
+
+
+language_start:party
+
+ui_party_create_room_name=Mutlu partiler
+ui_party_create_room_desc=Lütfen gel ve benimle oyna!
+ui_create_a_party=[Parti]▢FF39F3FF{.}▢FF39F3FF bir parti oluşturdu, gelin ve birlikte oynayın!
+tip_party_new_egg=[Parti]▢FF39F3FF{.}▢FF39F3FF açılıyor▢FFFF8400 Lav Yumurtası▢FF39F3FF, gelin ▢FFFF8400 hediyesini▢FF39F3FF alın!
+ui_party_player_max=parti dolu
+ui_party_over=Parti bitti
+ui_party_almost_over=Parti bir dakika içinde bitti
+ui_party_host=Ev sahibi
+ui_party_kick=dışarı atmak
+tip_party_leave_confirm=Partiden ayrılmak istediğinden emin misin?
+tip_party_no_party=Gelin ve kendi partinizi yaratın!
+gui_party_map_name=Japon kaplıcası
+gui_party_remain_time=Partinin kalan süresi: {.}dk
+
+ui_create_party_fail_3=Oluşturulamadı, hata: {.}
+
+ui_lang_show=Dil: {.}
+gui_partying_tip=<▢FFFFD700{.}▢FFFFFFFF> adlı kişinin partisine katılmak
+ui_party_main_title2=Popüler partiler
+ui_party_main_title1=en iyi parti
+ui_party_main_title3=arkadaşlar partisi
+ui_party_main_title5=Bir parti bul
+ui_party_main_create_party=oluşturmak
+ui_party_main_setting_party=Kurulum
+ui_party_main_join_btn=Katılmak
+ui_party_help_title=Oyun tanıtımı
+ui_party_help_content=1. Partiye katılın ve daha fazla yeni arkadaşla tanışın! \n2. Bir parti oluşturun ve arkadaşlarınızı birlikte oynamaya davet edin! \n3. Parti sınırlı evcil hayvan yumurtalarını açın ve mutluluğu arkadaşlarınızla paylaşın!
+ui_party_create_title1=Parti oluştur
+ui_party_create_title2=Parti ismi
+ui_party_create_title3=Parti açıklaması
+ui_party_setting_title=Parti ayarları
+
+gui_give_love_fail=Başarısız gibi, günde yalnızca bir kez beğenebilirsin!
+ui_inability_give_love=Beğenebilmen için ada seviyen 10. seviye olmalı!
+gui_give_love_success=Başarı gibi!
+ui_create_party_fail_1=Zaten kendi partimde
+ui_create_party_fail_2=Parti oluşturulamadı
+ui_abnormal_exit_1=Partiden ayrılmanız istendi! {.} saniye içinde otomatik olarak çık
+ui_abnormal_exit_2=Parti bitti ve evinize döndünüz!
+gui_join_party_fail_1=Parti üst sınıra ulaştı, lütfen daha sonra deneyin!
+gui_join_party_fail_2=Katılamadı, parti bitti!
+gui_join_party_fail_3=katılamadı
+
+tip_party_master_jump_confirm=Parti sahibi ayrılırsa, mevcut parti erken biter
+ui_party_main_back_party=Partime dön
+ui_party_over_manual=Parti sahibi partiyi erken kapattı
+
+language_end:party

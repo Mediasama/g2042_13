@@ -1,0 +1,7 @@
+{
+  "base": "hand_buff_juice_1",
+  "skin": {
+    "custom_hand": "g2042_juice_2"
+  },
+  "skill": "myplugin/user_hand_fridge_drink_red"
+}

@@ -1,0 +1,9 @@
+n_id	n_poolType	n_type	n_num	n_weight
+唯一ID	池子类型	奖励类型(entity)	数量	权重
+2001	OTHER_ITEMS	party_random_reward_gold_1	1	100
+2002	OTHER_ITEMS	party_random_reward_gold_2	1	50
+2003	OTHER_ITEMS	party_random_reward_gold_3	1	50
+2004	OTHER_ITEMS	party_random_reward_gold_4	1	20
+2005	OTHER_ITEMS	party_random_reward_gold_5	1	10
+2006	OTHER_ITEMS	party_random_reward_handItem_1	1	50
+2007	OTHER_ITEMS	party_random_reward_handItem_2	1	50

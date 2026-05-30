@@ -1,0 +1,38 @@
+{
+    "actorName": "g2042_manor_decoration.actor",
+    "isStatic": 0,
+    "autoRotateColliderBox": true,
+    "boundingVolume": {
+        "params": [
+            {
+                "params": [
+                    1,
+                    2,
+                    1
+                ],
+                "type": "VerticalBox"
+            }
+        ],
+        "type": "Composite"
+    },
+    "edgeConfig": {
+        "color": [
+          1,
+          1,
+          0.4,
+          1
+        ],
+        "lineWidth": 0.035,
+        "distance": 5
+      },
+    "canClick": true,
+    "clickProps": [
+        {
+            "func": "editOutFace"
+        }
+    ],
+    "name": "",
+    "skin": {
+        "body": "1"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "base": "hand_item_water_green",
+    "effect": {
+      "effect": "g2042_balloon_heart.effect",
+      "pos": {
+        "x": 0,
+        "y": 0.5,
+        "z": 0
+      },
+      "yaw": 0
+    }
+}

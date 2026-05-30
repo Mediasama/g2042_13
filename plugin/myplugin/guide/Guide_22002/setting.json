@@ -1,0 +1,20 @@
+{
+  "next_step": 22010,
+  "params": {
+    "openUI": {
+      "uiData": {
+        "detail": "guide_picture_text_2",
+        "img": "set:g2042_newbie_guide.json image:img_0_comic08",
+        "title": "guide_picture_title_2"
+      },
+      "uiName": "graphic"
+    }
+  },
+  "reconnect": {
+    "activate_func": "jump2DecGuidePos"
+  },
+  "remark": "装修-图文1",
+  "step": 22002,
+  "step_listen_key": "graphic",
+  "step_listen_type": "CloseUI"
+}

@@ -1,0 +1,71 @@
+{
+  "limit": {
+    "num": 1
+  },
+  "price": {
+    "gDiamonds": 398
+  },
+  "shopDisplay": {
+    "?advertisingImg": "左侧大的宣传图",
+    "advertisingImg": "set:g2042_advertising.json image:img_0_illustrations_5",
+    "?valueDesc": "价值标题多语言",
+    "valueDesc": "gui_recommend_pet_42_80_value",
+    "coinName": "gDiamonds",
+    "bottomTips": "gui_recommend_bottom_tips_house_ice",
+    "rewardTitle": "gui_recommend_reward_title_house_ice"
+  },
+  "?triggerUserIds": "玩家账号ID尾号两位的数值",
+  "triggerUserIds": [44,48],
+  "?NoPetIds": "玩家无某只宠物（配置宠物的cfgId）",
+  "NoPetIds": [21],
+  "?havePetNum": "拥有宠物数量大于某数值",
+  "havePetNum": 1,
+  "?triggerCount": "各个条件的触发次数配置",
+  "triggerCount": {
+    "getPet": 1
+  },
+  "rewardParams": {
+    "reward": [
+      {
+        "name": "house_auth_5",
+        "type": "Privilege",
+        "count": -1,
+        "rewardIcon": "set:g2042_house.json image:house_4",
+        "?frameImg": "物品边框图片 蓝色，绿色，紫色...",
+        "frameImg": "set:g2042_transaction.json image:img_9_orange",
+        "bg": "set:g2042_pet_bag.json image:img_0_card_orange"
+      },
+      {
+        "subKey": "myplugin/fur_ice_bedroom_doublebed",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_furniture.json image:g2042_snow_bedroom_doublebed",
+        "?frameImg": "物品边框图片 蓝色，绿色，紫色...",
+        "frameImg": "set:g2042_transaction.json image:img_9_orange",
+        "bg": "set:g2042_pet_bag.json image:img_0_card_orange"
+      },
+      {
+        "subKey": "myplugin/fur_ice_livingroom_table",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_furniture.json image:g2042_snow_livingroom_table",
+        "?frameImg": "物品边框图片 蓝色，绿色，紫色...",
+        "frameImg": "set:g2042_transaction.json image:img_9_orange",
+        "bg": "set:g2042_pet_bag.json image:img_0_card_orange"
+      }
+    ]
+  },
+  "type": "MoneyShop",
+  "uiParams": {
+      "confirmUIName": "shopDialog",
+      "args": {
+          "title": "buy_confirm_tip",
+          "content": "buy_furniture_ice_contents",
+          "confirm": "buy_sure",
+          "cancel": "buy_cancel"
+      }
+  },
+  "?showTime": "礼包存在时间，单位：秒",
+  "showTime": 10800,
+  "entranceIcon": "set:g2042_main_interface.json image:btn_0_limited_time_package"
+}

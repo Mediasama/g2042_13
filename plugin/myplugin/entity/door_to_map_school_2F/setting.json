@@ -1,0 +1,52 @@
+{
+  "actorName": "g2042_air.actor",
+  "base": "base_door",
+  "enterEntityParams": {
+    "functionName": "teleportMapPos",
+    "pitch": 0,
+    "map": "map_school",
+      "pos": {
+        "x": 61.61,
+        "y": 11.01,
+        "z": 42.00
+      },
+    "yaw": 90
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  },
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Box",
+        "extent": {
+          "x": 6,
+          "y": 8,
+          "z": 3
+        },
+        "offset": {
+          "x": 0,
+          "y": -2,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+[
+    {
+        "coinName": "gold",
+        "icon": "set:g2042_common.json image:img_0_gold"
+    },
+    {
+        "coinName": "star",
+        "icon": "set:g2042_common.json image:img_0_star"
+    }
+]

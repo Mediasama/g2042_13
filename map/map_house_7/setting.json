@@ -1,0 +1,277 @@
+{
+  "uiActorLight": {
+    "subLightColor": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "mainLightColor": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "brightness": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "ambientLightColor": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    }
+  },
+  "skyBox": [
+    {
+      "transition": 0,
+      "time": 0,
+      "texture": [
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png"
+      ]
+    }
+  ],
+  "region": {
+    "bgm_area": {
+      "regionCfg": "myplugin/bgm_region_home",
+      "box": {
+        "min": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "max": {
+          "x": 511,
+          "y": 511,
+          "z": 511
+        }
+      }
+    }
+  },
+  "outDecorBasePos": {
+    "x": 100,
+    "y": 160,
+    "z": 100
+  },
+  "innerHouseMap": true,
+  "floor2Height": 6,
+  "floor1Height": 6,
+  "entity": [
+    {
+      "cfg": "myplugin/decorate_interior_7",
+      "ry": 0,
+      "pos": {
+        "x": 100,
+        "y": 10.9,
+        "z": 100
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/door_inside_1",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 100,
+        "y": 11,
+        "z": 114.5
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/decorate_interior_ground_1",
+      "ry": 0,
+      "pos": {
+        "x": 100,
+        "y": 10.9,
+        "z": 100
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/decorate_house_ground",
+      "ry": 0,
+      "pos": {
+        "x": 100,
+        "y": 10.9,
+        "z": 100
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/interior_collision/house_7_2_collision_1",
+      "ry": 0,
+      "pos": {
+        "x": 100,
+        "y": 10.9,
+        "z": 100
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/interior_collision/house_7_1_collision_2",
+      "ry": 0,
+      "pos": {
+        "x": 100,
+        "y": 10.9,
+        "z": 100
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/interior_collision/house_7_1_collision_3",
+      "ry": 0,
+      "pos": {
+        "x": 100,
+        "y": 10.9,
+        "z": 100
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/interior_collision/house_7_1_collision_4",
+      "ry": 0,
+      "pos": {
+        "x": 100,
+        "y": 10.9,
+        "z": 100
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/interior_collision/house_7_1_collision_5",
+      "ry": 0,
+      "pos": {
+        "x": 100,
+        "y": 10.9,
+        "z": 100
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/interior_collision/house_7_1_collision_1",
+      "ry": 0,
+      "pos": {
+        "x": 100,
+        "y": 10.9,
+        "z": 100
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/interior_collision/house_7_2_collision_2",
+      "ry": 0,
+      "pos": {
+        "x": 100,
+        "y": 10.9,
+        "z": 100
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/interior_collision/house_7_2_collision_3",
+      "ry": 0,
+      "pos": {
+        "x": 100,
+        "y": 10.9,
+        "z": 100
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/interior_collision/house_7_2_collision_4",
+      "ry": 0,
+      "pos": {
+        "x": 100,
+        "y": 10.9,
+        "z": 100
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/interior_collision/house_7_2_collision_5",
+      "ry": 0,
+      "pos": {
+        "x": 100,
+        "y": 10.9,
+        "z": 100
+      },
+      "pitch": 0
+    }
+  ],
+  "diyCameraMode": {
+    "normalInner": {
+      "yaw": 0,
+      "smooth": 0,
+      "reachDistance": 6.5,
+      "pitch": 45,
+      "personView": 3,
+      "edit": false,
+      "distance": 6,
+      "canSwitch": false
+    },
+    "editOut": {
+      "yaw": 180,
+      "smooth": 0,
+      "reachDistance": 30,
+      "pos": {
+        "x": 100,
+        "y": 165,
+        "z": 103
+      },
+      "pitch": 45,
+      "personView": 4,
+      "offset": {
+        "x": {
+          "min": 91,
+          "max": 109
+        },
+        "y": {
+          "min": 161,
+          "max": 205
+        },
+        "z": {
+          "min": 95,
+          "max": 118
+        }
+      },
+      "edit": true,
+      "distance": 10,
+      "canSwitch": false
+    },
+    "editInner": {
+      "yaw": 180,
+      "smooth": 0,
+      "reachDistance": 30,
+      "pos": {
+        "x": 102.5,
+        "y": 24,
+        "z": 117.5
+      },
+      "pitch": 45,
+      "personView": 4,
+      "offset": {
+        "x": {
+          "min": 89,
+          "max": 116
+        },
+        "y": {
+          "min": 11,
+          "max": 50
+        },
+        "z": {
+          "min": 85,
+          "max": 115
+        }
+      },
+      "edit": true,
+      "distance": 5,
+      "canSwitch": false
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "next_step": 21016,
+  "params": {
+    "startingFund": 1500,
+    "openUI": {
+      "uiData": [
+        {
+          "actorName": "g2042_gold.actor",
+          "count": 1500
+        }
+      ],
+      "uiName": "obtainRewardDialog"
+    }
+  },
+  "endParams": {
+    "hideChatMain": true
+  },
+  "remark": "送房子首付+获得金币弹窗",
+  "step": 21015,
+  "step_activate_func": "obtainHouseFund",
+  "step_listen_key": "obtainRewardDialog",
+  "step_listen_type": "CloseUI",
+  "step_save_listen_key": "addCurrency_gold_1500",
+  "step_save_listen_type": "Special"
+}

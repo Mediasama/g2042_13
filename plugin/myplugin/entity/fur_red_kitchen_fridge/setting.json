@@ -1,0 +1,36 @@
+{
+  "actorName": "g2042_import_red_kitchen_fridge.actor",
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "buyItem",
+      "shopCfg": "myplugin/hand_fridge_1"
+    }
+  ],
+  "canClick": true,
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 1.8,
+          "y": 3.25,
+          "z": 1.5
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

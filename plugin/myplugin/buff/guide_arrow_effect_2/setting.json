@@ -1,0 +1,13 @@
+{
+    "base": "guide_arrow_effect",
+    "effect": {
+        "effect": "g2042_guide_arrow.effect",
+        "once": true,
+        "pos": {
+            "x": 0,
+            "y": 2.5,
+            "z": 0
+        },
+        "yaw": 0
+    }
+}

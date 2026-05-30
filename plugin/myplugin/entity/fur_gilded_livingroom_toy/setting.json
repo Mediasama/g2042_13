@@ -1,0 +1,77 @@
+{
+  "actorName": "g2042_gilded_livingroom_toy.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "base": "fur_base_outline",
+  "attachPoints": [
+    {
+      "bone": "Bone001",
+      "name": "Bone001",
+      "position": {
+        "x": 0.8,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": -90
+      }
+    }
+  ],
+  "ridePos": [
+    {
+      "attachPoint": "Bone001",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.5,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "g2042_swing"
+      },
+      "rideAction": {
+        "base": "run"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0.4,
+        "z": 0
+      },
+      "view": true,
+      "yaw": 0
+    }
+  ],
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "type": "Cylinder",
+        "radius": 0.6,
+        "height": 0.4,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

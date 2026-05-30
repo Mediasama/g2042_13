@@ -1,0 +1,23 @@
+{
+    "preCondition": [
+        {
+            "compType": "==",
+            "value": false,
+            "valueKey": "checkPetNumOverflow",
+            "failTips": "gui_max_pet_num"
+        },
+        {
+            "compType": "==",
+            "value": true,
+            "valueKey": "checkCanPickPartyEggAnyMoreRewards"
+        }
+    ],
+    "rewardParams": {
+        "reason": "party_buy_egg_random_reward",
+        "reward": []
+    },
+    "price": {
+        "gold": 0
+    },
+    "type": "MoneyShop"
+}

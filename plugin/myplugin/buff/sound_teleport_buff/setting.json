@@ -1,0 +1,12 @@
+{
+  "sound": {
+    "sound": "/sound/g2042_teleport.mp3",
+    "loop": true,
+    "volume": 1.5,
+    "rollOffType": "LINEAR",
+    "distance": [
+      2.7,
+      2.7
+    ]
+  }
+}

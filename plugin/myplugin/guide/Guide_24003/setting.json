@@ -1,0 +1,11 @@
+{
+  "remark": "完成宠物引导-去装修引导手机UI引导",
+  "step": 24003,
+  "step_also_finish": [
+    25003
+  ],
+  "step_effect": 990,
+  "step_listen_key": "Living",
+  "step_listen_type": "EnterRegion",
+  "step_strong_guide_cant_change_by_area": true
+}

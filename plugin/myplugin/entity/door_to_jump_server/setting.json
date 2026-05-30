@@ -1,0 +1,24 @@
+{
+  "actorName": "g2042_party_door_to_sever.actor",
+  "base": "base_door",
+  "enterEntityParams": {
+    "functionName": "jumpServer"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  },
+  "boundingVolume": {
+    "params": [
+      {
+        "params": [
+          2,
+          2.5,
+          2.6
+        ],
+        "type": "VerticalBox"
+      }
+    ],
+    "type": "Composite"
+  }
+}

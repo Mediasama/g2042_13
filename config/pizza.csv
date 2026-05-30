@@ -1,0 +1,66 @@
+Id	pizzaName	buffName	subBuff1	subBuff2	subBuff3	subBuff4	subBuff5	subBuff6
+配方序号	披萨名称	buff名称	番茄酱	奶酪	香肠	苹果	叶子	巧克力酱
+1		myplugin/food_buff_ok_pizza						
+2		myplugin/food_buff_ok_pizza_01	myplugin/food_buff_changzai_1					
+3		myplugin/food_buff_ok_pizza_02		myplugin/food_buff_changzai_2				
+4		myplugin/food_buff_ok_pizza_03			myplugin/food_buff_changzai_3			
+5		myplugin/food_buff_ok_pizza_04				myplugin/food_buff_changzai_4		
+6		myplugin/food_buff_ok_pizza_05					myplugin/food_buff_changzai_5	
+7		myplugin/food_buff_ok_pizza_06						myplugin/food_buff_changzai_6
+8		myplugin/food_buff_ok_pizza_07	myplugin/food_buff_changzai_1	myplugin/food_buff_changzai_2				
+9	gui_test_pizza_name_08	myplugin/food_buff_ok_pizza_08	myplugin/food_buff_changzai_1		myplugin/food_buff_changzai_3			
+10		myplugin/food_buff_ok_pizza_09	myplugin/food_buff_changzai_1			myplugin/food_buff_changzai_4		
+11		myplugin/food_buff_ok_pizza_10	myplugin/food_buff_changzai_1				myplugin/food_buff_changzai_5	
+12		myplugin/food_buff_ok_pizza_11	myplugin/food_buff_changzai_1					myplugin/food_buff_changzai_6
+13		myplugin/food_buff_ok_pizza_12		myplugin/food_buff_changzai_2	myplugin/food_buff_changzai_3			
+14		myplugin/food_buff_ok_pizza_13		myplugin/food_buff_changzai_2		myplugin/food_buff_changzai_4		
+15		myplugin/food_buff_ok_pizza_14		myplugin/food_buff_changzai_2			myplugin/food_buff_changzai_5	
+16		myplugin/food_buff_ok_pizza_15		myplugin/food_buff_changzai_2				myplugin/food_buff_changzai_6
+17		myplugin/food_buff_ok_pizza_16			myplugin/food_buff_changzai_3	myplugin/food_buff_changzai_4		
+18		myplugin/food_buff_ok_pizza_17			myplugin/food_buff_changzai_3		myplugin/food_buff_changzai_5	
+19		myplugin/food_buff_ok_pizza_18			myplugin/food_buff_changzai_3			myplugin/food_buff_changzai_6
+20		myplugin/food_buff_ok_pizza_19				myplugin/food_buff_changzai_4	myplugin/food_buff_changzai_5	
+21		myplugin/food_buff_ok_pizza_20				myplugin/food_buff_changzai_4		myplugin/food_buff_changzai_6
+22		myplugin/food_buff_ok_pizza_21					myplugin/food_buff_changzai_5	myplugin/food_buff_changzai_6
+23	gui_test_pizza_name_22	myplugin/food_buff_ok_pizza_22	myplugin/food_buff_changzai_1	myplugin/food_buff_changzai_2	myplugin/food_buff_changzai_3			
+24		myplugin/food_buff_ok_pizza_23	myplugin/food_buff_changzai_1	myplugin/food_buff_changzai_2		myplugin/food_buff_changzai_4		
+25		myplugin/food_buff_ok_pizza_24	myplugin/food_buff_changzai_1	myplugin/food_buff_changzai_2			myplugin/food_buff_changzai_5	
+26	gui_test_pizza_name_25	myplugin/food_buff_ok_pizza_25	myplugin/food_buff_changzai_1	myplugin/food_buff_changzai_2				myplugin/food_buff_changzai_6
+27		myplugin/food_buff_ok_pizza_26	myplugin/food_buff_changzai_1		myplugin/food_buff_changzai_3	myplugin/food_buff_changzai_4		
+28		myplugin/food_buff_ok_pizza_27	myplugin/food_buff_changzai_1		myplugin/food_buff_changzai_3		myplugin/food_buff_changzai_5	
+29		myplugin/food_buff_ok_pizza_28	myplugin/food_buff_changzai_1		myplugin/food_buff_changzai_3			myplugin/food_buff_changzai_6
+30		myplugin/food_buff_ok_pizza_29	myplugin/food_buff_changzai_1			myplugin/food_buff_changzai_4	myplugin/food_buff_changzai_5	
+31		myplugin/food_buff_ok_pizza_30	myplugin/food_buff_changzai_1			myplugin/food_buff_changzai_4		myplugin/food_buff_changzai_6
+32		myplugin/food_buff_ok_pizza_31	myplugin/food_buff_changzai_1				myplugin/food_buff_changzai_5	myplugin/food_buff_changzai_6
+33		myplugin/food_buff_ok_pizza_32		myplugin/food_buff_changzai_2	myplugin/food_buff_changzai_3	myplugin/food_buff_changzai_4		
+34		myplugin/food_buff_ok_pizza_33		myplugin/food_buff_changzai_2	myplugin/food_buff_changzai_3		myplugin/food_buff_changzai_5	
+35		myplugin/food_buff_ok_pizza_34		myplugin/food_buff_changzai_2	myplugin/food_buff_changzai_3			myplugin/food_buff_changzai_6
+36	gui_test_pizza_name_35	myplugin/food_buff_ok_pizza_35		myplugin/food_buff_changzai_2		myplugin/food_buff_changzai_4	myplugin/food_buff_changzai_5	
+37		myplugin/food_buff_ok_pizza_36		myplugin/food_buff_changzai_2		myplugin/food_buff_changzai_4		myplugin/food_buff_changzai_6
+38		myplugin/food_buff_ok_pizza_37		myplugin/food_buff_changzai_2			myplugin/food_buff_changzai_5	myplugin/food_buff_changzai_6
+39		myplugin/food_buff_ok_pizza_38			myplugin/food_buff_changzai_3	myplugin/food_buff_changzai_4	myplugin/food_buff_changzai_5	
+40		myplugin/food_buff_ok_pizza_39			myplugin/food_buff_changzai_3	myplugin/food_buff_changzai_4		myplugin/food_buff_changzai_6
+41		myplugin/food_buff_ok_pizza_40			myplugin/food_buff_changzai_3		myplugin/food_buff_changzai_5	myplugin/food_buff_changzai_6
+42	gui_test_pizza_name_41	myplugin/food_buff_ok_pizza_41				myplugin/food_buff_changzai_4	myplugin/food_buff_changzai_5	myplugin/food_buff_changzai_6
+43		myplugin/food_buff_ok_pizza_42	myplugin/food_buff_changzai_1	myplugin/food_buff_changzai_2	myplugin/food_buff_changzai_3	myplugin/food_buff_changzai_4		
+44		myplugin/food_buff_ok_pizza_43	myplugin/food_buff_changzai_1	myplugin/food_buff_changzai_2	myplugin/food_buff_changzai_3		myplugin/food_buff_changzai_5	
+45		myplugin/food_buff_ok_pizza_44	myplugin/food_buff_changzai_1	myplugin/food_buff_changzai_2	myplugin/food_buff_changzai_3			myplugin/food_buff_changzai_6
+46		myplugin/food_buff_ok_pizza_45	myplugin/food_buff_changzai_1	myplugin/food_buff_changzai_2		myplugin/food_buff_changzai_4	myplugin/food_buff_changzai_5	
+47		myplugin/food_buff_ok_pizza_46	myplugin/food_buff_changzai_1	myplugin/food_buff_changzai_2		myplugin/food_buff_changzai_4		myplugin/food_buff_changzai_6
+48	gui_test_pizza_name_47	myplugin/food_buff_ok_pizza_47	myplugin/food_buff_changzai_1	myplugin/food_buff_changzai_2			myplugin/food_buff_changzai_5	myplugin/food_buff_changzai_6
+49	gui_test_pizza_name_48	myplugin/food_buff_ok_pizza_48	myplugin/food_buff_changzai_1		myplugin/food_buff_changzai_3	myplugin/food_buff_changzai_4	myplugin/food_buff_changzai_5	
+50		myplugin/food_buff_ok_pizza_49	myplugin/food_buff_changzai_1		myplugin/food_buff_changzai_3	myplugin/food_buff_changzai_4		myplugin/food_buff_changzai_6
+51		myplugin/food_buff_ok_pizza_50	myplugin/food_buff_changzai_1		myplugin/food_buff_changzai_3		myplugin/food_buff_changzai_5	myplugin/food_buff_changzai_6
+52		myplugin/food_buff_ok_pizza_51	myplugin/food_buff_changzai_1			myplugin/food_buff_changzai_4	myplugin/food_buff_changzai_5	myplugin/food_buff_changzai_6
+53		myplugin/food_buff_ok_pizza_52		myplugin/food_buff_changzai_2	myplugin/food_buff_changzai_3	myplugin/food_buff_changzai_4	myplugin/food_buff_changzai_5	
+54		myplugin/food_buff_ok_pizza_53		myplugin/food_buff_changzai_2	myplugin/food_buff_changzai_3	myplugin/food_buff_changzai_4		myplugin/food_buff_changzai_6
+55	gui_test_pizza_name_54	myplugin/food_buff_ok_pizza_54		myplugin/food_buff_changzai_2	myplugin/food_buff_changzai_3		myplugin/food_buff_changzai_5	myplugin/food_buff_changzai_6
+56		myplugin/food_buff_ok_pizza_55		myplugin/food_buff_changzai_2		myplugin/food_buff_changzai_4	myplugin/food_buff_changzai_5	myplugin/food_buff_changzai_6
+57		myplugin/food_buff_ok_pizza_56			myplugin/food_buff_changzai_3	myplugin/food_buff_changzai_4	myplugin/food_buff_changzai_5	myplugin/food_buff_changzai_6
+58		myplugin/food_buff_ok_pizza_57	myplugin/food_buff_changzai_1	myplugin/food_buff_changzai_2	myplugin/food_buff_changzai_3	myplugin/food_buff_changzai_4	myplugin/food_buff_changzai_5	
+59		myplugin/food_buff_ok_pizza_58	myplugin/food_buff_changzai_1	myplugin/food_buff_changzai_2	myplugin/food_buff_changzai_3	myplugin/food_buff_changzai_4		myplugin/food_buff_changzai_6
+60		myplugin/food_buff_ok_pizza_59	myplugin/food_buff_changzai_1	myplugin/food_buff_changzai_2	myplugin/food_buff_changzai_3		myplugin/food_buff_changzai_5	myplugin/food_buff_changzai_6
+61		myplugin/food_buff_ok_pizza_60	myplugin/food_buff_changzai_1	myplugin/food_buff_changzai_2		myplugin/food_buff_changzai_4	myplugin/food_buff_changzai_5	myplugin/food_buff_changzai_6
+62		myplugin/food_buff_ok_pizza_61	myplugin/food_buff_changzai_1		myplugin/food_buff_changzai_3	myplugin/food_buff_changzai_4	myplugin/food_buff_changzai_5	myplugin/food_buff_changzai_6
+63		myplugin/food_buff_ok_pizza_62		myplugin/food_buff_changzai_2	myplugin/food_buff_changzai_3	myplugin/food_buff_changzai_4	myplugin/food_buff_changzai_5	myplugin/food_buff_changzai_6
+64	gui_test_pizza_name_63	myplugin/food_buff_ok_pizza_63	myplugin/food_buff_changzai_1	myplugin/food_buff_changzai_2	myplugin/food_buff_changzai_3	myplugin/food_buff_changzai_4	myplugin/food_buff_changzai_5	myplugin/food_buff_changzai_6

@@ -1,0 +1,19 @@
+{
+    "buffAction": {
+        "isClient": true,
+        "startAction": {
+            "actionName": "idle"
+        },
+        "endAction": {
+            "actionName": "idle"
+        }
+    },
+    "removeBuff": [
+        "myplugin/oven_buff_test"
+    ],
+    "sound": {
+        "sound": "/sound/g2042_school_oven_finish.mp3",
+        "loop": false,
+        "volume": 1
+    }
+}

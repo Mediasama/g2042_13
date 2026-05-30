@@ -1,0 +1,52 @@
+
+
+language_start:party
+
+ui_party_create_room_name=Wesoła impreza
+ui_party_create_room_desc=Proszę przyjdź i pobaw się ze mną!
+ui_create_a_party=[Impreza]▢FF39F3FF{.}▢FF39F3FF stworzył imprezę, chodź i graj razem!
+tip_party_new_egg=[Impreza]▢FF39F3FF{.}▢FF39F3FF otwiera się▢FFFF8400 Lava EggFF39F3FF, odbierz prezent▢FFFF8400▢FF39F3FF!
+ui_party_player_max=Impreza jest pełna
+ui_party_over=Impreza się skończyła
+ui_party_almost_over=Impreza kończy się za minutę
+ui_party_host=Właściciel domu
+ui_party_kick=Wykopać
+tip_party_leave_confirm=Czy na pewno chcesz opuścić imprezę?
+tip_party_no_party=Przyjdź i stwórz własną imprezę!
+gui_party_map_name=Japońskie gorące źródła
+gui_party_remain_time=Pozostały czas imprezy: {.}min
+
+ui_create_party_fail_3=Tworzenie nie powiodło się, błąd: {.}
+
+ui_lang_show=Język: {.}
+gui_partying_tip=Uczestnictwo w imprezie <▢FFFFD700{.}▢FFFFFFFF>
+ui_party_main_title2=Popularne imprezy
+ui_party_main_title1=Najlepsza impreza
+ui_party_main_title3=Impreza przyjaciół
+ui_party_main_title5=Znajdź imprezę
+ui_party_main_create_party=Stwórz
+ui_party_main_setting_party=Ustawiać
+ui_party_main_join_btn=Przystąp
+ui_party_help_title=Wprowadzenie do gry
+ui_party_help_content=1. Dołącz do imprezy i poznaj więcej nowych przyjaciół! \n2. Stwórz imprezę i zaproś znajomych do wspólnej zabawy! \n3 Otwórz imprezowe jajka dla zwierząt z limitem i podziel się szczęściem z przyjaciółmi!
+ui_party_create_title1=Utwórz imprezę
+ui_party_create_title2=Nazwa imprezy
+ui_party_create_title3=Opis imprezy
+ui_party_setting_title=Ustawienia imprezy
+
+gui_give_love_fail=Jak się nie udało, możesz polubić tylko raz dziennie!
+ui_inability_give_love=Twoja wyspa musi mieć poziom 10, zanim ci się spodoba!
+gui_give_love_success=Jak sukces!
+ui_create_party_fail_1=Już na własnej imprezie
+ui_create_party_fail_2=Utworzenie drużyny nie powiodło się
+ui_abnormal_exit_1=Zostałeś poproszony o opuszczenie imprezy! Automatycznie wyjdź za {.} sekund
+ui_abnormal_exit_2=Impreza się skończyła i wracasz do domu!
+gui_join_party_fail_1=Impreza osiągnęła górny limit, spróbuj później!
+gui_join_party_fail_2=Nie udało się dołączyć, impreza się skończyła!
+gui_join_party_fail_3=Nie udało się dołączyć
+
+tip_party_master_jump_confirm=Jeśli właściciel imprezy odejdzie, bieżąca impreza zakończy się wcześniej
+ui_party_main_back_party=Wróć na moją imprezę
+ui_party_over_manual=Właściciel imprezy wcześniej zamknął imprezę
+
+language_end:party

@@ -1,0 +1,5 @@
+{
+    "base": "myplugin/user_hand_item_skill_base",
+    "icon": "set:g2042_transaction.json image:btn_0_arrow_down",
+    "pushImage" : "set:g2042_transaction.json image:btn_0_arrow_down"
+}

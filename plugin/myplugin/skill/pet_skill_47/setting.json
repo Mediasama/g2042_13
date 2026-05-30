@@ -1,0 +1,18 @@
+{
+    "type": "Buff",
+    "cdTime": 20,
+    "enableCdMask": true,
+    "onceTime": true,
+    "buffCfg": "myplugin/pet_skill_buff_47",
+    "buffTime": 3600,
+    "target": "self",
+    "castAction": "skill",
+    "castActionTime": -1,
+    "isResetBaseAction": true,
+    "castSound": {
+      "loop": false,
+      "selfOnly": false,
+      "sound": "/sound/g2042_pet_common.mp3",
+      "volume": 1
+    }
+}

@@ -1,0 +1,72 @@
+{
+  "actorName": "g2042_board_4.actor",
+  "base": "decorate_base",
+  "name": "",
+  "viewDistance": 500,
+  "skin": {
+    "body": 1
+  },
+  "bounceHeight": 16,
+  "isStatic": 0,
+  "canClick": true,
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Cylinder",
+        "radius": 4,
+        "height": 4.5,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "type": "Cylinder",
+        "radius": 3,
+        "height": 5,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "type": "Cylinder",
+        "radius": 2,
+        "height": 5.5,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  }
+}

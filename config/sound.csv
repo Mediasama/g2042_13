@@ -1,0 +1,3 @@
+SoundId	IsRepeat	RepeatInterval_min	RepeatInterval_max	SoundFile	Type	SubType	Desc
+0	0	0	0	plugin/myplugin/sound/g2042_ui_click			通用点击音
+1	0	0	0	plugin/myplugin/sound/g2042_phone_ui_open			打开手机UI音效

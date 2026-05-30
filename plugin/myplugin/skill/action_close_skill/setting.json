@@ -1,0 +1,18 @@
+{
+    "type":"Base",
+    "castAction": "idle",
+    "icon": "set:g2042_operation_button.json image:btn_0_pickup_cancel",
+    "pushImage" : "set:g2042_operation_button.json image:btn_0_pickup_cancel",
+    "name" : "",
+    "textColor" : [255, 255, 255, 1],
+    "textBorder" : [0, 0, 0, 1],
+    "iconArea": {
+        "VAlign": "BOTTOM",
+        "HAlign": "RIGHT",
+        "VA": -47,
+        "HA": -264,
+        "width": 91,
+        "height": 91
+    },
+    "callBackSelfDefineSkill": "castSelfDefineSkillCloseRide"
+}

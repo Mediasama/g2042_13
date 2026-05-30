@@ -1,0 +1,46 @@
+{
+  "actorName": "g2042_minimalist_livingroom_table.actor",
+  "base": "fur_base",
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 3.15,
+          "y": 0.9,
+          "z": 1.6
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      }
+    ],
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "type": "Compound"
+  },
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

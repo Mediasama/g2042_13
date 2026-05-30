@@ -1,0 +1,152 @@
+<Animation animName="TextColorFlicker" sync="false" loop="true" time="2000">
+	<SubAnimation animType="TextColor" time="100" color="1.0,1.0,0.0,1.0"/>
+	<SubAnimation animType="TextColor" time="100" color="1.0,0.0,0.0,1.0"/>
+</Animation>
+<Animation animName="ScreenWhiteFlicker" sync="false">
+	<SubAnimation animType="BackgroundColor" time="4000" valueStart="1.0,1.0,1.0,1.0" valueEnd="1.0,1.0,1.0,0.0"/>
+</Animation>
+<Animation animName="test" sync="false">
+	<!--<SubAnimation animType="alpha" time="3000" alphaStart="1.0" alphaEnd="0.5"/>-->
+	<!--<SubAnimation animType="scale" time="3000" scaleStart="1.0" scaleEnd="0.5"/>-->
+	<!--<SubAnimation animType="ScaleXYZ" time="3000" scaleStart="1.0,1.0,1.0" scaleEnd="0.8,0.1,1.0"/>-->
+	<SubAnimation animType="move" time="3000" moveStart="0,100,0,300" moveEnd="0,400,0,500"/>
+</Animation>
+
+
+<Animation animName="gemFly1" sync="false">
+<SubAnimation animType="move" time="500" moveStart="-0.35,0,0,0" moveEnd="-0.3,0,-0.15,0"/>
+</Animation>
+<Animation animName="gemEffectFly1" sync="false">
+<SubAnimation animType="move" time="500" moveStart="-0.46,0,-0.05,0" moveEnd="-0.41,0,-0.2,0"/>
+</Animation>
+<Animation animName="gemEffectSize1" sync="true">
+<SubAnimation animType="move" time="500" moveStart="-0.4,0,-0.2,0" moveEnd="-0.3,0,-0.48,0"/>
+<SubAnimation animType="ChangeSize" time="500" sizeStart="0.0, 60.0, 0.0, 60.0" sizeEnd="0.0, 30.0, 0.0, 30.0"/>
+</Animation>
+<Animation animName="gemFly2" sync="false">
+<SubAnimation animType="move" time="500" moveStart="-0.35,0,0,0" moveEnd="-0.25,0,-0.15,0"/>
+</Animation>
+<Animation animName="gemEffectFly2" sync="false">
+<SubAnimation animType="move" time="500" moveStart="-0.46,0,-0.05,0" moveEnd="-0.36,0,-0.2,0"/>
+</Animation>
+<Animation animName="gemEffectSize2" sync="true">
+<SubAnimation animType="move" time="500" moveStart="-0.35,0,-0.2,0" moveEnd="-0.3,0,-0.48,0"/>
+<SubAnimation animType="ChangeSize" time="500" sizeStart="0.0, 60.0, 0.0, 60.0" sizeEnd="0.0, 30.0, 0.0, 30.0"/>
+</Animation>
+
+
+
+<Animation animName="pop" sync="false">
+	<SubAnimation animType="scale" time="400" scaleStart="1.0" scaleEnd="1.3"/>
+	<SubAnimation animType="scale" time="300" scaleStart="1.2" scaleEnd="1.0"/>
+</Animation>
+<Animation animName="plus_pet_line1" sync="false">
+	<SubAnimation animType="ChangeSize" time="62" sizeStart="0.0, 0.0, 1.0, 0.0" sizeEnd="0.0, 38.0, 1.0, 0.0"/>
+</Animation>
+<Animation animName="plus_pet_line1_1" sync="false">
+	<SubAnimation animType="ChangeSize" time="62" sizeStart="0.0, 12.0, 0.0, 0.0" sizeEnd="0.0, 12.0, 0.0, 0.0"/>
+	<SubAnimation animType="ChangeSize" time="198" sizeStart="0.0, 12.0, 0.0, 0.0" sizeEnd="0.0, 12.0, 0.0, 119.0"/>
+</Animation>
+<Animation animName="plus_pet_line1_2" sync="false">
+	<SubAnimation animType="ChangeSize" time="260" sizeStart="0.0, 0.0, 0.0, 12.0" sizeEnd="0.0, 0.0, 0.0, 12.0"/>
+	<SubAnimation animType="ChangeSize" time="1690" sizeStart="0.0, 0.0, 0.0, 12.0" sizeEnd="0.0, 230.0, 0.0, 12.0"/>
+</Animation>
+	<Animation animName="plus_pet_line2" sync="false">
+	<SubAnimation animType="ChangeSize" time="430" sizeStart="0.0, 0.0, 1.0, 0.0" sizeEnd="0.0, 32.0, 1.0, 0.0"/>
+</Animation>
+<Animation animName="plus_pet_line2_1" sync="false">
+	<SubAnimation animType="ChangeSize" time="430" sizeStart="0.0, 12.0, 0.0, 0.0" sizeEnd="0.0, 12.0, 0.0, 0.0"/>
+	<SubAnimation animType="ChangeSize" time="858" sizeStart="0.0, 12.0, 0.0, 0.0" sizeEnd="0.0, 12.0, 0.0, 64.0"/>
+</Animation>
+<Animation animName="plus_pet_line2_2" sync="false">
+	<SubAnimation animType="ChangeSize" time="1288" sizeStart="0.0, 0.0, 0.0, 12.0" sizeEnd="0.0, 0.0, 0.0, 12.0"/>
+	<SubAnimation animType="ChangeSize" time="662" sizeStart="0.0, 0.0, 0.0, 12.0" sizeEnd="0.0, 90.0, 0.0, 12.0"/>
+</Animation>
+<Animation animName="plus_pet_line3" sync="false">
+	<SubAnimation animType="ChangeSize" time="1950" sizeStart="0.0, 0.0, 0.0, 12.0" sizeEnd="0.0, 265.0, 0.0, 12.0"/>
+</Animation>
+
+<Animation animName="pet_line1" sync="false">
+	<SubAnimation animType="ChangeSize" time="197" sizeStart="0.0, 11.0, 0.0, 0.0" sizeEnd="0.0, 11.0, 0.0, 36.0"/>
+</Animation>
+<Animation animName="pet_line2" sync="false">
+	<SubAnimation animType="ChangeSize" time="1680" sizeStart="0.0, 11.0, 0.0, 0.0" sizeEnd="0.0, 11.0, 0.0, 56.0"/>
+</Animation>
+<Animation animName="pet_line3" sync="false">
+	<SubAnimation animType="ChangeSize" time="197" sizeStart="0.0, 0.0, 0.0, 10.0" sizeEnd="0.0, 0.0, 0.0, 10.0"/>
+	<SubAnimation animType="ChangeSize" time="833" sizeStart="0.0, 0.0, 0.0, 10.0" sizeEnd="0.0, 162.0, 0.0, 10.0"/>
+</Animation>
+
+<Animation animName="open_app" sync="true">
+<SubAnimation animType="move" time="300" moveStart="0.4,0,0.2,0" moveEnd="0,0,0,0"/>
+<SubAnimation animType="ChangeSize" time="300" sizeStart="0.0, 91.0, 0.0, 91.0" sizeEnd="1.0, 0.0, 1.0, 0.0"/>
+</Animation>
+
+<Animation animName="pop" sync="false">
+	<SubAnimation animType="scale" time="400" scaleStart="1.0" scaleEnd="1.3"/>
+	<SubAnimation animType="scale" time="300" scaleStart="1.2" scaleEnd="1.0"/>
+</Animation>
+
+<Animation animName="friendTipMove" sync="false">
+<SubAnimation animType="move" time="2000" moveStart="0,0,0,-166" moveEnd="0,0,0,0"/>
+<SubAnimation animType="move" time="10000" moveStart="0,0,0,0" moveEnd="0,0,0,0"/>
+</Animation>
+
+<Animation animName="tradeTipMove" sync="false">
+<SubAnimation animType="move" time="2000" moveStart="0,0,0,-166" moveEnd="0,0,0,0"/>
+<SubAnimation animType="move" time="13000" moveStart="0,0,0,0" moveEnd="0,0,0,0"/>
+</Animation>
+
+<Animation animName="friendTipStatic" sync="false">
+<SubAnimation animType="move" time="5000" moveStart="0,0,0,0" moveEnd="0,0,0,0"/>
+</Animation>
+
+<Animation animName="tradeTipStatic" sync="false">
+<SubAnimation animType="move" time="500" moveStart="0,0,0,0" moveEnd="0,0,0,0"/>
+</Animation>
+
+<Animation animName="obtainRewardTxtScale" sync="false">
+	<SubAnimation animType="scale" time="200" scaleStart="1" scaleEnd="1.5"/>
+</Animation>
+
+<Animation animName="obtainRewardFragmentScale" sync="false">
+<SubAnimation animType="scale" time="300" scaleStart="0.3" scaleEnd="1"/>
+</Animation>
+
+<Animation animName="obtainRewardActorScale" sync="false">
+<SubAnimation animType="ChangeSize" time="300" sizeStart="1, 0, 0.5, 0" sizeEnd="0.6, 0, 0.6, 0"/>
+</Animation>
+
+<Animation animName="petHatchingTipsAnim" sync="false" loop="true" time="-1">
+<SubAnimation animType="scale" time="1000" scaleStart="1" scaleEnd="1.3"/>
+</Animation>
+
+<Animation animName="hookGoldTipMove" sync="false">
+<SubAnimation animType="move" time="1500" moveStart="0,-341,0,30" moveEnd="0,-341,0,56"/>
+<SubAnimation animType="move" time="3000" moveStart="0,-341,0,56" moveEnd="0,-341,0,56"/>
+<!--<SubAnimation animType="move" time="1500" moveStart="0,-341,0,90" moveEnd="0,-341,0,90"/>-->
+</Animation>
+
+<Animation animName="buyEggMoveStart" sync="false">
+<SubAnimation animType="move" time="300" moveStart="0,0,-0.315,0" moveEnd="0.941,0,-0.054,0"/>
+</Animation>
+
+<Animation animName="buyEggScaleStart" sync="false">
+<SubAnimation animType="ChangeSize" time="300" sizeStart="0, 372, 0, 322" sizeEnd="0, 446, 0, 386"/>
+</Animation>
+
+<Animation animName="buyEggAlphaUI" sync="false">
+<SubAnimation animType="alpha" time="800" alphaStart="1.0" alphaEnd="0"/>
+</Animation>
+
+<Animation animName="buyEggMoveEnd" sync="false">
+<SubAnimation animType="move" time="600" moveStart="0.941,0,-0.154,0" moveEnd="-0.919,0,-0.447,0"/>
+</Animation>
+
+<Animation animName="buyEggScaleEgg" sync="false">
+<SubAnimation animType="ChangeSize" time="600" sizeStart="0, 446, 0, 386" sizeEnd="0, 149, 0, 129"/>
+</Animation>
+
+<Animation animName="petHeadAddGoldMove" sync="false">
+<SubAnimation animType="move" time="1000" moveStart="0, 0, 0, 0" moveEnd="0, 0, 0, -50"/>
+</Animation>

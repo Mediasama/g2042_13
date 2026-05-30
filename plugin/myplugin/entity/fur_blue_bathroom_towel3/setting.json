@@ -1,0 +1,31 @@
+{
+  "actorName": "g2042_import_blue_bathroom_towel3.actor",
+  "base": "fur_base",
+  "name": "",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 0.85,
+          "y": 1,
+          "z": 1.5
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      }
+    ],
+    "type": "Compound"
+  },
+  "skin": {
+    "body": 1
+  }
+}

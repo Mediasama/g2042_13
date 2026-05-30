@@ -1,0 +1,42 @@
+{
+    "illustration": {
+        "uiName": "obtainRewardDialog",
+        "data": [
+            {
+                "actorName": "g2042_pizzabox.actor",
+                "count": 1
+            }
+        ]
+    },
+    "guidePetShop": {
+        "pos": {
+            "x": 13.459014,
+            "y": 34.003269,
+            "z": 22.602667
+        },
+        "image": "plugin/myplugin/image/guide_arrow.png",
+        "speed": 0,
+        "notFace2Camera": true
+    },
+    "chooseEvent": {
+        "type" : "func",
+        "key": "chooseGuideStep",
+        "args": {
+            "petStep": 3001,
+            "decStep": 2001,
+            "subKey": "finishDec_PetGuide",
+            "finishPetStep2DecStep": 4001,
+            "finishDecStep2PetStep": 5001
+        }
+    },
+    "guideSelfHouse":  {
+        "pos": {
+            "x": 22.602667,
+            "y": 34.003269,
+            "z": 13.459014
+        },
+        "image": "plugin/myplugin/image/guide_arrow.png",
+        "speed": 0,
+        "notFace2Camera": true
+    }
+}

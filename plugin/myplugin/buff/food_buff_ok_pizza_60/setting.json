@@ -1,0 +1,11 @@
+{
+  "base": "food_buff_ok_pizza",
+  "skin": {
+    "custom_hand": "g2042_school_pizza_0",
+    "custom_hand_1": "g2042_school_pizza_1",
+    "custom_hand_2": "g2042_school_pizza_2",
+    "custom_hand_4": "g2042_school_pizza_4",
+    "custom_hand_5": "g2042_school_pizza_5",
+    "custom_hand_6": "g2042_school_pizza_6"
+  }
+}

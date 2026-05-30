@@ -1,0 +1,31 @@
+{
+  "actorName": "g2042_import_blue_bedroom_window.actor",
+  "base": "fur_base",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "name": "",
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 3,
+          "y": 0.2,
+          "z": 2.1
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      }
+    ],
+    "type": "Compound"
+  },
+  "skin": {
+    "body": 1
+  }
+}

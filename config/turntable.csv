@@ -1,0 +1,9 @@
+n_id	n_turntableType	n_sortId	s_shop1	s_shop2	n_weights1	n_weights2	n_weights3	n_weights4	n_weights5	n_weights6	n_weights7
+序号	转盘类型	转盘排序	shop fullname	shop fullname	第一天的权重 不填不参与当天 填入必须是整型数字	第二天的权重	第三天的权重	第四天的权重	第五天的权重	第六天的权重	第七天的权重
+1	1	1	myplugin/turntable_gold_normal1	myplugin/turntable_gold_vip1			20	100	100	100	100
+2	1	2	myplugin/turntable_gold_normal2	myplugin/turntable_gold_vip2		100	100	100	10000	100	100
+3	1	3	myplugin/turntable_gold_normal3	myplugin/turntable_gold_vip3	100	100		10000	100	100	100
+4	1	4	myplugin/turntable_gold_normal4	myplugin/turntable_gold_vip4	100		100	100	100	100	100
+5	1	5	myplugin/turntable_gold_normal5	myplugin/turntable_gold_vip5	100		100	10000	100	100	100
+6	1	6	myplugin/turntable_gold_normal6	myplugin/turntable_gold_vip6	100	100		100	100	100	100
+7	1	7	myplugin/turntable_gold_normal7	myplugin/turntable_gold_vip7		100	100	100	10000	100	100

@@ -1,0 +1,35 @@
+{
+  "actorName": "g2042_cardcaptor_livingroom_carpet.actor",
+  "base": "fur_base",
+  "name": "",
+  "skin": {
+    "body": 1
+  },
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "type": "Cylinder",
+        "radius": 3,
+        "height": 0.05,
+        "offset": { "x": 0, "y": 0, "z": 0 },
+        "rotation": { "x": 0, "y": 0, "z": 0 }
+    }
+    ],
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "type": "Compound"
+  }
+}

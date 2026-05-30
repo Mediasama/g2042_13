@@ -1,0 +1,40 @@
+{
+    "blockCameraOnCollision": 0,
+    "actorName": "empty.actor",
+    "checkEnterEvent": true,
+    "canClick": true,
+    "isStatic": 0,
+    "enterEntityParams": {
+        "functionName": "addBuffByEntityEnter",
+        "buff": "myplugin/school_basketball_buff"
+    },
+    "leaveEntityParams": {
+        "functionName": "removeBuffByEntityEnter",
+        "buff": "myplugin/school_basketball_buff"
+    },
+    "viewDistance": 1000,
+    "collider": {
+        "type": "Compound",
+        "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "child": [
+            {
+                "type": "Box",
+                "extent": { "x": 42, "y": 10, "z": 25 },
+                "offset": { "x": 0, "y": 0, "z": 0 },
+                "rotation": { "x": 0, "y": 0, "z": 0 }
+            }
+        ]
+    },
+    "collisionGroup": 2,
+    "collisionMask": 1,
+    "name": ""
+}

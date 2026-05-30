@@ -1,0 +1,11 @@
+{
+    "actionMap": {
+        "sprint": "run",
+        "run": "g2042_walk",
+        "attack": "idle",
+        "attack1": "idle",
+        "attack2": "idle",
+        "attack3": "idle",
+        "click": "idle"
+    }
+}

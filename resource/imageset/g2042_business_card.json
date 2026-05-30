@@ -1,0 +1,248 @@
+{
+    "frames": {
+        "btn_0_take_pictures": {
+            "frame": {
+                "x": 1,
+                "y": 34,
+                "w": 43,
+                "h": 32
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 43,
+                "h": 32
+            },
+            "sourceSize": {
+                "w": 43,
+                "h": 32
+            }
+        },
+        "btn_9_avatar_cp": {
+            "frame": {
+                "x": 34,
+                "y": 222,
+                "w": 64,
+                "h": 70
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 64,
+                "h": 70
+            },
+            "sourceSize": {
+                "w": 64,
+                "h": 70
+            }
+        },
+        "btn_9_button": {
+            "frame": {
+                "x": 1,
+                "y": 222,
+                "w": 32,
+                "h": 64
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 32,
+                "h": 64
+            },
+            "sourceSize": {
+                "w": 32,
+                "h": 64
+            }
+        },
+        "btn_9_button2": {
+            "frame": {
+                "x": 65,
+                "y": 157,
+                "w": 32,
+                "h": 64
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 32,
+                "h": 64
+            },
+            "sourceSize": {
+                "w": 32,
+                "h": 64
+            }
+        },
+        "img_0_add_friend": {
+            "frame": {
+                "x": 45,
+                "y": 34,
+                "w": 50,
+                "h": 38
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 50,
+                "h": 38
+            },
+            "sourceSize": {
+                "w": 50,
+                "h": 38
+            }
+        },
+        "img_0_bind_cp": {
+            "frame": {
+                "x": 1,
+                "y": 157,
+                "w": 63,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 63,
+                "h": 44
+            },
+            "sourceSize": {
+                "w": 63,
+                "h": 44
+            }
+        },
+        "img_0_like": {
+            "frame": {
+                "x": 8,
+                "y": 1,
+                "w": 19,
+                "h": 21
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 19,
+                "h": 21
+            },
+            "sourceSize": {
+                "w": 19,
+                "h": 21
+            }
+        },
+        "img_0_private_chat": {
+            "frame": {
+                "x": 1,
+                "y": 73,
+                "w": 50,
+                "h": 38
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 50,
+                "h": 38
+            },
+            "sourceSize": {
+                "w": 50,
+                "h": 38
+            }
+        },
+        "img_0_remove_cp": {
+            "frame": {
+                "x": 1,
+                "y": 112,
+                "w": 63,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 63,
+                "h": 44
+            },
+            "sourceSize": {
+                "w": 63,
+                "h": 44
+            }
+        },
+        "img_9_bottom": {
+            "frame": {
+                "x": 1,
+                "y": 293,
+                "w": 64,
+                "h": 720
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 64,
+                "h": 720
+            },
+            "sourceSize": {
+                "w": 64,
+                "h": 720
+            }
+        },
+        "img_9_divider": {
+            "frame": {
+                "x": 1,
+                "y": 1,
+                "w": 6,
+                "h": 2
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 6,
+                "h": 2
+            },
+            "sourceSize": {
+                "w": 6,
+                "h": 2
+            }
+        },
+        "img_9_photo": {
+            "frame": {
+                "x": 61,
+                "y": 1,
+                "w": 32,
+                "h": 32
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 32,
+                "h": 32
+            },
+            "sourceSize": {
+                "w": 32,
+                "h": 32
+            }
+        },
+        "img_9_signature": {
+            "frame": {
+                "x": 28,
+                "y": 1,
+                "w": 32,
+                "h": 32
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 32,
+                "h": 32
+            },
+            "sourceSize": {
+                "w": 32,
+                "h": 32
+            }
+        }
+    },
+    "meta": {
+        "image": "g2042_business_card.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 99,
+            "h": 1014
+        },
+        "scale": "1",
+        "type": "frame"
+    }
+}

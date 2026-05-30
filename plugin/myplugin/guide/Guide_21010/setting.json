@@ -1,0 +1,28 @@
+{
+  "next_step": 21011,
+  "params": {
+    "openUI": {
+      "uiData": [
+        {
+          "detailText": "guide_lang_work_1",
+          "name": "gui_lang_pilot"
+        },
+        {
+          "detailText": "guide_lang_work_2",
+          "name": "gui_lang_pilot"
+        },
+        {
+          "detailText": "guide_lang_work_3",
+          "name": "gui_lang_pilot"
+        }
+      ],
+      "uiName": "npcDialog"
+    }
+  },
+  "remark": "赚钱-NPC对话",
+  "step": 21010,
+  "step_listen_key": "npcDialog",
+  "step_listen_type": "CloseUI",
+  "step_save_listen_key": "npcDialog",
+  "step_save_listen_type": "OpenUI"
+}

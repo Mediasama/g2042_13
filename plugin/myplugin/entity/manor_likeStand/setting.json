@@ -1,0 +1,90 @@
+{
+    "name": "",
+    "base": "base_decorate_interact",
+    "actorName": "g2042_manor_like.actor",
+    "autoRotateColliderBox": true,
+    "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 2.5738445538896,
+          "y": 0.5469026184082,
+          "z": 0.54363497029158
+        },
+        "offset": {
+          "x": 0.021496066001484,
+          "y": 0.0,
+          "z": -0.0020011275107195
+        },
+        "type": "Box"
+      }
+    ],
+    "type": "Compound"
+  },
+  "interaction": {
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "radius": 7
+  },
+  "interactionUI": [
+    {
+      "aroundBtns": [
+        {
+          "customCheckCanShow": {
+            "conditions": [
+              {
+                "compareType": "==",
+                "key": "canGiveLike",
+                "objType": "self",
+                "type": "func",
+                "value": true
+              }
+            ],
+            "funcName": "CheckShowLikes"
+          },
+          "event": "social_contact_give_like",
+          "image": "set:g2042_like.json image:btn_0_like",
+          "imageSize": {
+            "height": "70",
+            "width": "70"
+          },
+          "widgetFileName": "widget_button_image_center"
+        }
+      ],
+      "aroundParams": {
+        "endAngle": 90,
+        "radius": 40,
+        "startAngle": -90
+      },
+      "cfgKey": "interactionUI",
+      "followParams": {
+        "followScenePos": false,
+        "offset": {
+          "x": -1.8,
+          "y": 2.4,
+          "z": 0
+        }
+      }
+    }
+  ],
+    "collision": true,
+    "canClick": false,
+    "sceneUI": {
+        "distance": 8,
+        "key": "likes",
+        "width": 6,
+        "rotate": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "position": {
+            "x": 0,
+            "y": 2,
+            "z": 0
+        }
+    }
+}

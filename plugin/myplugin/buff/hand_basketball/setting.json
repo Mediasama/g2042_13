@@ -1,0 +1,11 @@
+{
+    "skill": "myplugin/shoot_basketball",
+    "actionMap": {
+        "sprint": "g2042_basketball_run",
+        "run": "g2042_basketball_walk",
+        "idle": "g2042_basketball_idle",
+        "jump1": "g2042_basketball_jump1",
+        "jump2": "g2042_basketball_jump2",
+        "jump3": "g2042_basketball_jump3"
+    }
+}

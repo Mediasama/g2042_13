@@ -1,0 +1,89 @@
+{
+    "base": "decorate_base",
+    "actorName": "g2042_dixing04.actor",
+    "skin": {
+        "body": 1
+    },
+    "collision": true,
+    "collider": {
+        "type": "Compound",
+        "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "child": [
+            {
+                "type": "Cylinder",
+                "radius": 7.2,
+                "height": 0.4,
+                "offset": {
+                    "x": 1.2,
+                    "y": 0,
+                    "z": 0.3
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Cylinder",
+                "radius": 6.4,
+                "height": 0.4,
+                "offset": {
+                    "x": -2.8,
+                    "y": 0,
+                    "z": 1.8
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Box",
+                "extent": {
+                    "x": 2,
+                    "y": 0.4,
+                    "z": 5
+                },
+                "offset": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 6.8
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 100,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Box",
+                "extent": {
+                    "x": 2,
+                    "y": 0.4,
+                    "z": 5
+                },
+                "offset": {
+                    "x": -3.5,
+                    "y": 0,
+                    "z": -4.3
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 120,
+                    "z": 0
+                }
+            }
+        ]
+    }
+}

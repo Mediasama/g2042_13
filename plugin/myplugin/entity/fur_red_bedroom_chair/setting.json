@@ -1,0 +1,102 @@
+{
+  "actorName": "g2042_import_red_bedroom_chair.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "attachPoints": [
+    {
+      "bone": "bip01",
+      "name": "s_toilet",
+      "position": {
+        "x": 0,
+        "y": 0.6,
+        "z": 0.2
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "bone": "bip01",
+      "name": "s_toilet1",
+      "position": {
+        "x": 0,
+        "y": 0.6,
+        "z": -0.2
+      },
+      "rotation": {
+        "x": 0,
+        "y": 180,
+        "z": 0
+      }
+    }
+  ],
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "height": 0.9,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "radius": 0.8,
+        "type": "Cylinder"
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "ridePos": [
+    {
+      "attachPoint": "s_toilet",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "view": false,
+      "yaw": 0
+    },
+    {
+      "attachPoint": "s_toilet1",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "view": false,
+      "yaw": 0
+    }
+  ],
+  "skin": {
+    "body": 1
+  }
+}

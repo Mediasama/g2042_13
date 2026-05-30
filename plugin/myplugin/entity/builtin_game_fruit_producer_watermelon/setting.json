@@ -1,0 +1,5 @@
+{
+    "base": "builtin_game_fruit_producer_base",
+    "FruitType": 2,
+    "goodsCfg": "myplugin/builtin_game_fruit_goods_watermelon"
+}

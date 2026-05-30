@@ -1,0 +1,16 @@
+{
+  "extraMotionX": -0.7,
+  "extraMotionY": 0.05,
+  "extraMotionZ": 0,
+  "sync": "all",
+  "gravity": -100,
+  "moveSpeed": -99,
+  "sound": {
+    "sound": "/sound/g2042_arrow.mp3",
+    "loop": false,
+    "volume": 1.5
+  },
+  "removeBuff": [
+    "myplugin/arrow_buff_1"
+  ]
+}

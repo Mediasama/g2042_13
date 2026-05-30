@@ -1,0 +1,10 @@
+{
+    "removeBuff": [
+        "myplugin/hand_item_balloon"
+    ],
+    "sound": {
+        "sound": "/sound/g2042_balloon.mp3",
+        "loop": false,
+        "volume": 1
+    }
+}

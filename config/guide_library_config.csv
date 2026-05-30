@@ -1,0 +1,9 @@
+id	icon_path	title	detail
+唯一Id	图片	标题	描述
+1	set:g2042_newbie_guide.json image:img_0_comic07	guide_picture_title_1	guide_picture_text_1
+2	set:g2042_newbie_guide.json image:img_0_comic08	guide_picture_title_2	guide_picture_text_2
+3	set:g2042_newbie_guide.json image:img_0_comic09	guide_picture_title_3	guide_picture_text_3
+4	set:g2042_newbie_guide.json image:img_0_comic010	guide_picture_title_4	guide_picture_text_4
+5	set:g2042_newbie_guide.json image:img_0_comic011	guide_picture_title_5	guide_picture_text_5
+6	set:g2042_newbie_guide.json image:img_0_comic012	guide_picture_title_6	guide_picture_text_6
+7	set:g2042_newbie_guide.json image:img_0_comic013	guide_picture_title_7	guide_picture_text_7

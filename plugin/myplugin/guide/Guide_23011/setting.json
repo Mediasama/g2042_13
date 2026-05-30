@@ -1,0 +1,10 @@
+{
+  "params": {
+    "step1": 24002
+  },
+  "remark": "宠物店判断是否执行22002",
+  "step": 23011,
+  "step_activate_func": "checkExecutePhoneGuide",
+  "step_listen_key": "checkExecutePhoneGuide",
+  "step_listen_type": "Special"
+}

@@ -1,0 +1,52 @@
+
+
+language_start:party
+
+ui_party_create_room_name=Bữa tiệc vui vẻ
+ui_party_create_room_desc=Mời bạn đến chơi với tôi!
+ui_create_a_party=[Party]▢FF39F3FF{.}▢FF39F3FF đã tạo một bữa tiệc, hãy đến và chơi cùng nhau!
+tip_party_new_egg=[Party]▢FF39F3FF{.}▢FF39F3FF đang khai trương▢FFFF8400 Lava Egg▢FF39F3FF, hãy nhận quà▢FFFF8400▢FF39F3FF!
+ui_party_player_max=Bữa tiệc đông đủ
+ui_party_over=Bữa tiệc kết thúc
+ui_party_almost_over=Bữa tiệc kết thúc sau một phút nữa
+ui_party_host=Chủ nhà
+ui_party_kick=Kick out
+tip_party_leave_confirm=Bạn có chắc chắn muốn rời khỏi bữa tiệc không?
+tip_party_no_party=Hãy đến và tạo ra bữa tiệc của riêng bạn!
+gui_party_map_name=Suối nước nóng Nhật Bản
+gui_party_remain_time=Thời gian còn lại của bữa tiệc: {.} Phút
+
+ui_create_party_fail_3=Tạo không thành công, lỗi: {.}
+
+ui_lang_show=Ngôn ngữ: {.}
+gui_partying_tip=Tham dự bữa tiệc của <▢FFFFD700 {.} ▢FFFFFFFF>
+ui_party_main_title2=Những bữa tiệc nổi tiếng
+ui_party_main_title1=Bữa tiệc tuyệt vời nhất
+ui_party_main_title3=Tiệc bạn bè
+ui_party_main_title5=Tìm một bữa tiệc
+ui_party_main_create_party=tạo nên
+ui_party_main_setting_party=Thiết lập
+ui_party_main_join_btn=Tham gia
+ui_party_help_title=Giới thiệu trò chơi
+ui_party_help_content=1. Tham gia bữa tiệc và gặp gỡ thêm nhiều người bạn mới! \n2. Tạo một bữa tiệc và mời bạn bè chơi cùng nhau! \n3. Mở tiệc trứng thú cưng giới hạn và chia sẻ niềm hạnh phúc với bạn bè!
+ui_party_create_title1=Tạo một bữa tiệc
+ui_party_create_title2=Tên đảng
+ui_party_create_title3=Mô tả bữa tiệc
+ui_party_setting_title=Cài đặt bữa tiệc
+
+gui_give_love_fail=Giống như thất bại, bạn chỉ có thể thích một lần một ngày!
+ui_inability_give_love=Cấp độ đảo của bạn phải là cấp 10 trước khi bạn có thể thích nó!
+gui_give_love_success=Như thành công!
+ui_create_party_fail_1=Đã có trong bữa tiệc của riêng tôi
+ui_create_party_fail_2=Tạo đảng không thành công
+ui_abnormal_exit_1=Bạn đã được yêu cầu rời khỏi bữa tiệc! Tự động thoát sau {.} Giây
+ui_abnormal_exit_2=Bữa tiệc kết thúc và bạn trở về nhà của mình!
+gui_join_party_fail_1=Bữa tiệc đã đạt đến giới hạn trên, vui lòng thử lại sau!
+gui_join_party_fail_2=Không tham gia được, bữa tiệc kết thúc!
+gui_join_party_fail_3=Không tham gia được
+
+tip_party_master_jump_confirm=Nếu chủ tiệc rời đi, bữa tiệc hiện tại sẽ kết thúc sớm
+ui_party_main_back_party=Trở lại bữa tiệc của tôi
+ui_party_over_manual=Chủ tiệc đóng cửa sớm
+
+language_end:party

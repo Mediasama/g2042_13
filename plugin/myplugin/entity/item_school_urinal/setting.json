@@ -1,0 +1,53 @@
+{
+  "base": "decorate_base",
+  "actorName": "g2042_school_urinal.actor",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "collision": true,
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Box",
+        "extent": {
+          "x": 0.9,
+          "y": 0.15,
+          "z": 0.7
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 0.9,
+          "y": 1.45,
+          "z": 0.35
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.16
+        }
+      },
+      {
+          "type": "Cylinder",
+          "radius": 0.08,
+          "height": 1.6,
+          "offset": { "x": 0, "y": 0, "z": -0.16 },
+          "rotation": { "x": 0, "y": 0, "z": 0 }
+      }
+    ]
+  }
+}

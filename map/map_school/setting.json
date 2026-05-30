@@ -1,0 +1,3117 @@
+{
+  "uiActorLight": {
+    "subLightColor": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "mainLightColor": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "brightness": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "ambientLightColor": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    }
+  },
+  "skyBox": [
+    {
+      "transition": 0,
+      "time": 0,
+      "texture": [
+        "myplugin/sky/AN_right.png",
+        "myplugin/sky/AN_left.png",
+        "myplugin/sky/AN_top.png",
+        "myplugin/sky/AN_bottom.png",
+        "myplugin/sky/AN_back.png",
+        "myplugin/sky/AN_front.png"
+      ]
+    },
+    {
+      "transition": 1,
+      "time": 6,
+      "texture": [
+        "myplugin/sky/AM_right.png",
+        "myplugin/sky/AM_left.png",
+        "myplugin/sky/AM_top.png",
+        "myplugin/sky/AM_bottom.png",
+        "myplugin/sky/AM_back.png",
+        "myplugin/sky/AM_front.png"
+      ]
+    },
+    {
+      "transition": 1,
+      "time": 18,
+      "texture": [
+        "myplugin/sky/AN_right.png",
+        "myplugin/sky/AN_left.png",
+        "myplugin/sky/AN_top.png",
+        "myplugin/sky/AN_bottom.png",
+        "myplugin/sky/AN_back.png",
+        "myplugin/sky/AN_front.png"
+      ]
+    }
+  ],
+  "region": {
+    "bgm_area": {
+      "regionCfg": "myplugin/bgm_region_public",
+      "box": {
+        "min": {
+          "x": -183,
+          "y": 0,
+          "z": -129
+        },
+        "max": {
+          "x": 79,
+          "y": 68.11,
+          "z": 75
+        }
+      }
+    }
+  },
+  "entity": [
+    {
+      "cfg": "myplugin/basketball_stands",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 61.509998321533,
+        "y": 11.010000228882,
+        "z": 1
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/basketball_stands",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 48,
+        "y": 11.010000228882,
+        "z": 17
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/basketball_stands",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 12.510000228882,
+        "y": 11.010000228882,
+        "z": 1
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/basketball_stands",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 34.509998321533,
+        "y": 11.010000228882,
+        "z": 17
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/basketball_hoop_up",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 55.700000762939,
+        "y": 16.010000228882,
+        "z": 0.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/basketball_hoop_down",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 55.700000762939,
+        "y": 15.800000190735,
+        "z": 0.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/basketball_hoop_up",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 18.10000038147,
+        "y": 16.010000228882,
+        "z": 0.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/basketball_hoop_down",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 18.10000038147,
+        "y": 15.800000190735,
+        "z": 0.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/door_to_school_map001",
+      "ry": 1077.58,
+      "pos": {
+        "x": 42.24,
+        "y": 11,
+        "z": 65.42
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/npc_palette",
+      "ry": 120,
+      "rr": 0,
+      "pos": {
+        "x": 60.520000457764,
+        "y": 20.629999160767,
+        "z": 57.270000457764
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/npc_palette",
+      "ry": 120,
+      "rr": 0,
+      "pos": {
+        "x": 55.520000457764,
+        "y": 20.629999160767,
+        "z": 51.270000457764
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/npc_palette",
+      "ry": 120,
+      "rr": 0,
+      "pos": {
+        "x": 55.520000457764,
+        "y": 20.629999160767,
+        "z": 57.270000457764
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/npc_palette",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 60.520000457764,
+        "y": 20.629999160767,
+        "z": 51.270000457764
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/npc_palette",
+      "ry": 60,
+      "rr": 0,
+      "pos": {
+        "x": 55.520000457764,
+        "y": 20.629999160767,
+        "z": 45.270000457764
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/npc_palette",
+      "ry": 120,
+      "rr": 0,
+      "pos": {
+        "x": 60.520000457764,
+        "y": 20.629999160767,
+        "z": 45.270000457764
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_paintingchair",
+      "ry": 300,
+      "rr": 0,
+      "pos": {
+        "x": 59.520000457764,
+        "y": 20.620000839233,
+        "z": 44.700000762939
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_paintingchair",
+      "ry": 240,
+      "rr": 0,
+      "pos": {
+        "x": 54.520000457764,
+        "y": 20.620000839233,
+        "z": 45.770000457764
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_paintingchair",
+      "ry": 270,
+      "rr": 0,
+      "pos": {
+        "x": 59.400001525879,
+        "y": 20.620000839233,
+        "z": 51.270000457764
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_paintingchair",
+      "ry": 300.0,
+      "rr": 0.0,
+      "pos": {
+        "x": 54.520000457764,
+        "y": 20.620000839233,
+        "z": 56.770000457764
+      },
+      "pitch": 0.0
+    },
+    {
+      "cfg": "myplugin/item_school_paintingchair",
+      "ry": 300,
+      "rr": 0,
+      "pos": {
+        "x": 59.520000457764,
+        "y": 20.620000839233,
+        "z": 56.770000457764
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_paintingchair",
+      "ry": 300,
+      "rr": 0,
+      "pos": {
+        "x": 54.520000457764,
+        "y": 20.620000839233,
+        "z": 50.770000457764
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/door_to_map_school_2F",
+      "ry": 992.56,
+      "pos": {
+        "x": 63.61,
+        "y": 20,
+        "z": 35
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/door_to_map_school_1F",
+      "ry": 992.56,
+      "pos": {
+        "x": 63.61,
+        "y": 11.01,
+        "z": 42
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_build_school_shinei",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 30,
+        "y": 11.010000228882,
+        "z": 30
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/decorate_house_ground",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 100,
+        "y": 11.050000190735,
+        "z": 104
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_basket",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 15.39999961853,
+        "y": 11,
+        "z": 0.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_basket",
+      "ry": -270,
+      "rr": 0,
+      "pos": {
+        "x": 58.389999389648,
+        "y": 11,
+        "z": 0.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/npc_blackboard",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 47.200000762939,
+        "y": 12,
+        "z": 23
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/npc_blackboard",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 47.200000762939,
+        "y": 12,
+        "z": 27.75
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/npc_blackboard",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 19.790000915527,
+        "y": 12,
+        "z": 23.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/npc_blackboard",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 19.790000915527,
+        "y": 12,
+        "z": 28.25
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/npc_blackboard",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 62,
+        "y": 12,
+        "z": 47
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/npc_blackboard",
+      "ry": -360,
+      "rr": 0,
+      "pos": {
+        "x": 57.290000915527,
+        "y": 12,
+        "z": 47
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_seat",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 56.950000762939,
+        "y": 11,
+        "z": 16.790000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_seat",
+      "ry": -540,
+      "rr": 0,
+      "pos": {
+        "x": 24.950000762939,
+        "y": 11,
+        "z": 16.790000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_desk",
+      "ry": -720,
+      "rr": 0,
+      "pos": {
+        "x": 64.050003051758,
+        "y": 11,
+        "z": 53.700000762939
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_desk",
+      "ry": -360,
+      "rr": 0,
+      "pos": {
+        "x": 56.060001373291,
+        "y": 11,
+        "z": 59.700000762939
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_desk",
+      "ry": -360,
+      "rr": 0,
+      "pos": {
+        "x": 56.060001373291,
+        "y": 11,
+        "z": 56.700000762939
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_desk",
+      "ry": -360,
+      "rr": 0,
+      "pos": {
+        "x": 56.060001373291,
+        "y": 11,
+        "z": 53.700000762939
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_desk",
+      "ry": -360,
+      "rr": 0,
+      "pos": {
+        "x": 60.060001373291,
+        "y": 11,
+        "z": 59.700000762939
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_desk",
+      "ry": -450,
+      "rr": 0,
+      "pos": {
+        "x": 61.060001373291,
+        "y": 11,
+        "z": 29.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_desk",
+      "ry": -360,
+      "rr": 0,
+      "pos": {
+        "x": 64.050003051758,
+        "y": 11,
+        "z": 59.700000762939
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_desk",
+      "ry": -450,
+      "rr": 0,
+      "pos": {
+        "x": 53.060001373291,
+        "y": 11,
+        "z": 25.299999237061
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_desk",
+      "ry": -450,
+      "rr": 0,
+      "pos": {
+        "x": 61.060001373291,
+        "y": 11,
+        "z": 25.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_chair",
+      "ry": -270,
+      "rr": 0,
+      "pos": {
+        "x": 53.5,
+        "y": 11,
+        "z": 29.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_chair",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 56,
+        "y": 11,
+        "z": 57.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_chair",
+      "ry": -270,
+      "rr": 0,
+      "pos": {
+        "x": 57.5,
+        "y": 11,
+        "z": 21.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_chair",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 56,
+        "y": 11,
+        "z": 54.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_chair",
+      "ry": -270,
+      "rr": 0,
+      "pos": {
+        "x": 61.5,
+        "y": 11,
+        "z": 21.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_chair",
+      "ry": -270,
+      "rr": 0,
+      "pos": {
+        "x": 61.5,
+        "y": 11,
+        "z": 29.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_chair",
+      "ry": -270,
+      "rr": 0,
+      "pos": {
+        "x": 53.5,
+        "y": 11,
+        "z": 21.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_chair",
+      "ry": -270,
+      "rr": 0,
+      "pos": {
+        "x": 53.5,
+        "y": 11,
+        "z": 25.299999237061
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_chair",
+      "ry": -270,
+      "rr": 0,
+      "pos": {
+        "x": 61.5,
+        "y": 11,
+        "z": 25.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_desk",
+      "ry": -810,
+      "rr": 0,
+      "pos": {
+        "x": 53.060001373291,
+        "y": 11,
+        "z": 29.299999237061
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_desk",
+      "ry": -450,
+      "rr": 0,
+      "pos": {
+        "x": 57.060001373291,
+        "y": 11,
+        "z": 21.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_desk",
+      "ry": -450,
+      "rr": 0,
+      "pos": {
+        "x": 57.060001373291,
+        "y": 11,
+        "z": 25.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_desk",
+      "ry": -450,
+      "rr": 0,
+      "pos": {
+        "x": 57.060001373291,
+        "y": 11,
+        "z": 29.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_desk",
+      "ry": -450,
+      "rr": 0,
+      "pos": {
+        "x": 61.060001373291,
+        "y": 11,
+        "z": 21.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_desk",
+      "ry": -360,
+      "rr": 0,
+      "pos": {
+        "x": 60.060001373291,
+        "y": 11,
+        "z": 53.700000762939
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_desk",
+      "ry": -450,
+      "rr": 0,
+      "pos": {
+        "x": 53.060001373291,
+        "y": 11,
+        "z": 21.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_desk",
+      "ry": -360,
+      "rr": 0,
+      "pos": {
+        "x": 64.050003051758,
+        "y": 11,
+        "z": 56.700000762939
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_desk",
+      "ry": -360,
+      "rr": 0,
+      "pos": {
+        "x": 60.060001373291,
+        "y": 11,
+        "z": 56.700000762939
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_chair",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 64,
+        "y": 11,
+        "z": 54.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_chair",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 56,
+        "y": 11,
+        "z": 60.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_chair",
+      "ry": -270,
+      "rr": 0,
+      "pos": {
+        "x": 57.5,
+        "y": 11,
+        "z": 25.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_chair",
+      "ry": -270,
+      "rr": 0,
+      "pos": {
+        "x": 57.5,
+        "y": 11,
+        "z": 29.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_chair",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 60,
+        "y": 11,
+        "z": 60.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_chair",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 60,
+        "y": 11,
+        "z": 54.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_chair",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 64,
+        "y": 11,
+        "z": 60.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_chair",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 64,
+        "y": 11,
+        "z": 57.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_chair",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 60,
+        "y": 11,
+        "z": 57.290000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_platform",
+      "ry": -270,
+      "rr": 0,
+      "pos": {
+        "x": 49.810001373291,
+        "y": 11,
+        "z": 20
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_platform",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 64,
+        "y": 11,
+        "z": 50.040000915527
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_red_livingroom_clock",
+      "ry": -360,
+      "rp": 90,
+      "pos": {
+        "x": 59.5,
+        "y": 16,
+        "z": 47.040000915527
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/fur_red_livingroom_clock",
+      "ry": -90,
+      "rp": 90,
+      "pos": {
+        "x": 47.200000762939,
+        "y": 16,
+        "z": 25.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_2",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 57.5,
+        "y": 30.5,
+        "z": 51.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_2",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 57.5,
+        "y": 30.299999237061,
+        "z": 27.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_2",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 42.5,
+        "y": 30.5,
+        "z": 27.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_1",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 60.200000762939,
+        "y": 20,
+        "z": 25.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_1",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 60.200000762939,
+        "y": 20,
+        "z": 56.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_1",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 50.200000762939,
+        "y": 20,
+        "z": 25.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_1",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 60.200000762939,
+        "y": 20,
+        "z": 51.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_1",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 55.200000762939,
+        "y": 20,
+        "z": 25.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_1",
+      "ry": 180,
+      "rr": 0,
+      "pos": {
+        "x": 60.200000762939,
+        "y": 20,
+        "z": 60.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_1",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 24.200000762939,
+        "y": 20,
+        "z": 25.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_1",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 28.200000762939,
+        "y": 20,
+        "z": 25.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_1",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 32.200000762939,
+        "y": 20,
+        "z": 25.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_testbench",
+      "ry": 270,
+      "rr": 0,
+      "pos": {
+        "x": 31.200000762939,
+        "y": 11,
+        "z": 29.870000839233
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_testbench",
+      "ry": 270,
+      "rr": 0,
+      "pos": {
+        "x": 31.200000762939,
+        "y": 11,
+        "z": 21.870000839233
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_testbench",
+      "ry": 270,
+      "rr": 0,
+      "pos": {
+        "x": 26.209999084473,
+        "y": 11,
+        "z": 29.870000839233
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_testbench",
+      "ry": 270,
+      "rr": 0,
+      "pos": {
+        "x": 26.209999084473,
+        "y": 11,
+        "z": 21.870000839233
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_projector",
+      "ry": -271.60000610352,
+      "rr": 0,
+      "pos": {
+        "x": 15,
+        "y": 20.340000152588,
+        "z": 40.830001831055
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_screen",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": -13.699999809265,
+        "y": 13.810000419617,
+        "z": 41.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 6.8000001907349,
+        "y": 16.290000915527,
+        "z": 30.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 3.2999999523163,
+        "y": 14.35000038147,
+        "z": 22.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": -0.19999998807907,
+        "y": 12.390000343323,
+        "z": 34.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 3.2999999523163,
+        "y": 14.35000038147,
+        "z": 34.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 3.2999999523163,
+        "y": 14.390000343323,
+        "z": 55.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 6.8000001907349,
+        "y": 16.290000915527,
+        "z": 51.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 3.2999999523163,
+        "y": 14.35000038147,
+        "z": 51.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 6.8000001907349,
+        "y": 16.290000915527,
+        "z": 55.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 3.2999999523163,
+        "y": 14.35000038147,
+        "z": 30.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": -0.19999998807907,
+        "y": 12.390000343323,
+        "z": 55.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 3.2999999523163,
+        "y": 14.35000038147,
+        "z": 59.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": -0.19999998807907,
+        "y": 12.390000343323,
+        "z": 47.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 6.8000001907349,
+        "y": 16.290000915527,
+        "z": 59.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 6.8000001907349,
+        "y": 16.290000915527,
+        "z": 22.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": -0.19999998807907,
+        "y": 12.390000343323,
+        "z": 51.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": -0.19999998807907,
+        "y": 12.390000343323,
+        "z": 26.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": -0.19999998807907,
+        "y": 12.390000343323,
+        "z": 59.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 3.2999999523163,
+        "y": 14.35000038147,
+        "z": 47.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": -0.19999998807907,
+        "y": 12.390000343323,
+        "z": 30.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 6.8000001907349,
+        "y": 16.290000915527,
+        "z": 34.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": -0.20000000298023,
+        "y": 12.390000343323,
+        "z": 22.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 6.8000001907349,
+        "y": 16.290000915527,
+        "z": 47.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 6.8000001907349,
+        "y": 16.290000915527,
+        "z": 26.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_moviechair",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 3.2999999523163,
+        "y": 14.35000038147,
+        "z": 26.930000305176
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_minimalist_kitchen_washstand",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 27.5,
+        "y": 20.290000915527,
+        "z": 33.200000762939
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_blue_bedroom_window",
+      "ry": 0,
+      "rp": 90,
+      "pos": {
+        "x": 27.5,
+        "y": 23,
+        "z": 32
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_cubicle",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 34,
+        "y": 20.290000915527,
+        "z": 21.200000762939
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cubicle",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 34,
+        "y": 20.290000915527,
+        "z": 25.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cubicle",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 29,
+        "y": 20.290000915527,
+        "z": 21.200000762939
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cubicle",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 25.700000762939,
+        "y": 20.290000915527,
+        "z": 21.200000762939
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cubicle",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 25.700000762939,
+        "y": 20.290000915527,
+        "z": 25.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_urinal",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 20.10000038147,
+        "y": 20.299999237061,
+        "z": 22.799999237061
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_urinal",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 20.10000038147,
+        "y": 20.299999237061,
+        "z": 25
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_urinal",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 20.10000038147,
+        "y": 20.309999465942,
+        "z": 27.200000762939
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_urinal",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 20.10000038147,
+        "y": 20.299999237061,
+        "z": 20.60000038147
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_minimalist_bathroom_toilet",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 26.60000038147,
+        "y": 20.290000915527,
+        "z": 20.10000038147
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_minimalist_bathroom_toilet",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 26.60000038147,
+        "y": 20.290000915527,
+        "z": 24.39999961853
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_minimalist_bathroom_toilet",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 28.299999237061,
+        "y": 20.290000915527,
+        "z": 20.10000038147
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_minimalist_bathroom_toilet",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 26.60000038147,
+        "y": 20.290000915527,
+        "z": 22.299999237061
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_minimalist_bathroom_toilet",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 34.790000915527,
+        "y": 20.290000915527,
+        "z": 22.299999237061
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_minimalist_bathroom_toilet",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 34.799999237061,
+        "y": 20.290000915527,
+        "z": 26.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_minimalist_bathroom_toilet",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 34.790000915527,
+        "y": 20.290000915527,
+        "z": 24.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_minimalist_bathroom_toilet",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 34.799999237061,
+        "y": 20.290000915527,
+        "z": 20.10000038147
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_minimalist_bathroom_toilet",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 28.299999237061,
+        "y": 20.290000915527,
+        "z": 22.25
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_minimalist_bathroom_toilet",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 26.60000038147,
+        "y": 20.290000915527,
+        "z": 26.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bookshelf",
+      "ry": 360,
+      "rr": 0,
+      "pos": {
+        "x": 37.590000152588,
+        "y": 20.290000915527,
+        "z": 19
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bookshelf",
+      "ry": 270,
+      "rr": 0,
+      "pos": {
+        "x": 36.590000152588,
+        "y": 20.290000915527,
+        "z": 26.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bookshelf",
+      "ry": 270,
+      "rr": 0,
+      "pos": {
+        "x": 36.590000152588,
+        "y": 20.290000915527,
+        "z": 24.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bookshelf",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 36.590000152588,
+        "y": 20.290000915527,
+        "z": 22.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bookshelf",
+      "ry": 270,
+      "rr": 0,
+      "pos": {
+        "x": 36.590000152588,
+        "y": 20.290000915527,
+        "z": 28.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bookshelf",
+      "ry": 270,
+      "rr": 0,
+      "pos": {
+        "x": 36.590000152588,
+        "y": 20.290000915527,
+        "z": 20.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bookshelf",
+      "ry": 360,
+      "rr": 0,
+      "pos": {
+        "x": 43.590000152588,
+        "y": 20.290000915527,
+        "z": 19
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bookshelf",
+      "ry": 360,
+      "rr": 0,
+      "pos": {
+        "x": 41.590000152588,
+        "y": 20.290000915527,
+        "z": 19
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bookshelf",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 39.590000152588,
+        "y": 20.290000915527,
+        "z": 19
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bookshelf",
+      "ry": 270,
+      "rr": 0,
+      "pos": {
+        "x": 36.590000152588,
+        "y": 20.290000915527,
+        "z": 28.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bookshelf",
+      "ry": 270,
+      "rr": 0,
+      "pos": {
+        "x": 36.590000152588,
+        "y": 20.290000915527,
+        "z": 20.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bookshelf",
+      "ry": 270,
+      "rr": 0,
+      "pos": {
+        "x": 36.590000152588,
+        "y": 20.290000915527,
+        "z": 26.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bookshelf",
+      "ry": 270,
+      "rr": 0,
+      "pos": {
+        "x": 36.590000152588,
+        "y": 20.290000915527,
+        "z": 24.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bookshelf",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 36.590000152588,
+        "y": 20.290000915527,
+        "z": 22.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bookshelf",
+      "ry": 360,
+      "rr": 0,
+      "pos": {
+        "x": 45.590000152588,
+        "y": 20.290000915527,
+        "z": 19
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_blue_livingroom_singlesofa2",
+      "ry": 390,
+      "rr": 0,
+      "pos": {
+        "x": 44.590000152588,
+        "y": 20.290000915527,
+        "z": 24
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_blue_livingroom_singlesofa2",
+      "ry": 270,
+      "rr": 0,
+      "pos": {
+        "x": 40.590000152588,
+        "y": 20.290000915527,
+        "z": 27
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_blue_livingroom_singlesofa2",
+      "ry": 450,
+      "rr": 0,
+      "pos": {
+        "x": 45.590000152588,
+        "y": 20.290000915527,
+        "z": 27
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_blue_livingroom_singlesofa2",
+      "ry": 330,
+      "rr": 0,
+      "pos": {
+        "x": 41.590000152588,
+        "y": 20.290000915527,
+        "z": 24
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_blue_kitchen_chair",
+      "ry": 540,
+      "rr": 0,
+      "pos": {
+        "x": 64.830001831055,
+        "y": 20.620000839233,
+        "z": 23.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_blue_kitchen_chair",
+      "ry": 360,
+      "rr": 0,
+      "pos": {
+        "x": 64.830001831055,
+        "y": 20.629999160767,
+        "z": 25.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_blue_kitchen_chair",
+      "ry": 540,
+      "rr": 0,
+      "pos": {
+        "x": 64.830001831055,
+        "y": 20.620000839233,
+        "z": 28.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_blue_kitchen_chair",
+      "ry": 360,
+      "rr": 0,
+      "pos": {
+        "x": 64.830001831055,
+        "y": 20.629999160767,
+        "z": 20.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_blue_kitchen_table",
+      "ry": 360,
+      "rr": 0,
+      "pos": {
+        "x": 64.830001831055,
+        "y": 20.540000915527,
+        "z": 22
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_blue_kitchen_table",
+      "ry": 360,
+      "rr": 0,
+      "pos": {
+        "x": 64.830001831055,
+        "y": 20.540000915527,
+        "z": 27
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_officetable",
+      "ry": 360,
+      "rr": 0,
+      "pos": {
+        "x": 43.090000152588,
+        "y": 20.540000915527,
+        "z": 26.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_officetable",
+      "ry": 450,
+      "rr": 0,
+      "pos": {
+        "x": 22.819999694824,
+        "y": 11,
+        "z": 60
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_officesofa_1",
+      "ry": 540,
+      "rr": 0,
+      "pos": {
+        "x": 22.809999465942,
+        "y": 11,
+        "z": 63
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_officesofa_2",
+      "ry": 270,
+      "rr": 0,
+      "pos": {
+        "x": 20.799999237061,
+        "y": 11,
+        "z": 60
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_officechair",
+      "ry": 450,
+      "rr": 0,
+      "pos": {
+        "x": 32.810001373291,
+        "y": 11,
+        "z": 58
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_officechair",
+      "ry": 570,
+      "rr": 0,
+      "pos": {
+        "x": 28.809999465942,
+        "y": 11,
+        "z": 59
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_officechair",
+      "ry": 660,
+      "rr": 0,
+      "pos": {
+        "x": 28.809999465942,
+        "y": 11,
+        "z": 57
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_officedesk",
+      "ry": 270,
+      "rr": 0,
+      "pos": {
+        "x": 30.809999465942,
+        "y": 10.75,
+        "z": 58
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_posters_1",
+      "ry": 180,
+      "rp": 90,
+      "pos": {
+        "x": 30.5,
+        "y": 15.550000190735,
+        "z": 64.800003051758
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_2",
+      "ry": 180,
+      "rp": 90,
+      "pos": {
+        "x": 25.299999237061,
+        "y": 15.890000343323,
+        "z": 64.800003051758
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_3",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 46.590000152588,
+        "y": 13.10000038147,
+        "z": 26.25
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_4",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 46.599998474121,
+        "y": 12.75,
+        "z": 21
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_3",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 46.590000152588,
+        "y": 14.60000038147,
+        "z": 24.5
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_4",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 46.590000152588,
+        "y": 14.939999580383,
+        "z": 26.25
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_3",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 46.590000152588,
+        "y": 13.10000038147,
+        "z": 22.790000915527
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_4",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 46.590000152588,
+        "y": 14.949999809265,
+        "z": 22.799999237061
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_3",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 46.590000152588,
+        "y": 13.10000038147,
+        "z": 22.790000915527
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_4",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 46.599998474121,
+        "y": 12.75,
+        "z": 21
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_3",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 46.590000152588,
+        "y": 13.10000038147,
+        "z": 22.790000915527
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_4",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 46.599998474121,
+        "y": 12.75,
+        "z": 21
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_3",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 46.590000152588,
+        "y": 13.10000038147,
+        "z": 29.790000915527
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_4",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 46.590000152588,
+        "y": 12.75,
+        "z": 28
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_3",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 46.590000152588,
+        "y": 14.60000038147,
+        "z": 28
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_4",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 46.590000152588,
+        "y": 14.930000305176,
+        "z": 29.799999237061
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_3",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 46.590000152588,
+        "y": 14.60000038147,
+        "z": 21
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_4",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 46.599998474121,
+        "y": 12.75,
+        "z": 21
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_3",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 46.590000152588,
+        "y": 13.10000038147,
+        "z": 22.790000915527
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_4",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 46.590000152588,
+        "y": 12.75,
+        "z": 24.5
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_5",
+      "ry": 270,
+      "rp": 90,
+      "pos": {
+        "x": 20.700000762939,
+        "y": 14.75,
+        "z": 43.700000762939
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_5",
+      "ry": 270,
+      "rp": 90,
+      "pos": {
+        "x": 20.700000762939,
+        "y": 14.75,
+        "z": 37.549999237061
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_ambry",
+      "ry": 360,
+      "rr": 0,
+      "pos": {
+        "x": 30.799999237061,
+        "y": 11,
+        "z": 52.590000152588
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_ambry",
+      "ry": 360,
+      "rr": 0,
+      "pos": {
+        "x": 27.799999237061,
+        "y": 11,
+        "z": 52.590000152588
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_3",
+      "ry": 360,
+      "rr": 0,
+      "pos": {
+        "x": 26.799999237061,
+        "y": 20.299999237061,
+        "z": 58
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_blue_livingroom_flower1",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 20.809999465942,
+        "y": 11,
+        "z": 63
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/fur_blue_livingroom_flower2",
+      "ry": 420,
+      "rr": 0,
+      "pos": {
+        "x": 30.799999237061,
+        "y": 11,
+        "z": 60.590000152588
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bluetable_1",
+      "ry": 450,
+      "rr": 0,
+      "pos": {
+        "x": 45.150001525879,
+        "y": 20.290000915527,
+        "z": 68.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bluetable_1",
+      "ry": 450,
+      "rr": 0,
+      "pos": {
+        "x": 61.150001525879,
+        "y": 20.290000915527,
+        "z": 68.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bluetable_1",
+      "ry": 450,
+      "rr": 0,
+      "pos": {
+        "x": 61.150001525879,
+        "y": 20.290000915527,
+        "z": 86.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bluetable_2",
+      "ry": 420,
+      "rr": 0,
+      "pos": {
+        "x": 45.150001525879,
+        "y": 20.290000915527,
+        "z": 77.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bluetable_2",
+      "ry": 420,
+      "rr": 0,
+      "pos": {
+        "x": 53.150001525879,
+        "y": 20.290000915527,
+        "z": 86.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_bluetable_2",
+      "ry": 420,
+      "rr": 0,
+      "pos": {
+        "x": 37.150001525879,
+        "y": 20.290000915527,
+        "z": 86.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_pinktable_1",
+      "ry": 630,
+      "rr": 0,
+      "pos": {
+        "x": 61.150001525879,
+        "y": 20.290000915527,
+        "z": 77.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_pinktable_1",
+      "ry": 270,
+      "rr": 0,
+      "pos": {
+        "x": 53.150001525879,
+        "y": 20.290000915527,
+        "z": 68.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_pinktable_1",
+      "ry": 630,
+      "rr": 0,
+      "pos": {
+        "x": 37.150001525879,
+        "y": 20.290000915527,
+        "z": 68.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_pinktable_2",
+      "ry": 420,
+      "rr": 0,
+      "pos": {
+        "x": 53.150001525879,
+        "y": 20.290000915527,
+        "z": 77.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_pinktable_2",
+      "ry": 420,
+      "rr": 0,
+      "pos": {
+        "x": 45.150001525879,
+        "y": 20.290000915527,
+        "z": 86.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_pinktable_2",
+      "ry": 420,
+      "rr": 0,
+      "pos": {
+        "x": 37.150001525879,
+        "y": 20.290000915527,
+        "z": 77.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_pizzatable",
+      "ry": 540,
+      "rr": 0,
+      "pos": {
+        "x": 37,
+        "y": 20.290000915527,
+        "z": 94.300003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/food_get_pizza",
+      "ry": 540,
+      "rr": 0,
+      "pos": {
+        "x": 30,
+        "y": 21.290000915527,
+        "z": 94.300003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/food_changzai_1",
+      "ry": 630,
+      "rr": 0,
+      "pos": {
+        "x": 34,
+        "y": 21.290000915527,
+        "z": 94.300003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/food_changzai_2",
+      "ry": 630,
+      "rr": 0,
+      "pos": {
+        "x": 36.5,
+        "y": 21.290000915527,
+        "z": 94.300003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/food_changzai_3",
+      "ry": 630,
+      "rr": 0,
+      "pos": {
+        "x": 39,
+        "y": 21.290000915527,
+        "z": 94.300003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/food_changzai_4",
+      "ry": 630,
+      "rr": 0,
+      "pos": {
+        "x": 41.200000762939,
+        "y": 21.290000915527,
+        "z": 94.300003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/food_changzai_5",
+      "ry": 630,
+      "rr": 0,
+      "pos": {
+        "x": 43.299999237061,
+        "y": 21.290000915527,
+        "z": 94.300003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_canteen_1",
+      "ry": 450,
+      "rr": 0,
+      "pos": {
+        "x": 26,
+        "y": 20.290000915527,
+        "z": 81.599998474121
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_canteen_1",
+      "ry": 630,
+      "rr": 0,
+      "pos": {
+        "x": 26,
+        "y": 20.290000915527,
+        "z": 77.300003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_canteen_1",
+      "ry": 630,
+      "rr": 0,
+      "pos": {
+        "x": 26,
+        "y": 20.290000915527,
+        "z": 79.449996948242
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_canteen_1",
+      "ry": 540,
+      "rr": 0,
+      "pos": {
+        "x": 21.5,
+        "y": 20.290000915527,
+        "z": 94.690002441406
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_canteen_1",
+      "ry": 540,
+      "rr": 0,
+      "pos": {
+        "x": 24,
+        "y": 20.290000915527,
+        "z": 94.690002441406
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_canteen_1",
+      "ry": 450,
+      "rr": 0,
+      "pos": {
+        "x": 26,
+        "y": 20.290000915527,
+        "z": 91
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_canteen_1",
+      "ry": 450,
+      "rr": 0,
+      "pos": {
+        "x": 26,
+        "y": 20.290000915527,
+        "z": 93.300003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_canteen_2",
+      "ry": 450,
+      "rr": 0,
+      "pos": {
+        "x": 26,
+        "y": 20.290000915527,
+        "z": 84
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_canteen_2",
+      "ry": 810,
+      "rr": 0,
+      "pos": {
+        "x": 26,
+        "y": 20.290000915527,
+        "z": 86.300003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_canteen_2",
+      "ry": 450,
+      "rr": 0,
+      "pos": {
+        "x": 26,
+        "y": 20.290000915527,
+        "z": 88.699996948242
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_canteen_3",
+      "ry": 540,
+      "rr": 0,
+      "pos": {
+        "x": 26,
+        "y": 21.370000839233,
+        "z": 78.080001831055
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_canteen_3",
+      "ry": 540,
+      "rr": 0,
+      "pos": {
+        "x": 26,
+        "y": 21.389999389648,
+        "z": 77.300003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_canteen_3",
+      "ry": 540,
+      "rr": 0,
+      "pos": {
+        "x": 26,
+        "y": 21.389999389648,
+        "z": 76.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cashier",
+      "ry": 90,
+      "rr": 0,
+      "pos": {
+        "x": 26,
+        "y": 21.379999160767,
+        "z": 81.5
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cola",
+      "ry": 630,
+      "rr": 0,
+      "pos": {
+        "x": 26,
+        "y": 21.379999160767,
+        "z": 80
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cup",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 26,
+        "y": 21.370000839233,
+        "z": 79
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_1",
+      "ry": 360,
+      "rr": 0,
+      "pos": {
+        "x": 59.150001525879,
+        "y": 30.290000915527,
+        "z": 91.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_1",
+      "ry": 360,
+      "rr": 0,
+      "pos": {
+        "x": 49.150001525879,
+        "y": 30.290000915527,
+        "z": 91.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_1",
+      "ry": 360,
+      "rr": 0,
+      "pos": {
+        "x": 59.150001525879,
+        "y": 30.290000915527,
+        "z": 68.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_1",
+      "ry": 450,
+      "rr": 0,
+      "pos": {
+        "x": 60.650001525879,
+        "y": 30.290000915527,
+        "z": 84.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_1",
+      "ry": 360,
+      "rr": 0,
+      "pos": {
+        "x": 49.150001525879,
+        "y": 30.290000915527,
+        "z": 68.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_1",
+      "ry": 450,
+      "rr": 0,
+      "pos": {
+        "x": 60.650001525879,
+        "y": 30.290000915527,
+        "z": 75.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_1",
+      "ry": 360,
+      "rr": 0,
+      "pos": {
+        "x": 39.150001525879,
+        "y": 30.290000915527,
+        "z": 91.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_lamp_1",
+      "ry": 360,
+      "rr": 0,
+      "pos": {
+        "x": 39.150001525879,
+        "y": 30.290000915527,
+        "z": 68.620002746582
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/food_changzai_6",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 45.5,
+        "y": 21.290000915527,
+        "z": 94.300003051758
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/food_pizza_oven",
+      "ry": 180,
+      "rr": 0,
+      "pos": {
+        "x": 48.279998779297,
+        "y": 20.299999237061,
+        "z": 94.089996337891
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/item_school_posters_6",
+      "ry": 90,
+      "rp": 90,
+      "pos": {
+        "x": 66,
+        "y": 24.5,
+        "z": 44.5
+      },
+      "pitch": 90
+    },
+    {
+      "cfg": "myplugin/item_school_posters_7",
+      "ry": -180,
+      "rp": 90,
+      "pos": {
+        "x": 64,
+        "y": 25,
+        "z": 64.800003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_posters_8",
+      "ry": -180,
+      "rp": 90,
+      "pos": {
+        "x": 53.5,
+        "y": 25,
+        "z": 64.800003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_posters_9",
+      "ry": -180,
+      "rp": 90,
+      "pos": {
+        "x": 62.290000915527,
+        "y": 23.540000915527,
+        "z": 64.800003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_posters_7",
+      "ry": -180,
+      "rp": 90,
+      "pos": {
+        "x": 57,
+        "y": 25,
+        "z": 64.800003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_posters_8",
+      "ry": -180,
+      "rp": 90,
+      "pos": {
+        "x": 60.5,
+        "y": 25,
+        "z": 64.800003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_posters_9",
+      "ry": -180,
+      "rp": 90,
+      "pos": {
+        "x": 55.290000915527,
+        "y": 23.540000915527,
+        "z": 64.800003051758
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_posters_10",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 40.200000762939,
+        "y": 24,
+        "z": 65
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 55.950000762939,
+        "y": 11,
+        "z": 46
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 59.400001525879,
+        "y": 11,
+        "z": 46
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 57.099998474121,
+        "y": 11,
+        "z": 46
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 60.549999237061,
+        "y": 11,
+        "z": 46
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 53.599998474121,
+        "y": 11,
+        "z": 46
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 58.25,
+        "y": 11,
+        "z": 46
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 54.770000457764,
+        "y": 11,
+        "z": 46
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 32.580001831055,
+        "y": 11,
+        "z": 51
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 30.200000762939,
+        "y": 11,
+        "z": 51
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 29.040000915527,
+        "y": 11,
+        "z": 51
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 27.870000839233,
+        "y": 11,
+        "z": 51
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 31.389999389648,
+        "y": 11,
+        "z": 51
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 33.770000457764,
+        "y": 11,
+        "z": 51
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 25.549999237061,
+        "y": 11,
+        "z": 51
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -180,
+      "rr": 0,
+      "pos": {
+        "x": 26.729999542236,
+        "y": 11,
+        "z": 51
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 20.200000762939,
+        "y": 20.35000038147,
+        "z": 61
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 20.200000762939,
+        "y": 20.35000038147,
+        "z": 47
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 20.200000762939,
+        "y": 20.35000038147,
+        "z": 49
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 20.200000762939,
+        "y": 20.35000038147,
+        "z": 45
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 20.200000762939,
+        "y": 20.35000038147,
+        "z": 55
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 20.200000762939,
+        "y": 20.35000038147,
+        "z": 51
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 20.200000762939,
+        "y": 20.35000038147,
+        "z": 59
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 20.200000762939,
+        "y": 20.35000038147,
+        "z": 53
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/item_school_cabinet",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 20.200000762939,
+        "y": 20.35000038147,
+        "z": 57
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/basketball_ground",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 37.060001373291,
+        "y": 11.060000419617,
+        "z": 0.20000000298023
+      },
+      "pitch": 0,
+      "isNew": true
+    }
+  ]
+}

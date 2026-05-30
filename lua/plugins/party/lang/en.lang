@@ -1,0 +1,52 @@
+
+
+language_start:party
+
+ui_party_create_room_name=Party
+ui_party_create_room_desc=let's hang out here with me!
+ui_create_a_party=[派对]▢FF39F3FF{.}▢FF39F3FFcreated a party,let's hang out!
+tip_party_new_egg=[派对]▢FF39F3FF{.}▢FF39F3FFis opening▢FFFF8400Lave egg▢FF39F3FF,come and pick▢FFFF8400gifts▢FF39F3FFhere！
+ui_party_player_max=The party is full
+ui_party_over=The party is over
+ui_party_almost_over=The party will be over in 1 minute
+ui_party_host=Host
+ui_party_kick=Kick
+tip_party_leave_confirm=Are you sure to leave this party?
+tip_party_no_party=Let's create your own parties!
+gui_party_map_name=Onsen Hot Spring
+gui_party_remain_time=Party remaining time:{.}mins
+
+ui_create_party_fail_3=Failed to create, Fail:{.}
+
+ui_lang_show=Language:{.}
+gui_partying_tip=Joining <▢FFFFD700{.}▢FFFFFFFF> 's party
+ui_party_main_title2=Hot Party
+ui_party_main_title1=Best Party
+ui_party_main_title3=Friend's Party
+ui_party_main_title5=Search Party
+ui_party_main_create_party=Create
+ui_party_main_setting_party=Setting
+ui_party_main_join_btn=Join
+ui_party_help_title=Introduction
+ui_party_help_content=1.Join party to make more friends!\n2.Create parties to hang out with your friends!\n3.Open the party exclusive pet eggs and share the excitement with your friends!
+ui_party_create_title1=Create Party
+ui_party_create_title2=Party Name
+ui_party_create_title3=Party Description
+ui_party_setting_title=Party Setting
+
+gui_give_love_fail=Failed to like, you can only like once a day!
+ui_inability_give_love=Your island needs to reach lv.10 to like!
+gui_give_love_success=Like successfully!
+ui_create_party_fail_1=You are already in the party
+ui_create_party_fail_2=Failed to create
+ui_abnormal_exit_1=You were asked to leave the party! Automatically exit in {.} seconds
+ui_abnormal_exit_2=The party is over, you are sent back to your home!
+gui_join_party_fail_1=The party has reached it's player limit, please try later!
+gui_join_party_fail_2=Faily to join, the party is over!
+gui_join_party_fail_3=Failed to join
+
+tip_party_master_jump_confirm=If the party owner leaves, the current party will end early
+ui_party_main_back_party=Return to my party
+ui_party_over_manual=The party owner closed the party early
+
+language_end:party

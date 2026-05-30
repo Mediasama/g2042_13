@@ -1,0 +1,3675 @@
+{
+    "base": "decorate_base",
+    "isStatic": 0,
+    "actorName": "g2042_build_pet_shinei.actor",
+    "collision": true,
+    "centerBtns": [
+        {
+            "text": "",
+            "image": "set:g2042_common.json image:btn_0_shop",
+            "shopCfg": "myplugin/hand_text_1",
+            "imageSize": {
+                "width": "120",
+                "height": "120"
+            },
+            "widgetFileName": "widget_button_image_center",
+            "enableTextBorder": true
+        }
+    ],
+    "collider": {
+        "type": "Compound",
+        "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "child": [
+            {
+                "type": "Cylinder",
+                "radius": 1.4,
+                "height": 0.4,
+                "offset": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Cylinder",
+                "radius": 50,
+                "height": 5,
+                "offset": {
+                    "x": 0,
+                    "y": 12,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Cylinder",
+                "radius": 50,
+                "height": 5,
+                "offset": {
+                    "x": 0,
+                    "y": -5,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Cylinder",
+                "radius": 0,
+                "height": 1,
+                "offset": {
+                    "x": 0,
+                    "y": 11.8,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Compound",
+                "offset": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "child": [
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 10,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 20,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 30,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 40,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 50,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 60,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 70,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 80,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 90,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 100,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 110,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 120,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 130,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 140,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 150,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 160,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 170,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 180,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 190,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 200,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 210,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 220,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 230,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 240,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 250,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 254,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 286,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 290,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 300,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 310,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 320,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 330,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 340,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 350,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    },
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 8,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 8,
+                                            "z": 17.3
+                                        },
+                                        "rotation": {
+                                            "x": -20,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 18,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Cylinder",
+                                        "radius": 0.4,
+                                        "height": 0.6,
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 3.7
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": -18,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Cylinder",
+                                        "radius": 0.4,
+                                        "height": 0.6,
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 3.7
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 52,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Cylinder",
+                                        "radius": 0.4,
+                                        "height": 0.6,
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 3.7
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": -52,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Cylinder",
+                                        "radius": 0.4,
+                                        "height": 0.6,
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 3.7
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 5,
+                                            "y": 0.25,
+                                            "z": 3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 13.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 20,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 5,
+                                            "y": 0.25,
+                                            "z": 3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 13.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 40,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 5,
+                                            "y": 0.25,
+                                            "z": 3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 13.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 60,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 5,
+                                            "y": 0.25,
+                                            "z": 3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 13.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": -20,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 5,
+                                            "y": 0.25,
+                                            "z": 3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 13.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": -40,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 5,
+                                            "y": 0.25,
+                                            "z": 3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 13.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": -60,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 5,
+                                            "y": 0.25,
+                                            "z": 3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 13.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 180,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 5,
+                                            "y": 0.25,
+                                            "z": 3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 13.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 200,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 5,
+                                            "y": 0.25,
+                                            "z": 3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 13.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 220,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 5,
+                                            "y": 0.25,
+                                            "z": 3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 13.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 160,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 5,
+                                            "y": 0.25,
+                                            "z": 3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 13.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 140,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 5,
+                                            "y": 0.25,
+                                            "z": 3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 13.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 120,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 5,
+                                            "y": 0.25,
+                                            "z": 3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 13.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 240,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 5,
+                                            "y": 0.25,
+                                            "z": 3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 13.3
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 3.5,
+                                            "y": 1,
+                                            "z": 3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": -1.1,
+                                            "z": 10.6
+                                        },
+                                        "rotation": {
+                                            "x": -15,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 180,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 3.5,
+                                            "y": 1,
+                                            "z": 3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": -1.1,
+                                            "z": 10.6
+                                        },
+                                        "rotation": {
+                                            "x": -15,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "type": "Compound",
+                "offset": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "child": [
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 66.5,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Cylinder",
+                                "radius": 0.4,
+                                "height": 15,
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 12.1
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": -66.5,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Cylinder",
+                                "radius": 0.4,
+                                "height": 15,
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 12.1
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                }
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "type": "Compound",
+                "offset": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "child": [
+                    {
+                        "type": "Box",
+                        "extent": {
+                            "x": 6.7,
+                            "y": 5,
+                            "z": 1.5
+                        },
+                        "offset": {
+                            "x": -17.2,
+                            "y": 0,
+                            "z": 2.6
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "Box",
+                        "extent": {
+                            "x": 6.7,
+                            "y": 5,
+                            "z": 1.5
+                        },
+                        "offset": {
+                            "x": -17.2,
+                            "y": 0,
+                            "z": -2.6
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "Box",
+                        "extent": {
+                            "x": 6.7,
+                            "y": 5,
+                            "z": 8
+                        },
+                        "offset": {
+                            "x": -17.2,
+                            "y": 4,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        }
+                    }
+                ]
+            },
+            {
+                "type": "Compound",
+                "offset": {
+                    "x": -22.5,
+                    "y": 0,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "child": [
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 10,
+                                            "z": 0.3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 9.8
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 20,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 10,
+                                            "z": 0.3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 9.8
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": -20,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 10,
+                                            "z": 0.3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 9.8
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": -40,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 10,
+                                            "z": 0.3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 9.8
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": -60,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 10,
+                                            "z": 0.3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 9.8
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": -80,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 10,
+                                            "z": 0.3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 9.8
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": -100,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 10,
+                                            "z": 0.3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 9.8
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": -120,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 10,
+                                            "z": 0.3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 9.8
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": -140,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 10,
+                                            "z": 0.3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 9.8
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": -160,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 10,
+                                            "z": 0.3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 9.8
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": -180,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 10,
+                                            "z": 0.3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 9.8
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": -200,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 10,
+                                            "z": 0.3
+                                        },
+                                        "offset": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 9.8
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Cylinder",
+                        "radius": 10,
+                        "height": 0.5,
+                        "offset": {
+                            "x": 0,
+                            "y": 7.9,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 0.25,
+                                            "z": 8
+                                        },
+                                        "offset": {
+                                            "x": -8.3,
+                                            "y": 0,
+                                            "z": 0
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 40,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 0.25,
+                                            "z": 8
+                                        },
+                                        "offset": {
+                                            "x": -8.3,
+                                            "y": 0,
+                                            "z": 0
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": -40,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 0.25,
+                                            "z": 8
+                                        },
+                                        "offset": {
+                                            "x": -8.3,
+                                            "y": 0,
+                                            "z": 0
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 0.25,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": -3,
+                                            "y": 0,
+                                            "z": -8.6
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Compound",
+                                "offset": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "rotation": {
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0
+                                },
+                                "child": [
+                                    {
+                                        "type": "Box",
+                                        "extent": {
+                                            "x": 4,
+                                            "y": 0.25,
+                                            "z": 6
+                                        },
+                                        "offset": {
+                                            "x": -3,
+                                            "y": 0,
+                                            "z": 8.6
+                                        },
+                                        "rotation": {
+                                            "x": 0,
+                                            "y": 0,
+                                            "z": 0
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "type": "Compound",
+                "offset": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "child": [
+                    {
+                        "type": "Box",
+                        "extent": { "x": 0.8, "y": 1, "z": 2 },
+                        "offset": { "x": 12.2, "y": 0, "z": 0 },
+                        "rotation": { "x": 0, "y": 0, "z": 0 }
+                    },
+                    {
+                        "type": "Cylinder",
+                        "radius": 0.6,
+                        "height": 1,
+                        "offset": { "x": 12.4, "y": 0, "z": 1 },
+                        "rotation": { "x": 0, "y": 0, "z": 0 }
+                    },
+                    {
+                        "type": "Cylinder",
+                        "radius": 0.6,
+                        "height": 1,
+                        "offset": { "x": 12.4, "y": 0, "z": -1.1 },
+                        "rotation": { "x": 0, "y": 0, "z": 0 }
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Box",
+                                "extent": { "x": 4.3, "y": 3.7, "z": 1.5 },
+                                "offset": { "x": 0, "y": 0, "z": 13.8 },
+                                "rotation": { "x": 0, "y": 0, "z": 0 }
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 38,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Box",
+                                "extent": { "x": 4.3, "y": 3.7, "z": 1.5 },
+                                "offset": { "x": 0, "y": 0, "z": 13.8 },
+                                "rotation": { "x": 0, "y": 0, "z": 0 }
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Compound",
+                        "offset": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": -38,
+                            "z": 0
+                        },
+                        "child": [
+                            {
+                                "type": "Box",
+                                "extent": { "x": 4.3, "y": 3.7, "z": 1.5 },
+                                "offset": { "x": 0, "y": 0, "z": 13.8 },
+                                "rotation": { "x": 0, "y": 0, "z": 0 }
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

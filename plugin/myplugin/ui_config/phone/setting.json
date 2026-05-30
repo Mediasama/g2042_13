@@ -1,0 +1,197 @@
+{
+    "shop": {
+        "name": "shop",
+        "normalIcon": "set:g2042_main_interface.json image:btn_0_shopping",
+        "pushedIcon": "set:g2042_main_interface.json image:btn_0_shopping",
+        "touchCallBack": "shopBtnClick"
+    },
+    "gift": {
+        "name": "gift",
+        "normalIcon": "set:g2042_main_interface.json image:btn_0_activity",
+        "pushedIcon": "set:g2042_main_interface.json image:btn_0_activity",
+        "touchCallBack": "giftBtnClick"
+    },
+    "pet": {
+        "name": "pet",
+        "normalIcon": "set:g2042_main_interface.json image:btn_0_pet",
+        "pushedIcon": "set:g2042_main_interface.json image:btn_0_pet",
+        "touchCallBack": "petBtnClick",
+        "checkCanTouch": {
+            "errMsg": "please_finish_pet_guide_first",
+            "conditions": [
+                {
+                    "compareType": "==",
+                    "key": "getIsFinishGuideStep",
+                    "type": "func",
+                    "value": true,
+                    "args": [
+                        23013
+                    ]
+                }
+            ]
+        },
+        "btnDisplayName": "gui_pet_btn_text"
+    },
+    "signIn": {
+        "name": "signIn",
+        "checkCanShow": {
+            "conditions": [
+                {
+                    "compareType": "==",
+                    "key": "getIsFinishGuideStep",
+                    "type": "func",
+                    "value": true,
+                    "args": [
+                        23013
+                    ]
+                }
+            ]
+        },
+        "normalIcon": "set:g2042_main_interface.json image:btn_0_signin",
+        "pushedIcon": "set:g2042_main_interface.json image:btn_0_signin",
+        "touchCallBack": "signInBtnClick"
+    },
+    "photo": {
+        "name": "photo",
+        "normalIcon": "set:g2042_main_interface.json image:btn_0_selfie",
+        "pushedIcon": "set:g2042_main_interface.json image:btn_0_selfie",
+        "touchCallBack": "photoBtnClick"
+    },
+    "announce": {
+        "name": "announce",
+        "normalIcon": "set:g2042_main_interface.json image:btn_0_announcement",
+        "pushedIcon": "set:g2042_main_interface.json image:btn_0_announcement",
+        "touchCallBack": "announceBtnClick"
+    },
+    "home": {
+        "name": "home",
+        "normalIcon": "set:g2042_main_interface.json image:btn_0_transfertothehall",
+        "pushedIcon": "set:g2042_main_interface.json image:btn_0_transfertothehall",
+        "touchCallBack": "homeBtnClick"
+    },
+    "synthetic": {
+        "name": "synthetic",
+        "normalIcon": "set:g2042_main_interface.json image:btn_0_synthetic",
+        "pushedIcon": "set:g2042_main_interface.json image:btn_0_synthetic",
+        "touchCallBack": "syntheticBtnClick"
+    },
+    "guide": {
+        "name": "guide",
+        "normalIcon": "set:g2042_main_interface.json image:btn_0_guide",
+        "pushedIcon": "set:g2042_main_interface.json image:btn_0_guide",
+        "touchCallBack": "guideBtnClick"
+    },
+    "fragmentLottery": {
+        "name": "fragmentLottery",
+        "normalIcon": "set:g2042_main_interface.json image:img_0_debris_box",
+        "pushedIcon": "set:g2042_main_interface.json image:img_0_debris_box",
+        "touchCallBack": "fragmentLotteryBtnClick"
+    },
+    "dailyTurntable": {
+        "name": "dailyTurntable",
+        "checkCanShow": {
+            "funcName": "CheckShowBuyEggInteractionUI",
+            "conditions": [
+                {
+                    "compareType": "==",
+                    "key": "getIsFinishGuide",
+                    "type": "func",
+                    "value": true
+                }
+            ]
+        },
+        "normalIcon": "set:g2042_main_interface.json image:img_0_lucky_draw",
+        "pushedIcon": "set:g2042_main_interface.json image:img_0_lucky_draw",
+        "touchCallBack": "dailyTurntableBtnClick"
+    },
+    "friend": {
+        "name": "friend",
+        "normalIcon": "set:g2042_main_interface.json image:btn_0_buddy",
+        "pushedIcon": "set:g2042_main_interface.json image:btn_0_buddy",
+        "touchCallBack": "friendBtnClick",
+        "btnDisplayName": "gui_friend_btn_text"
+    },
+    "subscribeVip":{
+        "name": "subscribeVip",
+        "normalIcon": "set:subscribe_game_vip.json image:btn_0_subscription_entrance",
+        "pushedIcon": "set:subscribe_game_vip.json image:btn_0_subscription_entrance2",
+        "touchCallBack": "subscribeVipClick",
+        "btnDisplayName": "subscribe_vip_entrance",
+        "effectName": "SubscriptionVipEntry.effect",
+        "effectArea": { "x": [0,0], "y": [0,0], "w":[0,79], "h":[0,79] },
+        "effectScale": { "x":1, "y":1 }
+    },
+    "card": {
+        "name": "card",
+        "normalIcon": "set:g2042_main_interface.json image:btn_0_business_card",
+        "pushedIcon": "set:g2042_main_interface.json image:btn_0_business_card",
+        "touchCallBack": "cardBtnClick"
+    },
+    "limitTimeCombined": {
+        "name": "limitTimeCombined",
+        "normalIcon": "set:general_limited_time.json image:btn_0_gift_bag1",
+        "touchCallBack": "LimitTimeCombinedFunc",
+        "effectName": "limited_giftpack_entrance_1.effect",
+        "checkActivityShow": "checkLimitCombinedShow",
+        "btnDisplayName": "gui.limit.time.combined.title",
+        "checkCanTouch": {
+            "errMsg": "please_finish_pet_guide_first",
+            "conditions": [
+                {
+                    "compareType": "==",
+                    "key": "getIsFinishGuideStep",
+                    "type": "func",
+                    "value": true,
+                    "args": [
+                        23013
+                    ]
+                }
+            ]
+        }
+    },
+    "LimitTimeSignal": {
+        "name": "LimitTimeSignal",
+        "normalIcon": "set:general_limited_time.json image:btn_0_gift_bag1",
+        "touchCallBack": "LimitTimeSignalFunc",
+        "effectName": "limited_giftpack_entrance_1.effect",
+        "checkActivityShow": "checkLimitSignalShow",
+        "btnDisplayName": "gui.limit.time.combined.title",
+        "checkCanTouch": {
+            "errMsg": "please_finish_pet_guide_first",
+            "conditions": [
+                {
+                    "compareType": "==",
+                    "key": "getIsFinishGuideStep",
+                    "type": "func",
+                    "value": true,
+                    "args": [
+                        23013
+                    ]
+                }
+            ]
+        }
+    },
+    "limitTimeActivity": {
+        "name": "limitTimeActivity",
+        "normalIcon": "set:limited_time_activity_entry.json image:icon_0_fisherman05",
+        "iconSizeX": 83,
+        "iconSizeY": 63,
+        "touchCallBack": "LimitTimeActivityFunc",
+        "checkActivityShow": "checkLimitActivityShow",
+        "btnDisplayName": "gui.limit.time.activity.title",
+        "checkCanTouch": {
+            "errMsg": "please_finish_pet_guide_first",
+            "conditions": [
+                {
+                    "compareType": "==",
+                    "key": "getIsFinishGuideStep",
+                    "type": "func",
+                    "value": true,
+                    "args": [
+                        23013
+                    ]
+                }
+            ]
+        }
+    }
+}

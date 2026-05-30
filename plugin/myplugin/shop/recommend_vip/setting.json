@@ -1,0 +1,48 @@
+{
+  "price": {
+    "gDiamonds": 60
+  },
+  "shopDisplay": {
+    "advertisingImg": "set:g2042_advertising.json image:img_0_illustrations_2",
+    "valueDesc": "gui_recommend_vip_value",
+    "coinName": "gDiamonds",
+    "bottomTips": "gui_recommend_bottom_tips_vip",
+    "rewardTitle": "gui_recommend_reward_title_vip"
+  },
+  "triggerLimitShopName": "privilege_gold",
+  "?consumeGold": "消耗多少金币触发",
+  "consumeGold": 10000,
+  "?gainGold": "获得多少金币触发",
+  "gainGold": 5000,
+  "triggerCount": {
+    "consumeGold": 0,
+    "gainGold": 1,
+    "firstTurntable": 0,
+    "turntableBigReward": 1
+  },
+  "rewardParams": {
+    "reward": [
+      {
+        "name": "privilege_gold",
+        "type": "Privilege",
+        "rewardIcon": "set:g2042_turntable.json image:img_0_vip",
+        "count": 604800,
+        "frameImg": "set:g2042_transaction.json image:img_9_purple",
+        "bg": "set:g2042_pet_bag.json image:img_0_card_purple"
+      }
+    ]
+  },
+  "type": "MoneyShop",
+  "uiParams": {
+      "confirmUIName": "shopDialog",
+      "args": {
+          "title": "buy_confirm_tip",
+          "content": "buy_recommend_vip_contents",
+          "confirm": "buy_sure",
+          "cancel": "buy_cancel"
+      }
+  },
+  "triggerRate": 60,
+  "showTime": 0,
+  "entranceIcon": "set:g2042_main_interface.json image:btn_0_loop"
+}

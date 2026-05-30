@@ -1,0 +1,12 @@
+{
+    "type":"Buff",
+    "buffCfg": "myplugin/can_not_move_buff",
+    "target": "self",
+    "buffTime": 10,
+    "castAction": "idle",
+    "castActionTime": 20,
+    "pos": "itemSkill",
+    "icon": "set:g2042_operation_button.json image:btn_0_balloon_ordinary",
+    "pushImage": "set:g2042_operation_button.json image:btn_0_balloon_ordinary",
+    "callBackSelfDefineSkill": "useHandItems"
+}

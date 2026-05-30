@@ -1,0 +1,26 @@
+{
+  "next_step": 23002,
+  "params": {
+    "navigation": {
+      "target_show_arrow": "myplugin/guide_arrow_effect",
+      "timeout_delivery": {
+        "uiData": [
+          {
+            "detailText": "gui_lang_guide_timeout_delivery",
+            "name": "gui_lang_pilot"
+          }
+        ],
+        "uiName": "npcDialog",
+        "sec": 20
+      },
+      "image": "plugin/myplugin/image/guide_arrow.png",
+      "speed": 0.01,
+      "toMap": "map_pet",
+      "uniqueKey": "newcomer_guide_to_guide_target"
+    }
+  },
+  "remark": "宠物店-箭头指引",
+  "step": 23001,
+  "step_listen_key": "map_pet",
+  "step_listen_type": "EnterMap"
+}

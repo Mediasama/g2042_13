@@ -1,0 +1,23 @@
+{
+    "removeBuff": [
+        "myplugin/pet_skill_buff_52_start",
+        "myplugin/pet_skill_freeze_buff"
+    ],
+    "avoidBuff": [
+        "myplugin/pet_skill_freeze_buff"
+    ],
+    "sync": "other",
+    "timerTrigger": {
+        "buffInfo": {
+            "buff": "myplugin/pet_skill_buff_52",
+            "time": 3550
+        },
+        "time": 50
+    },
+    "aura": {
+        "name": "pet_skill_freeze_buff",
+        "buffName": "myplugin/pet_skill_freeze_buff",
+        "range": 5,
+        "toEnemy": true
+    }
+}

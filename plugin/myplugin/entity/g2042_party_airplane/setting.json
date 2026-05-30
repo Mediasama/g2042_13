@@ -1,0 +1,78 @@
+{
+  "actorName": "g2042_party_airplane.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "base": "fur_base_outline",
+  "collision": false,
+  "attachPoints": [
+    {
+      "bone": "s_Rockingchair",
+      "name": "s_Rockingchair",
+      "position": {
+        "x": 0.9,
+        "y": 0,
+        "z": 0.1
+      },
+      "rotation": {
+        "x": 0,
+        "y": -90,
+        "z": 90
+      }
+    }
+  ],
+  "ridePos": [
+    {
+      "attachPoint": "s_Rockingchair",
+      "ctrl": false,
+      "out": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 1
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "rideAction": {
+        "base": "ride1"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0.4,
+        "z": 0
+      },
+      "view": true,
+      "yaw": 0
+    }
+  ],
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "type": "Cylinder",
+        "radius": 2,
+        "height": 3,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

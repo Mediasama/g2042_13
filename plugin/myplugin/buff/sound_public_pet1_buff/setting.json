@@ -1,0 +1,12 @@
+{
+  "sound": {
+    "sound": "/sound/g2042_public_pet.mp3",
+    "loop": true,
+    "volume": 0.75,
+    "rollOffType": "LINEAR",
+    "distance": [
+      3,
+      15
+    ]
+  }
+}

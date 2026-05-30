@@ -1,0 +1,10 @@
+{
+    "flyModulus" : 0.5,
+    "removeBuff": [
+        "myplugin/pet_fly_buff"
+    ],
+    "?boundingBox": {
+        "type": "Box",
+        "params": [0.0, 0.0, 0.0]
+      }
+}

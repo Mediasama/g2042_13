@@ -1,0 +1,41 @@
+{
+  "actorName": "g2042_space_livingroom_carpet_gold.actor",
+  "base": "fur_base",
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 4.5,
+          "y": 0.05,
+          "z": 2.8
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      }
+    ],
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

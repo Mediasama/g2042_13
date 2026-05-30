@@ -1,0 +1,8 @@
+{
+    "removeBuff": [
+        "myplugin/party_shop_pet_animal_hatching"
+    ],
+    "actionMap": {
+        "idle": "hatch"
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "castAction": "",
+    "repeatTimes": 1,
+    "simpleMove": true,
+    "targetType": "Target",
+    "timerLine": [
+        {
+            "Buff": {
+                "time": 60,
+                "value": "myplugin/player_elevator_buff"
+            },
+            "Pos": {
+                "value": {
+                    "x": 0,
+                    "y": 20,
+                    "z": 100
+                }
+            },
+            "Rotate": {
+                "yaw": 0
+            },
+            "time": 60
+        },
+        {
+            "time": 70
+        }
+    ],
+    "type": "TimeLine"
+}

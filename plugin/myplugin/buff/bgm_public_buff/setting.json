@@ -1,0 +1,10 @@
+{
+  "bgmSound": "bgm_public.mp3",
+  "bgmVolume": 0.2,
+  "avoidBuff": ["myplugin/bgm_public_buff"],
+  "removeBuff": [
+    "myplugin/bgm_buff",
+    "myplugin/bgm_home_buff",
+    "myplugin/public_pet_up_buff"
+  ]
+}

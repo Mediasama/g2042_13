@@ -1,0 +1,220 @@
+{
+    "Dialog": {
+        "Window": {
+            "Type": "Layout",
+            "Name": "SyntheticReward",
+            "Property": [
+                {
+                    "Name": "Area",
+                    "Value": "{{0,0},{0,0},{1,0},{1,0}}"
+                }
+            ],
+            "Window": [
+                {
+                    "Type": "StaticImage",
+                    "Name": "SyntheticReward-Bg",
+                    "Property": [
+                        {
+                            "Name": "BackgroundColor",
+                            "Value": "0.34902 0.0705882 0.670588 1"
+                        },
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,0},{0,0},{1,0},{1,0}}"
+                        }
+                    ],
+                    "Window": [
+                        {
+                            "Type": "StaticImage",
+                            "Name": "SyntheticReward-Bg-Emoji",
+                            "Property": [
+                                {
+                                    "Name": "Touchable",
+                                    "Value": "false"
+                                },
+                                {
+                                    "Name": "DrawColor",
+                                    "Value": "1 1 1 0.18"
+                                },
+                                {
+                                    "Name": "Alpha",
+                                    "Value": "0.18"
+                                },
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,0},{0,0},{1,0},{1,0}}"
+                                },
+                                {
+                                    "Name": "ImageName",
+                                    "Value": "set:g2042_receive_reward.json image:img_bg_emoji"
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "StaticText",
+                            "Name": "SyntheticReward-Count-Text",
+                            "Property": [
+                                {
+                                    "Name": "Touchable",
+                                    "Value": "false"
+                                },
+                                {
+                                    "Name": "EffectScale",
+                                    "Value": "0 0"
+                                },
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{-0.0015625,0},{-0.165278,0},{0.0484375,0},{-0.115278,0}}"
+                                },
+                                {
+                                    "Name": "VerticalAlignment",
+                                    "Value": "Bottom"
+                                },
+                                {
+                                    "Name": "HorizontalAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "Font",
+                                    "Value": "NF40"
+                                },
+                                {
+                                    "Name": "MinFont",
+                                    "Value": "NF16"
+                                },
+                                {
+                                    "Name": "TextHorzAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "TextVertAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "TextBorder",
+                                    "Value": "true"
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "StaticImage",
+                            "Name": "SyntheticReward-Effect2",
+                            "Property": [
+                                {
+                                    "Name": "EffectFileName",
+                                    "Value": "g2042_box_light_idle.effect"
+                                },
+                                {
+                                    "Name": "EffectScale",
+                                    "Value": "0.5 0.5"
+                                },
+                                {
+                                    "Name": "EffectOffset",
+                                    "Value": "0 -0.5 0"
+                                },
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,0},{0,0},{0,427},{0,419}}"
+                                },
+                                {
+                                    "Name": "VerticalAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "HorizontalAlignment",
+                                    "Value": "Centre"
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "StaticImage",
+                            "Name": "SyntheticReward-Effect3",
+                            "Property": [
+                                {
+                                    "Name": "EffectFileName",
+                                    "Value": "g2042_box_star.effect"
+                                },
+                                {
+                                    "Name": "EffectScale",
+                                    "Value": "0.5 0.5"
+                                },
+                                {
+                                    "Name": "EffectOffset",
+                                    "Value": "0 -0.5 0"
+                                },
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,0},{0,0},{0,301},{0,305}}"
+                                },
+                                {
+                                    "Name": "VerticalAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "HorizontalAlignment",
+                                    "Value": "Centre"
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "StaticImage",
+                            "Name": "SyntheticReward-Reward-Icon",
+                            "Property": [
+                                {
+                                    "Name": "Material",
+                                    "Value": "CullBackLinear"
+                                },
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,0},{0,0},{0,213},{0,191}}"
+                                },
+                                {
+                                    "Name": "VerticalAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "HorizontalAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "ImageName",
+                                    "Value": "set:g2042_furniture.json image:g2042_space_bathroom_toilet"
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "StaticImage",
+                            "Name": "SyntheticReward-Effect1",
+                            "Property": [
+                                {
+                                    "Name": "EffectFileName",
+                                    "Value": "g2042_box_light_open.effect"
+                                },
+                                {
+                                    "Name": "EffectScale",
+                                    "Value": "0.5 0.5"
+                                },
+                                {
+                                    "Name": "EffectOffset",
+                                    "Value": "0 -0.5 0"
+                                },
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,0},{0,0},{0,427},{0,427}}"
+                                },
+                                {
+                                    "Name": "VerticalAlignment",
+                                    "Value": "Centre"
+                                },
+                                {
+                                    "Name": "HorizontalAlignment",
+                                    "Value": "Centre"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

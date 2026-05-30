@@ -1,0 +1,22 @@
+{
+    "base": "skate_ground",
+    "blockCameraOnCollision": 0,
+    "actorName": "empty.actor",
+    "canClick": false,
+    "checkEnterEvent": true,
+    "enterEntityParams": {
+        "notTriggerEventToPassenger": true,
+        "functionName": "addBuffByEntityEnter",
+        "buff": "myplugin/roller_run_effect_buff"
+    },
+    "leaveEntityParams": {
+        "notTriggerEventToPassenger": true,
+        "functionName": "removeBuffByEntityEnter",
+        "buff": "myplugin/roller_run_effect_buff"
+    },
+    "viewDistance": 1000,
+    "collisionGroup": 2,
+    "collisionMask": 1,
+    "disableShadow": true,
+    "name": ""
+}

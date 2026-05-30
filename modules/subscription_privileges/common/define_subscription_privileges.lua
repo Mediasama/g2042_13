@@ -1,0 +1,5 @@
+Define.SPGM_COMMAMD = {
+  CLEAR_DATA = 1,
+  SET_VIP_STAGE = 2,
+  SET_SUBSCRIBE_STATE = 3
+}

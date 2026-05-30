@@ -1,0 +1,43 @@
+{
+  "actorName": "g2042_minimalist_kitchen_fridge.actor",
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "buyItem",
+      "shopCfg": "myplugin/hand_fridge_1"
+    }
+  ],
+  "canClick": true,
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 1.7,
+          "y": 2.6,
+          "z": 1.5
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0.1
+        },
+        "type": "Box"
+      },
+      {
+          "type": "Cylinder",
+          "radius": 0.85,
+          "height": 1.5,
+          "offset": { "x": 0, "y": 2.35, "z": -0.65 },
+          "rotation": { "x": 90, "y": 0, "z": 0 }
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

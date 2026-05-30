@@ -1,0 +1,12 @@
+{
+  "effect": {
+    "selfOnly": true,
+    "effect": "g2042_pet_gold.effect",
+    "once": true,
+    "pos": {"x":0,"y":0,"z":0},
+    "yaw": 0
+  },
+  "removeBuff": [
+    "myplugin/pet_add_gold"
+  ]
+}

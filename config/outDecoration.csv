@@ -1,0 +1,22 @@
+n_id	p_idx	page_name	normalIcon	selectIcon
+房屋Id（唯一）	页签序号	页签	普通图标	选中图标
+1	1	page1	set:g2042_decoretion.json image:chb_0_house_top_1	set:g2042_decoretion.json image:chb_0_house_top_2
+1	2	page2	set:g2042_decoretion.json image:chb_0_house_middle_1	set:g2042_decoretion.json image:chb_0_house_middle_2
+1	3	page3	set:g2042_decoretion.json image:chb_0_house_door1	set:g2042_decoretion.json image:chb_0_house_door2
+2	1	page1	set:g2042_decoretion.json image:chb_0_single_container_1_normal	set:g2042_decoretion.json image:chb_0_single_container_1_press
+2	2	page2	set:g2042_decoretion.json image:chb_0_single_container_2_normal	set:g2042_decoretion.json image:chb_0_single_container_2_press
+2	3	page3	set:g2042_decoretion.json image:chb_0_single_container_3_normal	set:g2042_decoretion.json image:chb_0_single_container_3_press
+3	2	page1	set:g2042_decoretion.json image:chb_0_double_container_2_normal	set:g2042_decoretion.json image:chb_0_double_container_2_press
+3	1	page2	set:g2042_decoretion.json image:chb_0_double_container_1_normal	set:g2042_decoretion.json image:chb_0_double_container_1_press
+3	3	page3	set:g2042_decoretion.json image:chb_0_double_container_3_normal	set:g2042_decoretion.json image:chb_0_double_container_3_press
+5	1	page3	set:g2042_decoretion.json image:chb_0_snow_house_2_normal	set:g2042_decoretion.json image:chb_0_snow_house_2_press
+6	1	page1	set:g2042_decoretion.json image:chb_0_house_6_page1_normal	set:g2042_decoretion.json image:chb_0_house_6_page1_press
+6	2	page2	set:g2042_decoretion.json image:chb_0_house_6_page2_normal	set:g2042_decoretion.json image:chb_0_house_6_page2_press
+6	3	page3	set:g2042_decoretion.json image:chb_0_house_6_page3_normal	set:g2042_decoretion.json image:chb_0_house_6_page3_press
+7	1	page1	set:g2042_decoretion.json image:chb_0_house_7_page1_normal	set:g2042_decoretion.json image:chb_0_house_7_page1_press
+7	2	page2	set:g2042_decoretion.json image:chb_0_house_7_page2_normal	set:g2042_decoretion.json image:chb_0_house_7_page2_press
+7	3	page3	set:g2042_decoretion.json image:chb_0_house_7_page3_normal	set:g2042_decoretion.json image:chb_0_house_7_page3_press
+8	1	page1	set:g2042_decoretion.json image:chb_0_house_8_page1_normal	set:g2042_decoretion.json image:chb_0_house_8_page1_press
+8	2	page2	set:g2042_decoretion.json image:chb_0_house_8_page2_normal	set:g2042_decoretion.json image:chb_0_house_8_page2_press
+8	3	page3	set:g2042_decoretion.json image:chb_0_house_8_page3_normal	set:g2042_decoretion.json image:chb_0_house_8_page3_press
+101	1	page1	set:g2042_decoretion.json image:chb_0_house_101_page1_a	set:g2042_decoretion.json image:chb_0_house_101_page1_b

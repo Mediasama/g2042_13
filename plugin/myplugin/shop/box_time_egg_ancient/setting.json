@@ -1,0 +1,18 @@
+{
+    "base": "box_time_egg_base",
+    "actorName": "g2042_pet_egg_animal.actor",
+    "skin": {
+        "body": "1"
+    },
+    "timePrice": {
+        "timeLength": 86400,
+        "perPrice": 1,
+        "perTime": 1800,
+        "priceType": "gDiamonds"
+    },
+    "randomReward": {
+        "num": 1,
+        "ifReduce": false,
+        "poolType": "egg_ancient"
+    }
+}

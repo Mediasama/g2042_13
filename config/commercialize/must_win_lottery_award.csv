@@ -1,0 +1,14 @@
+n_id	n_activityId	n_sortId	s_giftContent	s_name	s_icon	s_dec	n_weight	n_quality	
+奖励id	所属的活动ID	排序id 最大只有12	内容对应 reward_item.csv id	名称	图标	描述	权重	品质	
+20002001	20002	7	20001	Gold sofa	set:g2042_furniture.json image:g2042_space_gold_livingroom_sofa_1	Gold sofa	100	5	金制沙发
+20002002	20002	2	20002	Gold table	set:g2042_furniture.json image:g2042_space_gold_livingroom_table	Gold table	100	5	金制茶几
+20002003	20002	10	20003	Gold shower	set:g2042_furniture.json image:g2042_space_gold_bathroom_shower	Gold shower	100	5	金制淋浴间
+20002004	20002	1	20004	pet_egg_cheap_ice_name	set:g2042_pet_egg.json image:g2042_pet_egg_cheap_ice	pet_egg_cheap_desc	300	4	冰晶蛋 [盘角羊]
+20002005	20002	4	20005	myplugin/party_pet_egg_animal	set:g2042_pet_egg.json image:g2042_pet_egg_lava_party	pet_egg_myth_desc	300	4	派队蛋[熔岩]*1
+20002006	20002	8	20006	pet_egg_myth_name	set:g2042_pet_egg.json image:g2042_pet_egg_myth	pet_egg_myth_desc	300	4	幻兽蛋*1
+20002007	20002	3	20007	pet_name_39	set:g2042_pet_icon.json image:pet_icon_39_3	pet_name_39	1000	4	野猪[闪光]
+20002008	20002	11	20008	pet_name_40	set:g2042_pet_icon.json image:pet_icon_40_3	pet_name_40	1000	4	驯鹿[闪光]
+20002009	20002	6	20009	Printing	set:g2042_ground.json image:g2042_interior_wall_193	guide_picture_title_2	1000	4	370518印花 
+20002010	20002	5	20010	House	set:g2042_house.json image:house_101	guide_picture_title_2	1000	4	金色房子
+20002011	20002	12	20011	gold	set:g2042_common.json image:img_0_gold	guide_lang_work_1	10000	3	金币
+20002012	20002	9	20012	star	set:g2042_star.json image:img_0_star_pbar	star	10000	3	星星

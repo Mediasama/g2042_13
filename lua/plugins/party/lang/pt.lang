@@ -1,0 +1,52 @@
+
+
+language_start:party
+
+ui_party_create_room_name=Festa
+ui_party_create_room_desc=Vamos jogar juntos comigo!
+ui_create_a_party=[Festa] ▢FF39F3FF{...} ▢FF39F3FF criou uma festa, venha jogar!
+tip_party_new_egg=[Festa] ▢FF39F3FF{...} ▢FF39F3FF está abrindo ▢FFFF8400 ovo de lava▢FF39F3FF, venha pegar ▢FFFF8400 presente▢FF39F3FF!
+ui_party_player_max=A festa está cheia.
+ui_party_over=A festa já acabou
+ui_party_almost_over=A festa termina em um minuto
+ui_party_host=Dono
+ui_party_kick=Expulsar
+tip_party_leave_confirm=Confirma sair da festa?
+tip_party_no_party=Venha criar sua própria festa!
+gui_party_map_name=Fonte termal japonesa
+gui_party_remain_time=O tempo restante a festa：{.}mins
+
+ui_create_party_fail_3=Falha em participar, erros：{.}
+
+ui_lang_show=Língua:{.}
+gui_partying_tip=Está participando a festa de <▢FFFFD700{.}▢FFFFFFFF>
+ui_party_main_title2=Festa popular
+ui_party_main_title1=Festa favorável
+ui_party_main_title3=Festa de amigos
+ui_party_main_title5=Festa de procura
+ui_party_main_create_party=Criar
+ui_party_main_setting_party=Configurar
+ui_party_main_join_btn=Participar
+ui_party_help_title=Jogar Introdução
+ui_party_help_content=1. Participe da festa e conheça mais novos amigos! \n2 Crie uma festa e convide seus amigos para jogar com você! \n3 Abra a festa com ovos de animais de estimação limitados e compartilhe a diversão com seus amigos!
+ui_party_create_title1=Criar festa
+ui_party_create_title2=Nome de festa
+ui_party_create_title3=Descrição de festa
+ui_party_setting_title=Configuração de festa
+
+gui_give_love_fail=Falha em dar likes, só pode dar um like por dia!
+ui_inability_give_love=Você tem de estar no nível 10 da ilha para dar likes!
+gui_give_love_success=Deu like com sucesso!
+ui_create_party_fail_1=Já está na sua festa
+ui_create_party_fail_2=Falha em criar festa
+ui_abnormal_exit_1=Você foi convidado a deixar a festa! Saia automaticamente em {.} Segundos
+ui_abnormal_exit_2=A festa acabou e você está de volta à sua casa!
+gui_join_party_fail_1=A festa está no máximo, por favor, espere e tente mais tarde!
+gui_join_party_fail_2=Falha em participar, a festa acabou!
+gui_join_party_fail_3=Falha em participar
+
+tip_party_master_jump_confirm=Se o dono da festa sair, a festa atual terminará mais cedo
+ui_party_main_back_party=Voltar para minha festa
+ui_party_over_manual=O dono da festa fechou a festa mais cedo
+
+language_end:party

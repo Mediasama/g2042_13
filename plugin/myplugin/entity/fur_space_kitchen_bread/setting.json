@@ -1,0 +1,35 @@
+{
+  "actorName": "g2042_space_kitchen_bread.actor",
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "buyItem",
+      "shopCfg": "myplugin/hand_food_1"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 0.6,
+          "y": 0.9,
+          "z": 0.9
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

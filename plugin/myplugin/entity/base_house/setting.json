@@ -1,0 +1,23 @@
+{
+  "autoRotateColliderBox": true,
+  "brightnessScale": 1.3,
+  "checkBlockCollision": false,
+  "checkBlockTouchEvent": false,
+  "checkEnterEvent": false,
+  "checkEnterEventOnClient": false,
+  "checkEnterEventOnServer": false,
+  "checkEntityTouchEvent": false,
+  "checkTouchEvent": false,
+  "collision": true,
+  "collisionGroup": 2,
+  "collisionMask": 1,
+  "disableCheckTouch": true,
+  "disableShadow": true,
+  "entityType": 7,
+  "name": "",
+  "stopChangeYaw": 1,
+  "useStaticCollider": false,
+  "viewDistance": 200,
+  "showNameDistance": 50,
+  "reboundMissile": true
+}

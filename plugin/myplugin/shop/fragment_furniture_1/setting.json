@@ -1,0 +1,26 @@
+{
+    "price": {
+        "star": 15
+    },
+    "actorName": "g2042_furbox.actor",
+    "skin": {
+        "body": "1"
+    },
+    "idleAction": "idle_1",
+    "reportType": "shopNormal",
+    "type": "MoneyShop",
+    "randomReward": {
+        "num": 1,
+        "ifReduce": false,
+        "randomPool": true,
+        "obtainRecords": true,
+        "filtrationFun": "filtrationHaveGotShopItem",
+        "sparePool": "fragment_furniture_all",
+        "normalPool": "fragment_furniture_all",
+        "poolType": "fragment_furniture"
+    },
+    "rewardParams": {
+        "reason": "fragment_furniture_1",
+        "reward": []
+    }
+}

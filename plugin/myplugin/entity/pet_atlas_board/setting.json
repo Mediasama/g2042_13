@@ -1,0 +1,100 @@
+{
+    "actorName": "",
+    "name": "",
+    "canClick": true,
+    "disableCheckTouch": true,
+    "checkBlockCollision": false,
+    "checkBlockTouchEvent": false,
+    "checkEnterEvent": false,
+    "checkEnterEventOnClient": false,
+    "checkEnterEventOnServer": false,
+    "checkEntityTouchEvent": false,
+    "checkTouchEvent": false,
+    "sceneUI": {
+        "key": "petAtlas",
+        "width": 6.4,
+        "rotate": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "position": {
+            "x": 0,
+            "y": 4,
+            "z": -2
+        },
+        "camera": {
+            "offset": {
+                "x": -0.2,
+                "y": 4,
+                "z": 0
+            },
+            "yaw": 180,
+            "pitch": 0
+        }
+    },
+    "collider": {
+        "type": "Compound",
+        "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "child": [
+            {
+                "type": "Cylinder",
+                "radius": 1,
+                "height": 3,
+                "offset": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            }
+        ]
+    },
+    "interactionUI": {
+        "cfgKey": "interactionUI",
+        "centerBtns": [
+            {
+                "text": "",
+                "image": "set:g2042_decoretion.json image:sbar_0_magnifier",
+                "uiEvent": {
+                    "uiName": "petAtlas2D"
+                },
+                "imageSize": {
+                    "width": "100",
+                    "height": "100"
+                },
+                "widgetFileName": "widget_button_image_center",
+                "enableTextBorder": true
+            }
+        ],
+        "followParams": {
+            "followScenePos": false,
+            "offset": {
+                "x": 4,
+                "y": 3,
+                "z": 0
+            }
+        }
+    },
+    "interaction": {
+        "radius": 8,
+        "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        }
+    }
+}

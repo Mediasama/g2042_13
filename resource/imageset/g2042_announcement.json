@@ -1,0 +1,32 @@
+{
+    "frames": {
+        "img_0_announcement": {
+            "frame": {
+                "x": 1,
+                "y": 1,
+                "w": 616,
+                "h": 362
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 616,
+                "h": 362
+            },
+            "sourceSize": {
+                "w": 616,
+                "h": 362
+            }
+        }
+    },
+    "meta": {
+        "image": "g2042_announcement.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 618,
+            "h": 364
+        },
+        "scale": "1",
+        "type": "frame"
+    }
+}

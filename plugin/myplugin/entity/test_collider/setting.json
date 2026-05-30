@@ -1,0 +1,131 @@
+{
+    "base": "decorate_base",
+    "actorName": "g2042_interior_7.actor",
+    "skin": {
+        "body": 1
+    },
+    "isStatic": 0,
+    "collision": true,
+    "collider": {
+        "type": "Compound",
+        "offset": {
+            "x": -15,
+            "y": 0.03,
+            "z": -15.18
+        },
+        "rotation": {
+            "x": 0,
+            "y": 180,
+            "z": 0
+        },
+        "child": [
+            {
+                "type": "Compound",
+                "offset": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "child": [
+                    {
+                        "type": "Box",
+                        "extent": {
+                            "x": 30,
+                            "y": 0.3,
+                            "z": 30
+                        },
+                        "offset": {
+                            "x": -15,
+                            "y": -0.3,
+                            "z": -15
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": null,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "Box",
+                        "extent": {
+                            "x": 30,
+                            "y": 6,
+                            "z": 0.3
+                        },
+                        "offset": {
+                            "x": -15,
+                            "y": 0,
+                            "z": -30.15
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "Box",
+                        "extent": {
+                            "x": 30,
+                            "y": 6,
+                            "z": 0.3
+                        },
+                        "offset": {
+                            "x": -30.15,
+                            "y": 0,
+                            "z": -15
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 90,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "Box",
+                        "extent": {
+                            "x": 30,
+                            "y": 6,
+                            "z": 0.3
+                        },
+                        "offset": {
+                            "x": -15,
+                            "y": 0,
+                            "z": 0.15
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 180,
+                            "z": 0
+                        }
+                    },
+                    {
+                        "type": "Box",
+                        "extent": {
+                            "x": 30,
+                            "y": 6,
+                            "z": 0.3
+                        },
+                        "offset": {
+                            "x": 0.15,
+                            "y": 0,
+                            "z": -15
+                        },
+                        "rotation": {
+                            "x": 0,
+                            "y": 270,
+                            "z": 0
+                        }
+                    }
+                ]
+            },
+            {"type": "Compound","offset": { "x": 0, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 0, "z": 0 },"child": [{"type": "Box","extent": {"x": 100,"y": 0.3,"z": 100},"offset": {"x": 0,"y": 6.15,"z": 0}},{"type": "Box","extent": { "x": 30, "y": 6, "z": 0.3 },"offset": { "x": -15, "y": 0, "z": -30.15 },"rotation": { "x": 0, "y": 0, "z": 0 }},{"type": "Box","extent": { "x": 30, "y": 6, "z": 0.3 },"offset": { "x": -30.15, "y": 0, "z": -15 },"rotation": { "x": 0, "y": 90, "z": 0 }},{"type": "Box","extent": { "x": 30, "y": 6, "z": 0.3 },"offset": { "x": -15, "y": 0, "z": 0.15 },"rotation": { "x": 0, "y": 180, "z": 0 }},{"type": "Box","extent": { "x": 30, "y": 6, "z": 0.3 },"offset": { "x": 0.15, "y": 0, "z": -15 },"rotation": { "x": 0, "y": 270, "z": 0 }}]}
+
+        ]
+    }
+}

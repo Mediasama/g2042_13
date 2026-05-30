@@ -1,0 +1,10 @@
+colorId	icon	color
+唯一索引	颜色图标	颜色值
+1	set:g2042_blackboard.json image:btn_0_white	▢FFFFFFFF
+2	set:g2042_blackboard.json image:btn_0_red	▢FFDC143C
+3	set:g2042_blackboard.json image:btn_0_orange	▢FFFF6A19
+4	set:g2042_blackboard.json image:btn_0_yellow	▢FFFFF229
+5	set:g2042_blackboard.json image:btn_0_green	▢FF25FF3F
+6	set:g2042_blackboard.json image:btn_0_powder	▢FFFF80DA
+7	set:g2042_blackboard.json image:btn_0_blue	▢FF0096FF 
+8	set:g2042_blackboard.json image:btn_0_purple	▢FF9256FF

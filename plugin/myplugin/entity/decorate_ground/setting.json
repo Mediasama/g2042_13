@@ -1,0 +1,120 @@
+{
+    "base": "decorate_base",
+    "actorName": "g2042_ground.actor",
+    "collision": true,
+    "viewDistance": 400,
+    "collider": {
+        "type": "Compound",
+        "offset": {
+            "x": -1,
+            "y": -10,
+            "z": 0
+        },
+        "rotation": {
+            "x": 0,
+            "y": -90,
+            "z": 0
+        },
+        "child": [
+            {
+                "type": "Cylinder",
+                "radius": 106.5,
+                "height": 10,
+                "offset": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Cylinder",
+                "radius": 90,
+                "height": 10,
+                "offset": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 221
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Box",
+                "extent": {
+                    "x": 26,
+                    "y": 10,
+                    "z": 50
+                },
+                "offset": {
+                    "x": 0.5,
+                    "y": 0,
+                    "z": 116
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Box",
+                "extent": {
+                    "x": 10,
+                    "y": 10,
+                    "z": 20
+                },
+                "offset": {
+                    "x": 13 ,
+                    "y": 0,
+                    "z": 106
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 150,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Box",
+                "extent": {
+                    "x": 10,
+                    "y": 10,
+                    "z": 20
+                },
+                "offset": {
+                    "x": -11 ,
+                    "y": 0,
+                    "z": 108
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 20,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Cylinder",
+                "radius": 26,
+                "height": 10,
+                "offset": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 305
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            }
+        ]
+    }
+}

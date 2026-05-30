@@ -1,0 +1,39 @@
+{
+    "base": "pet_egg_base",
+    "actorName": "g2042_pet_egg_animal.actor",
+    "skin": {
+        "body": "1"
+    },
+    "price": {
+        "gold": 1050
+    },
+    "randomReward": {
+        "num": 1,
+        "ifReduce": false,
+        "poolType": "egg_ancient"
+    },
+    "info": {
+        "items": [
+            {
+                "quality": 1,
+                "text": "pet_shop_ancient_random_1"
+            },
+            {
+                "quality": 2,
+                "text": "pet_shop_ancient_random_2"
+            },
+            {
+                "quality": 3,
+                "text": "pet_shop_ancient_random_3"
+            },
+            {
+                "quality": 4,
+                "text": "pet_shop_ancient_random_4"
+            },
+            {
+                "quality": 5,
+                "text": "pet_shop_ancient_random_5"
+            }
+        ]
+    }
+}

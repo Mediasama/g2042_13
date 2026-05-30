@@ -1,0 +1,49 @@
+<?xml version = "1.0" encoding = "GB2312"?>
+<ActorTemplates>
+	<ActorTemplate name="g2020_pet_eggshop.actor" Originalscale="1 1 1" Skeleton="g2020_pet_egg_motion.skel" AttackScale="1" TextHeight="0" IsShowShadow="true" WoundBone="" WoundAngle="25" SelectedRingSize="1" SoundName1="" SoundName2="" SoundName3="" SoundName4="" SoundName5="" SoundFileNum="0" Volume="0.8" MinDistance="1" MaxDistance="16" IntervalTime="2" Alpha="1">
+		<BodyParts>
+			<BodyPart MasterName="body" SlaveName="1" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<Skin MeshName = "g2020_pet_egg_actor_01.skin" ChangeColor = "1.88889e+31 6.49027e-10 8.27303e+23 6.48245e-10" UVSpeed = "0 0" LocalAlpha = "1" LocalBrightnessScale = "1.5" UseBloom = "false" UseTransparentNearestSlice = "false" SpecularColor = "1 1 1 1" SpecularCoef = "0.15" SpecularStrength = "1">
+				</Skin>
+			</BodyPart>
+			<BodyPart MasterName="body" SlaveName="2" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<Skin MeshName = "g2020_pet_egg_actor_02.skin" ChangeColor = "1.88889e+31 6.49027e-10 8.27303e+23 6.48245e-10" UVSpeed = "0 0" LocalAlpha = "1" LocalBrightnessScale = "2" UseBloom = "false" UseTransparentNearestSlice = "false" SpecularColor = "1 1 1 1" SpecularCoef = "0.15" SpecularStrength = "1">
+				</Skin>
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="39_crown_widget.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.330928"/>
+					<Position_Y value="-0.126108"/>
+					<Position_Z value="0.30998"/>
+					<yaw value="-150.071"/>
+					<pitch value="-8.14634"/>
+					<roll value="167.732"/>
+					<scale value="1"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+					<UseTransparentNearestSlice value="false"/>
+					<SpecularColor value="1 1 1 1"/>
+					<SpecularCoef value="0.15"/>
+					<SpecularStrength value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="body" SlaveName="3" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<Skin MeshName = "g2020_pet_egg_actor_03.skin" ChangeColor = "1.88889e+31 6.49027e-10 8.27303e+23 6.48245e-10" UVSpeed = "0 0" LocalAlpha = "1" LocalBrightnessScale = "2.5" UseBloom = "false" UseTransparentNearestSlice = "false" SpecularColor = "1 1 1 1" SpecularCoef = "0.15" SpecularStrength = "1">
+				</Skin>
+			</BodyPart>
+		</BodyParts>
+		<Skills>
+			<Skill Name="idle" EnableWound="false" UserDefineTime="-2" TextMode="0">
+				<Animation Name = "g2020_pet_egg_motion_idle.anim" BeginTime = "0" Times = "-1" Length = "1.7" FadeTime = "0.25" Channel = "" TimeScale = "1">
+				</Animation>
+				<ActorScale  beginTime = "0" durationTime = "1" beginScale = "1.5" endScale = "1.5" >
+				</ActorScale>
+				<ActorScaleChange  beginScale = "3" endScale = "3" >
+				</ActorScaleChange>
+			</Skill>
+		</Skills>
+		<Anims>
+				<Anim Name="g2020_pet_egg_motion_idle.anim"/>
+		</Anims>
+	</ActorTemplate>
+</ActorTemplates>

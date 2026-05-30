@@ -1,0 +1,57 @@
+{
+  "autoRotateColliderBox": true,
+  "collider": {
+    "type": "Compound",
+    "offset": {
+        "x": 0,
+        "y": -2,
+        "z": 0
+    },
+    "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+    },
+    "child": [
+        {
+            "type": "Cylinder",
+            "radius": 1,
+            "height": 3,
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            }
+        }
+    ]
+},
+  "canHitRider": true,
+  "collideBlock": 0,
+  "collideEntity": 1,
+  "collisionGroup": 1,
+  "collisionMask": 3,
+  "followTarget": false,
+  "followTargetRotationOffset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "gravity": 0,
+  "hitCount": 100,
+  "hitInterval": 999,
+  "hitSound": {
+    "loop": false,
+    "selfOnly": false,
+    "volume": 4
+  },
+  "lifeTime": 20,
+  "moveAcc": 0,
+  "moveSpeed": 0.1,
+  "rotateSpeed": 0,
+  "hitSkill": "myplugin/pet_skill_hit_30"
+}

@@ -1,0 +1,18 @@
+{
+    "Dialog": {
+        "Window": {
+            "Type": "Layout",
+            "Name": "Transitions",
+            "Property": [
+                {
+                    "Name": "EffectFileName",
+                    "Value": "g2042_transition.effect"
+                },
+                {
+                    "Name": "Area",
+                    "Value": "{{0,0},{0,0},{1,0},{1,0}}"
+                }
+            ]
+        }
+    }
+}

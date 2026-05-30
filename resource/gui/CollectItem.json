@@ -1,0 +1,196 @@
+{
+    "Dialog": {
+        "Window": {
+            "Type": "Layout",
+            "Name": "CollectItem",
+            "Property": [
+                {
+                    "Name": "EffectScale",
+                    "Value": "1 1"
+                },
+                {
+                    "Name": "EffectOffset",
+                    "Value": "0 0 0"
+                },
+                {
+                    "Name": "BackgroundColor",
+                    "Value": "1 0 0 0.494118"
+                },
+                {
+                    "Name": "Area",
+                    "Value": "{{0,0},{0,0},{0.148438,0},{0.169444,0}}"
+                },
+                {
+                    "Name": "AutoSize",
+                    "Value": "true"
+                },
+                {
+                    "Name": "MinFont",
+                    "Value": "HT16"
+                },
+                {
+                    "Name": "AutoShrinkFont",
+                    "Value": "false"
+                },
+                {
+                    "Name": "SoundName",
+                    "Value": "0"
+                },
+                {
+                    "Name": "WndOpenSound",
+                    "Value": "0"
+                },
+                {
+                    "Name": "WndCloseSound",
+                    "Value": "0"
+                },
+                {
+                    "Name": "MirroredWrappingType",
+                    "Value": "None"
+                }
+            ],
+            "Window": [
+                {
+                    "Type": "StaticImage",
+                    "Name": "CollectItem-Icon",
+                    "Property": [
+                        {
+                            "Name": "EffectScale",
+                            "Value": "1 1"
+                        },
+                        {
+                            "Name": "EffectOffset",
+                            "Value": "0 0 0"
+                        },
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,0},{0,0},{0.539267,0},{1,0}}"
+                        },
+                        {
+                            "Name": "MinFont",
+                            "Value": "HT16"
+                        },
+                        {
+                            "Name": "AutoShrinkFont",
+                            "Value": "false"
+                        },
+                        {
+                            "Name": "SoundName",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "ImageName",
+                            "Value": "set:g2042_little_game.json image:img_0_fruiticon_bigsize"
+                        },
+                        {
+                            "Name": "HexgonTopImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonTopColor",
+                            "Value": "1 1 1 1"
+                        },
+                        {
+                            "Name": "HexgonSideImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonSideColor",
+                            "Value": "1 1 1 1"
+                        },
+                        {
+                            "Name": "HexgonOverlayerImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonOverlayerColor",
+                            "Value": "1 1 1 1"
+                        },
+                        {
+                            "Name": "MirroredWrappingType",
+                            "Value": "None"
+                        }
+                    ]
+                },
+                {
+                    "Type": "StaticText",
+                    "Name": "CollectItem-Txt",
+                    "Property": [
+                        {
+                            "Name": "EffectScale",
+                            "Value": "1 1"
+                        },
+                        {
+                            "Name": "EffectOffset",
+                            "Value": "0 0 0"
+                        },
+                        {
+                            "Name": "Area",
+                            "Value": "{{0.570681,0},{0,0},{0.791734,0},{0.269901,0}}"
+                        },
+                        {
+                            "Name": "VerticalAlignment",
+                            "Value": "Centre"
+                        },
+                        {
+                            "Name": "AutoSize",
+                            "Value": "true"
+                        },
+                        {
+                            "Name": "Text",
+                            "Value": "+15"
+                        },
+                        {
+                            "Name": "Font",
+                            "Value": "IS32"
+                        },
+                        {
+                            "Name": "MinFont",
+                            "Value": "IS16"
+                        },
+                        {
+                            "Name": "AutoShrinkFont",
+                            "Value": "true"
+                        },
+                        {
+                            "Name": "SoundName",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "TextColor",
+                            "Value": "1 0.988235 0.0901961 1"
+                        },
+                        {
+                            "Name": "TextVertAlignment",
+                            "Value": "Bottom"
+                        },
+                        {
+                            "Name": "AllShowOneLine",
+                            "Value": "true"
+                        },
+                        {
+                            "Name": "TextLineExtraSpace",
+                            "Value": "0"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,17 @@
+{
+  "antiGravity": 0.1,
+  "avoidBuff": [
+    "myplugin/public_pet_up_buff"
+  ],
+  "leaveMapRemove": true,
+  "sound": {
+    "sound": "/sound/g2042_pet_teleport.mp3",
+    "loop": false,
+    "volume": 1,
+    "rollOffType": "LINEAR",
+    "distance": [
+      1,
+      1
+    ]
+  }
+}

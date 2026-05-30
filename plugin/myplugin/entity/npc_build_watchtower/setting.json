@@ -1,0 +1,150 @@
+{
+    "base": "decorate_base",
+    "isStatic": 0,
+    "actorName": "g2042_build_watchtower.actor",
+    "collision": true,
+        "centerBtns": [
+            {
+                "text": "",
+                "image": "set:g2042_common.json image:btn_0_shop",
+                "shopCfg": "myplugin/hand_text_1",
+                "imageSize": {
+                    "width": "120",
+                    "height": "120"
+                },
+                "widgetFileName": "widget_button_image_center",
+                "enableTextBorder": true
+            }
+        ],
+    "collider": {
+        "type": "Compound",
+        "offset": {
+            "x": 0,
+            "y": -12.5,
+            "z": 0
+        },
+        "rotation": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+        },
+        "child": [
+            {
+                "type": "Box",
+                "extent": {
+                    "x": 4.5,
+                    "y": 4,
+                    "z": 1.2
+                },
+                "offset": {
+                    "x": -13.6,
+                    "y": 12.5,
+                    "z": -5.5
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Box",
+                "extent": {
+                    "x": 4.5,
+                    "y": 4,
+                    "z": 1.2
+                },
+                "offset": {
+                    "x": -13.6,
+                    "y": 12.5,
+                    "z": 5.2
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Box",
+                "extent": {
+                    "x": 4.5,
+                    "y": 4,
+                    "z": 0.5
+                },
+                "offset": {
+                    "x": -8.6,
+                    "y": 89,
+                    "z": -3.35
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            {
+                "type": "Box",
+                "extent": {
+                    "x": 4.5,
+                    "y": 4,
+                    "z": 0.5
+                },
+                "offset": {
+                    "x": -8.6,
+                    "y": 89,
+                    "z": 2.9
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+      {
+        "height": 88,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "radius": 13.8,
+        "type": "Cylinder"
+      },
+      {
+        "height": 2,
+        "offset": {
+          "x": 0,
+          "y": 87.3,
+          "z": 0
+        },
+        "radius": 16,
+        "type": "Cylinder"
+      },
+      {
+        "height": 20,
+        "offset": {
+          "x": 0,
+          "y": 89.3,
+          "z": 0
+        },
+        "radius": 7.27,
+        "type": "Cylinder"
+      },
+            {
+                "type": "Sphere",
+                "radius": 9,
+                "offset": {
+                    "x": 0,
+                    "y": -2,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            }
+        ]
+    }
+}

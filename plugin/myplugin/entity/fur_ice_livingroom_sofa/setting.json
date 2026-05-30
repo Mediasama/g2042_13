@@ -1,0 +1,216 @@
+{
+  "actorName": "g2042_ice_livingroom_sofa.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "attachPoints": [
+    {
+      "bone": "s_shafa_l",
+      "name": "s_shafa_l",
+      "position": {
+        "x": -0.2,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      }
+    },
+    {
+      "bone": "s_shafa_r",
+      "name": "s_shafa_r",
+      "position": {
+        "x": -0.2,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      }
+    }
+  ],
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 4.8,
+          "y": 0.9,
+          "z": 1.7
+        },
+        "offset": {
+          "x": 0,
+          "y": 0.2,
+          "z": 0.15
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 0.6,
+          "y": 1.5,
+          "z": 1.8
+        },
+        "offset": {
+          "x": -2.15,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 0.6,
+          "y": 1.5,
+          "z": 1.8
+        },
+        "offset": {
+          "x": 2.15,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 4.1,
+          "y": 2.5,
+          "z": 0.4
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.8
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 1.5,
+          "y": 2.9,
+          "z": 0.4
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.8
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 0.5,
+          "y":3.3,
+          "z": 0.4
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.8
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      }
+    ],
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "type": "Compound"
+  },
+  "name": "",
+  "ridePos": [
+    {
+      "attachPoint": "s_shafa_l",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rideAction": {
+        "idle": "sit2"
+      },
+      "view": false,
+      "yaw": 90
+    },
+    {
+      "attachPoint": "s_shafa_r",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rideAction": {
+        "idle": "sit2"
+      },
+      "view": false,
+      "yaw": 0
+    }
+  ],
+  "skin": {
+    "body": 1
+  }
+}

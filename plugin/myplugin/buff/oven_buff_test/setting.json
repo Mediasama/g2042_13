@@ -1,0 +1,16 @@
+{
+    "buffAction": {
+        "isClient": true,
+        "startAction": {
+            "actionName": "shut"
+        }
+    },
+    "actionMap": {
+        "idle": "close"
+    },
+    "sound": {
+        "sound": "/sound/g2042_open_box.mp3",
+        "loop": false,
+        "volume": 1
+    }
+}

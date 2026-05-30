@@ -1,0 +1,43 @@
+{
+  "base": "fur_base",
+  "actorName": "g2042_school_pinktable_1.actor",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "collision": true,
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Box",
+        "extent": { "x": 4.8, "y": 0.12, "z": 1.85 },
+        "offset": { "x": -0.15, "y": 0.98, "z": 0 },
+        "rotation": { "x": 0, "y": 0, "z": 0 }
+      },
+      {
+        "type": "Box",
+        "extent": { "x": 4.8, "y": 0.12, "z": 0.7 },
+        "offset": { "x": -0.15, "y": 0.63, "z": 1.75 },
+        "rotation": { "x": 0, "y": 0, "z": 0 }
+      },
+      {
+        "type": "Box",
+        "extent": { "x": 4.8, "y": 0.12, "z": 0.7 },
+        "offset": { "x": -0.15, "y": 0.63, "z": -1.77 },
+        "rotation": { "x": 0, "y": 0, "z": 0 }
+      }
+    ]
+  }
+}

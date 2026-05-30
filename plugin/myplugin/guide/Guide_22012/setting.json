@@ -1,0 +1,22 @@
+{
+  "next_step": 22013,
+  "params": {
+    "bottomTip": {
+      "showTime": 5,
+      "tip": "gui_lang_guide_tip_wall"
+    },
+    "_pageBottomTip": {
+      "showTime": 5,
+      "tip": "guide_lang_decoration_choose_other_wallpaper"
+    },
+    "page": "page2",
+    "hideChatMain": true
+  },
+  "remark": "装修-告知更换屋顶壁纸",
+  "step": 22012,
+  "step_activate_func": "checkOpenedDecOutUI",
+  "step_effect": 110,
+  "step_end_func": "closeDecOutGuide",
+  "step_listen_key": "leave_outDec",
+  "step_listen_type": "Special"
+}

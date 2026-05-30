@@ -1,0 +1,10 @@
+{
+  "skin": {
+    "custom_hand_3": "g2042_school_pizza_3"
+  },
+  "sound": {
+      "sound": "/sound/g2042_school_get_food.mp3",
+      "loop": false,
+      "volume": 0.5
+  }
+}

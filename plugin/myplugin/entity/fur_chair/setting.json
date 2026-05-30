@@ -1,0 +1,31 @@
+{
+    "actorName": "g2020_fru_chairs.actor",
+    "base": "fur_base",
+    "boundingVolume": {
+        "type": "Composite",
+        "params": [
+            {
+                "type": "VerticalBox",
+                "params": [
+                    -1.1,
+                    0,
+                    -0.7,
+                    1.1,
+                    1,
+                    0.5
+                ]
+            }
+        ]
+    },
+    "clickProps": [
+        {
+            "func": "clickPublicFurniture"
+        },
+        {
+            "func": "decorationEdit"
+        }
+    ],
+    "skin": {
+        "body": "15"
+    }
+}

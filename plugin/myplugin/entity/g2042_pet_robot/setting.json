@@ -1,0 +1,40 @@
+{
+  "actorName": "g2042_pet_furniture_robot.actor",
+  "base": "decorate_base",
+  "isStatic": 0,
+  "blockCameraOnCollision": 0,
+  "name": "",
+    "collider": {
+        "type": "Compound",
+        "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "child": [
+            {
+                "type": "Cylinder",
+                "radius": 0.2,
+                "height": 0.3,
+                "offset": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            }
+        ]
+    },
+  "skin": {
+    "body": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+    "preCondition": [
+        {
+            "compType": "==",
+            "value": false,
+            "valueKey": "checkPetNumOverflow",
+            "failTips": "gui_max_pet_num"
+        }
+    ],
+    "rewardParams": {
+        "reason": "box_time_egg_base",
+        "reward": []
+    },
+    "uiParams": {
+        "confirmUIName": "petEggBuyConfirm",
+        "successOpenUI": "petHatchingDialog"
+    },
+    "type": "MoneyShop"
+}

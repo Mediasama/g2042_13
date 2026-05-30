@@ -1,0 +1,131 @@
+{
+  "actorName": "g2042_import_blue_livingroom_singlesofa2.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "attachPoints": [
+    {
+      "bone": "bip01",
+      "name": "s_toilet",
+      "position": {
+        "x": 0,
+        "y": 0.65,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  ],
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "type": "Box",
+        "extent": {
+          "x": 2.3,
+          "y": 0.8,
+          "z": 1.3
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0.3
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 1.4,
+          "y": 0.4,
+          "z": 1.7
+        },
+        "offset": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0
+        },
+        "rotation": {
+          "x": 5,
+          "y": 0,
+          "z": 13
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 1.4,
+          "y": 0.4,
+          "z": 1.7
+        },
+        "offset": {
+          "x": -0.5,
+          "y": 0.5,
+          "z": 0
+        },
+        "rotation": {
+          "x": 5,
+          "y": 0,
+          "z": -13
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 2.3,
+          "y": 1.5,
+          "z": 0.5
+        },
+        "offset": {
+          "x": 0,
+          "y": 0.3,
+          "z": -0.5
+        },
+        "rotation": {
+          "x": -10,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "ridePos": [
+    {
+      "attachPoint": "s_toilet",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "view": true,
+      "yaw": 0
+    }
+  ],
+  "skin": {
+    "body": 1
+  }
+}

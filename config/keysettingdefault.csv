@@ -1,0 +1,29 @@
+KeyItemId	Info	InfoKey	KeyCode	IsTitle	Language
+计数id	备注		ascii码	是否标题	多语言
+1	常用设置			1	gui_keysetting_often
+2	鼠标锁定开关	~	192	0	gui_keysetting_mousestate
+3	ESC	ESC	27	0	gui_keysetting_back
+4	聊天框	T	84	0	gui_keysetting_chat
+5	个人商店	<	188	0	gui_keysetting_personalshop
+6	商店	>	190	0	gui_keysetting_appShop
+7	小地图	M	77	0	gui_keysetting_map
+8	调整视角	F5	116	0	gui_keysetting_personview
+9	聊天发送	enter	13	0	gui_keysetting_chatsend
+10	潜行	shift	16	0	gui_keysetting_shift
+11	奔跑	ctrl	17	0	gui_keysetting_ctrl
+12	跳跃	space	32	0	gui_keysetting_jump
+13	移动设置			1	gui_keysetting_move_title
+14	向前移动	W	87	0	gui_keysetting_forward
+15	向后移动	S	83	0	gui_keysetting_backward
+16	向左移动	A	65	0	gui_keysetting_left
+17	向右移动	D	68	0	gui_keysetting_right
+18	道具栏			1	gui_keysetting_inventory
+19	丢弃物品	Q	81	0	gui_keysetting_discard_item
+20	其它设置			1	gui_keysetting_other
+21	跳伞	F	70	0	gui_keysetting_parachute
+22	换弹	R	82	0	gui_keysetting_reloadbullet
+23	锁定位置	L	76	0	gui_keysetting_change_camera_status
+24	变换物品	K	75	0	gui_keysetting_change_actor
+25	客户端调试	F11	122	0	gui_client_debug
+26	GM快捷键	F1	112	0	gm_debug
+27	刷新交互UI	F4	115	0	gm_refresh_interaction

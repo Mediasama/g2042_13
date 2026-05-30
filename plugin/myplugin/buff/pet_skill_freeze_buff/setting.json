@@ -1,0 +1,11 @@
+{
+    "buffAction": {
+        "isClient": false,
+        "startAction": {
+            "actionName": "g2042_freeze"
+        },
+        "endAction": {
+            "actionName": "idle"
+        }
+    }
+}

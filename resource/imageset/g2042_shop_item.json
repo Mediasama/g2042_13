@@ -1,0 +1,104 @@
+{
+    "frames": {
+        "img_0_coin_privilege": {
+            "frame": {
+                "x": 1,
+                "y": 1,
+                "w": 309,
+                "h": 291
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 309,
+                "h": 291
+            },
+            "sourceSize": {
+                "w": 309,
+                "h": 291
+            }
+        },
+        "img_0_incubators_1": {
+            "frame": {
+                "x": 1,
+                "y": 293,
+                "w": 318,
+                "h": 399
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 318,
+                "h": 399
+            },
+            "sourceSize": {
+                "w": 318,
+                "h": 399
+            }
+        },
+        "img_0_incubators_2": {
+            "frame": {
+                "x": 1,
+                "y": 693,
+                "w": 318,
+                "h": 399
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 318,
+                "h": 399
+            },
+            "sourceSize": {
+                "w": 318,
+                "h": 399
+            }
+        },
+        "img_0_incubators_3": {
+            "frame": {
+                "x": 1,
+                "y": 1093,
+                "w": 318,
+                "h": 399
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 318,
+                "h": 399
+            },
+            "sourceSize": {
+                "w": 318,
+                "h": 399
+            }
+        },
+        "img_0_snowhouse_gift": {
+            "frame": {
+                "x": 1,
+                "y": 1493,
+                "w": 318,
+                "h": 399
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 318,
+                "h": 399
+            },
+            "sourceSize": {
+                "w": 318,
+                "h": 399
+            }
+        }
+    },
+    "meta": {
+        "image": "g2042_shop_item.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 320,
+            "h": 1893
+        },
+        "scale": "1",
+        "type": "frame"
+    }
+}

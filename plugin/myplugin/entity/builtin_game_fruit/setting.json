@@ -1,0 +1,70 @@
+{
+    "canClick": true,
+    "actorName": "empty.actor",
+    "autoRotateColliderBox": true,
+    "blockCameraOnCollision": 1,
+    "checkBlockTouchEvent": false,
+    "checkEntityTouchEvent": false,
+    "checkTouchEvent": false,
+    "collision": false,
+    "collisionGroup": 2,
+    "collisionMask": 1,
+    "disableCheckTouch": true,
+    "disableShadow": true,
+    "isStatic": 0,
+    "name": "",
+    "unassailable": 1,
+    "useStaticCollider": true,
+    "viewDistance": 200,
+    "customHeadOffset": {
+        "x": 3.5,
+        "y": 0,
+        "z": 3
+    },
+    "clickProps": [
+        {
+            "func": "checkJoinGame",
+            "gameType": 3
+        }
+    ],
+  "sceneUI": {
+    "distance": 10,
+    "key": "builtinGameRemain",
+    "gameType": 3,
+    "width": 10,
+    "rotate": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "position": {
+      "x": 0,
+      "y": 3,
+      "z": -3
+    }
+  },
+  "collider": {
+    "child": [
+      {
+        "height": 9.1716813278198,
+        "offset": {
+          "x": -0.05417268263901,
+          "y": 0.0,
+          "z": -0.63100115654236
+        },
+        "radius": 4.274334716797,
+        "type": "Cylinder"
+      },
+      {
+        "offset": {
+          "x": -0.14812429378736,
+          "y": 9.0548672485352,
+          "z": -0.46485532572753
+        },
+        "radius": 4.9858406829834,
+        "type": "Sphere"
+      }
+    ],
+    "type": "Compound"
+  }
+}

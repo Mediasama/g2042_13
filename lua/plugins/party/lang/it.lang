@@ -1,0 +1,52 @@
+
+
+language_start:party
+
+ui_party_create_room_name=Buona festa
+ui_party_create_room_desc=Per favore, vieni a giocare con me!
+ui_create_a_party=[Party]▢FF39F3FF{.}▢FF39F3FF ha creato una festa, venite a giocare insieme!
+tip_party_new_egg=[Festa]▢FF39F3FF{.}▢FF39F3FF sta per aprire▢FFFF8400 Uovo di lava▢FF39F3FF, vieni a ritirare il▢FFFF8400 regalo▢FF39F3FF!
+ui_party_player_max=La festa è piena
+ui_party_over=La festa è finita
+ui_party_almost_over=La festa è finita in un minuto
+ui_party_host=Padrone di casa
+ui_party_kick=butta fuori
+tip_party_leave_confirm=Sei sicuro di voler lasciare la festa?
+tip_party_no_party=Vieni a creare la tua festa!
+gui_party_map_name=Primavera calda giapponese
+gui_party_remain_time=Tempo rimanente del gruppo: {.}min
+
+ui_create_party_fail_3=Creazione non riuscita, errore: {.}
+
+ui_lang_show=Linguaggio: {.}
+gui_partying_tip=Partecipare alla festa di <▢FFFFD700{.}▢FFFFFFFF>
+ui_party_main_title2=Feste popolari
+ui_party_main_title1=La migliore festa
+ui_party_main_title3=Festa degli amici
+ui_party_main_title5=Trova una festa
+ui_party_main_create_party=creare
+ui_party_main_setting_party=Impostare
+ui_party_main_join_btn=Aderire
+ui_party_help_title=Introduzione al gioco
+ui_party_help_content=1. Unisciti alla festa e incontra altri nuovi amici! \n2. Crea una festa e invita gli amici a giocare insieme! \n3. Apri le uova da compagnia limitate del party e condividi la felicità con gli amici!
+ui_party_create_title1=Crea una festa
+ui_party_create_title2=Nome del partito
+ui_party_create_title3=Descrizione della festa
+ui_party_setting_title=Impostazioni festa
+
+gui_give_love_fail=Come fallito, puoi mettere mi piace solo una volta al giorno!
+ui_inability_give_love=Il livello dell'isola deve essere di livello 10 prima che possa piacerti!
+gui_give_love_success=Come il successo!
+ui_create_party_fail_1=Già nella mia festa
+ui_create_party_fail_2=Creazione del partito fallita
+ui_abnormal_exit_1=Ti è stato chiesto di lasciare la festa! Esci automaticamente tra {.} secondi
+ui_abnormal_exit_2=La festa è finita e sei tornato a casa tua!
+gui_join_party_fail_1=La festa ha raggiunto il limite massimo, riprova più tardi!
+gui_join_party_fail_2=Impossibile partecipare, la festa è finita!
+gui_join_party_fail_3=Impossibile partecipare
+
+tip_party_master_jump_confirm=Se il proprietario della festa se ne va, la festa attuale finirà prima
+ui_party_main_back_party=Torna alla mia festa
+ui_party_over_manual=Il proprietario della festa ha chiuso la festa in anticipo
+
+language_end:party

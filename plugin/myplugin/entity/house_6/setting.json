@@ -1,0 +1,63 @@
+{
+    "actorName": "g2042_house_6.actor",
+    "base": "base_house",
+    "headTextHeight": 5,
+    "headTextScale": 5,
+	  "editBuff": "myplugin/house_6_decorating_buff",
+  "headEffect": {
+    "effect": "@g2042_ui_biaodian.effect",
+    "once": false,
+    "pos": {"x":0,"y":11,"z":0},
+    "scale": {"x":4,"y":4,"z":4},
+    "yaw": 0
+  },
+    "name": "",
+    "skin": {
+        "body": "1"
+    },
+    "innerHouseMapName": "map_house_6",
+    "collider": {
+        "child": [
+      {
+        "extent": {
+          "x": 6,
+          "y": 5,
+          "z": 8
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -1
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 3.6,
+          "y": 0.7,
+          "z": 1.4
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 3.8
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 3.6,
+          "y": 0.4,
+          "z": 1.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 5
+        },
+        "type": "Box"
+      }
+    ],
+    "type": "Compound"
+  }
+}

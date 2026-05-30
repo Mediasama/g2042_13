@@ -1,0 +1,52 @@
+
+
+language_start:party
+
+ui_party_create_room_name=Fiesta
+ui_party_create_room_desc=¡Jugamos juntos, vamos!
+ui_create_a_party=[Fiesta]▢FF39F3FF{.}▢FF39F3FF acaba de crear una fiesta,únete ahora ！
+tip_party_new_egg=[Fiesta]▢FF39F3FF{.}▢FF39F3FF está abriendo▢FFFF8400Huevo de Lava▢FF39F3FF,¡Venga para recibir los ▢FFFF8400regalos▢FF39F3FF!
+ui_party_player_max=Fiesta está llena
+ui_party_over=Fiesta terminada
+ui_party_almost_over=Fiesta terminará en 1 min
+ui_party_host=Dueño
+ui_party_kick=Expulsar
+tip_party_leave_confirm=¿Quieres salir de la fiesta?
+tip_party_no_party=¡Crear tu propia fiesta!
+gui_party_map_name=Baño Japonés
+gui_party_remain_time=Tiempo restante:{.}min(s)
+
+ui_create_party_fail_3=Fiesta no creada,error：{.}
+
+ui_lang_show=Idioma:{.}
+gui_partying_tip=Está en fiesta de <▢FFFFD700{.}▢FFFFFFFF>
+ui_party_main_title2=Fiesta popular
+ui_party_main_title1=Mejor Fiesta
+ui_party_main_title3=Fiesta de amigos
+ui_party_main_title5=Buscar fiesta
+ui_party_main_create_party=Crear
+ui_party_main_setting_party=Ajustes
+ui_party_main_join_btn=Unirse
+ui_party_help_title=Detalles
+ui_party_help_content=1.¡Ir a las fiestas para conocer más gente!\n2.¡Celebrar una fiesta junto con tus amigos!\n3.¡Abrir el huevo exclusivamente para la fiesta y compartir la sorpresa con tus amigos!
+ui_party_create_title1=Crear fiesta
+ui_party_create_title2=Nombre de fiesta
+ui_party_create_title3=Descripción de fiesta
+ui_party_setting_title=Ajustes de fiesta
+
+gui_give_love_fail=Sólo se puede dar Me Gusta 1 vez al día
+ui_inability_give_love=¡Para dar  Me Gusta tu isla tiene que alcanzar al Niv.10!
+gui_give_love_success=Has dado Me Gusta
+ui_create_party_fail_1=Ya está en tu propia fiesta
+ui_create_party_fail_2=Fiesta no creada
+ui_abnormal_exit_1=¡Te pidieron que abandonaras la fiesta! Salir automáticamente en {.} Segundos
+ui_abnormal_exit_2=Fiesta terminada, ya está en tu casa
+gui_join_party_fail_1=Fiesta llena, inténtalo después
+gui_join_party_fail_2=No puedes ir a la fiesta, ya terminó
+gui_join_party_fail_3=No puedes ir
+
+tip_party_master_jump_confirm=If the party owner leaves, the current party will end early
+ui_party_main_back_party=Return to my party
+ui_party_over_manual=The party owner closed the party early
+
+language_end:party

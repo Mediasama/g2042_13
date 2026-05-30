@@ -1,0 +1,6 @@
+{
+    "base": "decorate_base",
+    "actorName": "g2042_decorate_robot.actor",
+    "collision": true,
+    "isStatic": 0
+}

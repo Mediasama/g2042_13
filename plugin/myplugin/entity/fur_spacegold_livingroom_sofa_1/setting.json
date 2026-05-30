@@ -1,0 +1,134 @@
+{
+  "actorName": "g2042_space_livingroom_sofa_gold_1.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "attachPoints": [
+    {
+      "bone": "s_safa_1",
+      "name": "s_safa_1",
+      "position": {
+        "x": 0.1,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 270,
+        "z": 0
+      }
+    },
+    {
+      "bone": "s_safa_2",
+      "name": "s_safa_2",
+      "position": {
+        "x": 0.1,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 270,
+        "z": 0
+      }
+    }
+  ],
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 4.3,
+          "y": 0.6,
+          "z": 2.1
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 4.3,
+          "y": 2.3,
+          "z": 0.9
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.6
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 0.35,
+          "y": 1,
+          "z": 1.7
+        },
+        "offset": {
+          "x": 2,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 0.35,
+          "y": 1,
+          "z": 1.7
+        },
+        "offset": {
+          "x": -2,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      }
+    ],
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+    "base": "decorate_base",
+    "isStatic": 0,
+    "actorName": "empty.actor",
+    "collision": false,
+    "passiveBuffs": [
+        {
+            "name": "myplugin/sound_public_pet_buff_5"
+        }
+    ],
+    "name": ""
+}

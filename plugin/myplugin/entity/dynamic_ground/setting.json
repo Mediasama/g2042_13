@@ -1,0 +1,6 @@
+{
+    "base": "base_ground",
+    "actorName": "empty.actor",
+    "raw_y": null,
+    "blockCameraOnCollision": 0
+}

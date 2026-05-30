@@ -1,0 +1,32 @@
+{
+    "blockCameraOnCollision": 0,
+    "isStatic": 0,
+    "actorName": "empty.actor",
+    "collision": false,
+    "enterEntityParams": {
+        "functionName": "addBuffByEntityEnter",
+        "buff": "myplugin/public_pet_up_buff_1"
+    },
+    "leaveEntityParams": {
+        "functionName": "removeBuffByEntityEnter",
+        "buff": "myplugin/public_pet_up_buff_1"
+    },
+    "collisionGroup": 2,
+    "collisionMask": 1,
+    "checkEnterEvent": true,
+    "collider": {
+        "type": "Compound",
+        "offset": { "x": 0, "y": 0, "z": 0 },
+        "rotation": { "x": 0, "y": 0, "z": 0 },
+        "child": [
+            {
+                "type": "Cylinder",
+                "radius": 2,
+                "height": 24,
+                "offset": { "x": 0, "y": 0, "z": 0 },
+                "rotation": { "x": 0, "y": 0, "z": 0 }
+            }
+        ]
+    },
+    "name": ""
+}

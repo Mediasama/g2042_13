@@ -1,0 +1,19 @@
+{
+    "removeBuff": [
+        "myplugin/pet_skill_buff_21"
+    ],
+    "sync": "other",
+    "actionMap": {
+        "jump2": "run",
+        "base": "run",
+        "jump_fall": "run"
+
+    },
+    "timerTrigger": {
+        "buffInfo": {
+            "buff": "myplugin/pet_skill_buff_21_1",
+            "time": 1160
+        },
+        "time": 47
+    }
+}

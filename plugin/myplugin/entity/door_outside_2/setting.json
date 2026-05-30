@@ -1,0 +1,28 @@
+{
+  "actorName": "empty.actor",
+  "base": "base_door",
+  "boundingVolume": {
+    "params": [
+      {
+        "params": [
+          2,
+          3,
+          3
+        ],
+        "type": "VerticalBox"
+      }
+    ],
+    "type": "Composite"
+  },
+  "enterEntityParams": {
+    "functionName": "enterHouse",
+    "pos": {
+      "x": 107.5,
+      "y": 11,
+      "z": 112
+    },
+    "showTransitions": true,
+    "yaw": 180
+  },
+  "name": ""
+}

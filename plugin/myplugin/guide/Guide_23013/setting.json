@@ -1,0 +1,52 @@
+{
+  "next_step": 23014,
+  "params": {
+    "releaseSpeedSec": 2,
+    "status_taskId": 109,
+    "navigation": {
+      "target_show_arrow": "myplugin/guide_arrow_effect",
+      "timeout_delivery": {
+        "uiData": [
+          {
+            "detailText": "gui_lang_guide_timeout_delivery",
+            "name": "gui_lang_pilot"
+          }
+        ],
+        "uiName": "npcDialog",
+        "sec": 20,
+        "teleport": {
+          "toPos": {
+            "x": -153.91,
+            "y": 41,
+            "z": 117.94
+          },
+          "toYaw": -1966.16
+        }
+      },
+      "image": "plugin/myplugin/image/guide_arrow.png",
+      "speed": 0.01,
+      "toMap": "map001",
+      "toPos": {
+        "x": -155.63,
+        "y": 40.11,
+        "z": 115.30
+      },
+      "uniqueKey": "newcomer_guide_to_guide_target"
+    },
+    "openUI": {
+      "uiData": [
+        {
+          "detailText": "guide_to_release_plane",
+          "name": "gui_lang_pilot"
+        }
+      ],
+      "uiName": "npcDialog"
+    }
+  },
+  "remark": "宠物-引导宠物完成坐飞机",
+  "step": 23013,
+  "step_activate_func": "guideReleaseStatus",
+  "step_end_func": "finishGuideReleaseStatus",
+  "step_listen_key": "release_airplane",
+  "step_listen_type": "ReleaseStatus"
+}

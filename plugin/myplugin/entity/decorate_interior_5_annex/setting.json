@@ -1,0 +1,47 @@
+{
+    "base": "decorate_base",
+    "actorName": "decorate_interior_4_annex.actor",
+    "collision": true,
+    "collider": {
+        "type": "Compound",
+        "offset": { "x": -8.6, "y": 0, "z": -27.3 },
+        "rotation": { "x": 0, "y": 180, "z": 0 },
+        "child": [
+            {
+                    "type": "Compound","offset": { "x": -8.6, "y": 6.15, "z": -27.3 },"rotation": { "x": 0, "y": 0, "z": 0 },"child": [
+
+                        {"type": "Box","extent": { "x": 3.313708, "y": 1, "z": 0.2 },"offset": { "x": 0, "y": 0, "z": 4.1 },"rotation": { "x": 0, "y": 0, "z": 0 }},
+                        {"type": "Box","extent": { "x": 3.313708, "y": 1, "z": 0.2 },"offset": { "x": 0, "y": 0, "z": -4.1 },"rotation": { "x": 0, "y": 0, "z": 0 }},
+                        {"type": "Box","extent": { "x": 0.2, "y": 1, "z": 5.79899 },"offset": { "x": 7.1, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 0, "z": 0 }},
+                        {"type": "Box","extent": { "x": 0.2, "y": 1, "z": 5.79899 },"offset": { "x": -7.1, "y": 0, "z": 0 },"rotation": { "x": 0, "y": 0, "z": 0 }},
+                        {"type": "Box","extent": { "x": 0.2, "y": 1, "z": 5.79899 },"offset": { "x": 5.020458, "y": 0, "z": 5.020458 },"rotation": { "x": 0, "y": 135, "z": 0 }},
+                        {"type": "Box","extent": { "x": 0.2, "y": 1, "z": 5.79899 },"offset": { "x": -5.020458, "y": 0, "z": -5.020458 },"rotation": { "x": 0, "y": 135, "z": 0 }},
+                        {"type": "Box","extent": { "x": 0.2, "y": 1, "z": 5.79899 },"offset": { "x": -5.020458, "y": 0, "z": 5.020458 },"rotation": { "x": 0, "y": 45, "z": 0 }},
+                        {"type": "Box","extent": { "x": 0.2, "y": 1, "z": 5.79899 },"offset": { "x": 5.020458, "y": 0, "z": -5.020458 },"rotation": { "x": 0, "y": 45, "z": 0 }},
+                        {"type": "Box","extent": { "x": 0.2, "y": 1, "z": 3.247177 },"offset": { "x": 2.185787, "y": 0, "z": 5.538268 },"rotation": { "x": 0, "y": 202.5, "z": 0 }},
+                        {"type": "Box","extent": { "x": 0.2, "y": 1, "z": 3.247177 },"offset": { "x": -2.185787, "y": 0, "z": -5.538268 },"rotation": { "x": 0, "y": 202.5, "z": 0 }},
+                        
+                        
+                        
+                        {"type": "Box","extent": { "x": 3, "y": 0.3, "z": 3.8 },"offset": { "x": -3.889087, "y": -1.3, "z": 3.889087 },"rotation": { "x": -30, "y": 45, "z": 0 }},
+                        {"type": "Box","extent": { "x": 3, "y": 0.3, "z": 3 },"offset": { "x": -1.8, "y": -0.3, "z": 6 },"rotation": { "x": 0, "y": 45, "z": 0 }},
+                        {"type": "Box","extent": { "x": 3, "y": 0.3, "z": 4 },"offset": { "x": -5.5, "y": -3.3, "z": 0 },"rotation": { "x": -30, "y": null, "z": 0 }},
+                        {"type": "Box","extent": { "x": 3, "y": 0.3, "z": 2.5 },"offset": { "x": -5.5, "y": -2.35, "z": 2.8 },"rotation": { "x": 0, "y": null, "z": 0 }},
+                        {"type": "Box","extent": { "x": 3, "y": 0.3, "z": 4 },"offset": { "x": -3.889087, "y": -5.4, "z": -3.889087 },"rotation": { "x": -30, "y": -45, "z": 0 }},
+                        {"type": "Box","extent": { "x": 3, "y": 0.3, "z": 2.5 },"offset": { "x": -5.8, "y": -4.35, "z": -2 },"rotation": { "x": 0, "y": -45, "z": 0 }},
+                        {"type": "Box","extent": { "x": 2, "y": 0.3, "z": 4 },"offset": { "x": -2.9, "y": -6, "z": -5.5 },"rotation": { "x": -17, "y": -45, "z": -5 }},
+                        
+                        {"type": "Box","extent": { "x": 3, "y": 0.3, "z": 3.8 },"offset": { "x": 3.889087, "y": -1.3, "z": -3.889087 },"rotation": { "x": 30, "y": 45, "z": 0 }},
+                        {"type": "Box","extent": { "x": 3, "y": 0.3, "z": 3 },"offset": { "x": 1.8, "y": -0.3, "z": -6 },"rotation": { "x": 0, "y": 45, "z": 0 }},
+                        {"type": "Box","extent": { "x": 3, "y": 0.3, "z": 4 },"offset": { "x": 5.5, "y": -3.3, "z": 0 },"rotation": { "x": 30, "y": null, "z": 0 }},
+                        {"type": "Box","extent": { "x": 3, "y": 0.3, "z": 2.5 },"offset": { "x": 5.5, "y": -2.35, "z": -2.8 },"rotation": { "x": 0, "y": null, "z": 0 }},
+                        {"type": "Box","extent": { "x": 3, "y": 0.3, "z": 4 },"offset": { "x": 3.889087, "y": -5.4, "z": 3.889087 },"rotation": { "x": 30, "y": -45, "z": 0 }},
+                        {"type": "Box","extent": { "x": 3, "y": 0.3, "z": 2.5 },"offset": { "x": 5.8, "y": -4.35, "z": 2 },"rotation": { "x": 0, "y": -45, "z": 0 }},
+                        {"type": "Box","extent": { "x": 2, "y": 0.3, "z": 4 },"offset": { "x": 2.9, "y": -6, "z": 5.5 },"rotation": { "x": 17, "y": -45, "z": -5 }}
+                        
+                    ]
+                }
+
+            ]
+      }
+}

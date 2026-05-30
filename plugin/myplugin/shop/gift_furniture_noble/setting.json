@@ -1,0 +1,145 @@
+{
+  "limit": {
+    "num": 1
+  },
+  "price": {
+    "gDiamonds": 999
+  },
+  "shopDisplay": {
+    "dec": "gift_furniture_noble_dec",
+    "name": "gift_furniture_noble_name",
+    "icon": "set:g2042_house.json image:house_8",
+    "originalPrice": 1132,
+    "quality": "orange",
+    "lang": "gui_not_can_buy"
+  },
+  "reportType": "shopNormal",
+  "rewardParams": {
+    "reward": [
+      {
+        "name": "house_auth_8",
+        "type": "Privilege",
+        "rewardIcon": "set:id5_item.json image:img_0_currency_coins",
+        "count": -1
+      },
+      {
+        "subKey": "myplugin/fur_gilded_livingroom_carpet",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_gilded_livingroom_chair",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_gilded_livingroom_gate",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_gilded_livingroom_lamp",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_gilded_livingroom_sofa",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_gilded_livingroom_table",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_gilded_livingroom_toy",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_gilded_livingroom_tvtable",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_gilded_kitchen_chair",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_gilded_kitchen_flower",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_gilded_kitchen_grass",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_gilded_kitchen_table",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_gilded_bathroom_carpet",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_gilded_bedroom_bedsidetable",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_gilded_bedroom_cabinet",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_gilded_bedroom_lamp",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_gilded_bedroom_pillow",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "subKey": "myplugin/fur_gilded_bedroom_singlebed",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      }
+    ]
+  },
+  "type": "MoneyShop",
+  "uiParams": {
+      "confirmUIName": "shopDialog",
+      "args": {
+          "title": "buy_confirm_tip",
+          "content": "buy_furniture_ice_contents",
+          "confirm": "buy_sure",
+          "cancel": "buy_cancel"
+      }
+  }
+}

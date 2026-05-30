@@ -1,0 +1,43 @@
+{
+  "base": "decorate_base",
+  "actorName": "g2042_school_canteen_2.actor",
+    "clickProps": [
+        {
+            "func": "decorationEdit"
+        }
+    ],
+  "collision": true,
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Box",
+        "extent": {
+          "x": 2.4,
+          "y": 1.25,
+          "z": 1.4
+        },
+        "offset": { "x": 0.08, "y": 0, "z": 0 }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 2.4,
+          "y": 0.2,
+          "z": 0.6
+        },
+        "offset": { "x": 0.08, "y": 0.88, "z": 0.6}
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "base": "fur_base",
+  "actorName": "g2042_map001_spa.actor",
+  "collision": false,
+  "viewDistance": 1000
+}

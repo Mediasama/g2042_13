@@ -1,0 +1,49 @@
+{
+  "actorName": "g2042_ice_bedroom_bedsidetable.actor",
+  "base": "fur_base",
+  "boundingVolume": {
+    "params": [
+      {
+        "params": [
+          -1.1,
+          0,
+          -0.7,
+          1.1,
+          1,
+          0.5
+        ],
+        "type": "VerticalBox"
+      }
+    ],
+    "type": "Composite"
+  },
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "height": 1.6,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "radius": 1.1,
+        "type": "Cylinder"
+      }
+    ],
+    "type": "Compound",
+        "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        }
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

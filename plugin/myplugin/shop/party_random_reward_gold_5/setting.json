@@ -1,0 +1,23 @@
+{
+    "base": "party_random_reward_base",
+    "rewardParams": {
+        "reason": "PARTY_EGG_RANDOM_REWARD_FURNITURE",
+        "reward": [
+            {
+                "count": 1000,
+                "name": "gold",
+                "type": "Coin"
+            }
+        ]
+    },
+    "obtainRewardDialog_rewardList": [
+        {
+            "actorName": "g2042_gold.actor",
+            "count": 1000
+        }
+    ],
+    "pickType": "OTHER_ITEMS",
+    "uiParams": {
+        "successOpenUI": "obtainRewardDialog"
+    }
+}

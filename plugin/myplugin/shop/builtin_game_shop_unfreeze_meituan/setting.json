@@ -1,0 +1,25 @@
+{
+  "price": {
+    "gDiamonds": 3
+  },
+  "icon": "set:g2042_little_game.json image:img_0_pizzaicon_bigsize",
+  "reportType": "shopNormal",
+  "itemname": "gui_buy_builtin_game_meituan",
+  "rewardParams": {
+    "reason": "BUILTIN_GAME_UNFREEZE",
+    "reward": [
+      {
+        "cfg": "myplugin/builtin_game_shop_unfreeze_meituan",
+        "event": "BUILTIN_GAME_UNFREEZE",
+        "rewardIcon": "set:g2042_little_game.json image:img_0_pizzaicon_bigsize",
+        "name": 2,
+        "count": 1,
+        "type": "Event"
+      }
+    ]
+  },
+  "uiParams": {
+    "confirmUIName": "buyConfirm"
+  },
+  "type": "MoneyShop"
+}

@@ -1,0 +1,12 @@
+{
+  "effect": {
+    "selfOnly": true,
+    "effect": "g2042_game_fruitnum.effect",
+    "once": true,
+    "pos": {"x":0,"y":1,"z":0},
+    "yaw": 0
+  },
+  "removeBuff": [
+    "myplugin/player_pick_fruit_buff"
+  ]
+}

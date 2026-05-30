@@ -1,0 +1,78 @@
+{
+  "actorName": "g2042_party_swing.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "base": "fur_base_outline",
+  "collision": false,
+  "attachPoints": [
+    {
+      "bone": "Bone004",
+      "name": "Bone004",
+      "position": {
+        "x": 0.3,
+        "y": 0,
+        "z": -0.3
+      },
+      "rotation": {
+        "x": 180,
+        "y": 0,
+        "z": 90
+      }
+    }
+  ],
+  "ridePos": [
+    {
+      "attachPoint": "Bone004",
+      "ctrl": false,
+      "out": {
+        "x": 0.5,
+        "y": 0.1,
+        "z": 1
+      },
+      "passengerAction": {
+        "base": "g2042_sit1"
+      },
+      "rideAction": {
+        "idle": "ride"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0.4,
+        "z": 0
+      },
+      "view": true,
+      "yaw": 0
+    }
+  ],
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "type": "Cylinder",
+        "radius": 2,
+        "height": 3,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

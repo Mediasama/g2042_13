@@ -1,0 +1,73 @@
+{
+    "base": "party_random_reward_base",
+    "actorName": "g2042_balloon.actor",
+    "shopCfg": "myplugin/party_random_reward_handItem_1",
+    "passiveBuffs": [
+        {
+            "name": "myplugin/change_scale_partyitem_hand"
+        }
+    ],
+    "collider": {
+        "type": "Compound",
+        "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "child": [
+            {
+                "type": "Cylinder",
+                "radius": 0.2,
+                "height": 3,
+                "offset": { "x": 0, "y": 0, "z": -0.2 },
+                "rotation": { "x": 0, "y": 0, "z": 0 }
+            },
+            {
+                "type": "Cylinder",
+                "radius": 0.3,
+                "height": 0.2,
+                "offset": { "x": 0, "y": 1.8, "z": -0.2 },
+                "rotation": { "x": 0, "y": 0, "z": 0 }
+            },
+            {
+                "type": "Cylinder",
+                "radius": 0.5,
+                "height": 0.2,
+                "offset": { "x": 0, "y": 2, "z": -0.2 },
+                "rotation": { "x": 0, "y": 0, "z": 0 }
+            },
+            {
+                "type": "Cylinder",
+                "radius": 0.7,
+                "height": 0.2,
+                "offset": { "x": 0, "y": 2.2, "z": -0.2 },
+                "rotation": { "x": 0, "y": 0, "z": 0 }
+            },
+            {
+                "type": "Cylinder",
+                "radius": 0.9,
+                "height": 0.2,
+                "offset": { "x": 0, "y": 2.4, "z": -0.2 },
+                "rotation": { "x": 0, "y": 0, "z": 0 }
+            },
+            {
+                "type": "Cylinder",
+                "radius": 1.1,
+                "height": 0.2,
+                "offset": { "x": 0, "y": 2.6, "z": -0.2 },
+                "rotation": { "x": 0, "y": 0, "z": 0 }
+            },
+            {
+                "type": "Sphere",
+                "radius": 2.2,
+                "offset": { "x": 0, "y": 2.5, "z": 0 },
+                "rotation": { "x": 0, "y": 0, "z": 0 }
+            }
+        ]
+    }
+}

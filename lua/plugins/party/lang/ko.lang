@@ -1,0 +1,52 @@
+
+
+language_start:party
+
+ui_party_create_room_name=행복한 파티
+ui_party_create_room_desc=나와 함께 놀아주세요!
+ui_create_a_party=[파티] ▢FF39F3FF {.} ▢FF39F3FF가 파티를 만들었습니다. 함께 플레이하세요!
+tip_party_new_egg=[파티] ▢FF39F3FF {.} ▢FF39F3FF가 열립니다 ▢FFFF8400 Lava Egg▢FF39F3FF, 와서 ▢FFFF8400 선물 ▢FF39F3FF!
+ui_party_player_max=파티가 꽉 찼습니다
+ui_party_over=파티가 끝났습니다
+ui_party_almost_over=파티는 1 분 안에 끝납니다
+ui_party_host=집주인
+ui_party_kick=내 보내
+tip_party_leave_confirm=파티에서 나가시겠습니까?
+tip_party_no_party=와서 나만의 파티를 만드십시오!
+gui_party_map_name=일본 온천
+gui_party_remain_time=남은 파티 시간 : {.} 분
+
+ui_create_party_fail_3=생성 실패, 오류 : {.}
+
+ui_lang_show=언어 : {.}
+gui_partying_tip=<▢FFFFD700 {.} ▢FFFFFFFF> 파티 참석
+ui_party_main_title2=인기있는 파티
+ui_party_main_title1=최고의 파티
+ui_party_main_title3=친구 파티
+ui_party_main_title5=파티 찾기
+ui_party_main_create_party=창조하다
+ui_party_main_setting_party=설정
+ui_party_main_join_btn=어울리다
+ui_party_help_title=게임 소개
+ui_party_help_content=1. 파티에 참여하여 더 많은 새로운 친구를 만나세요! \ n2. 파티를 만들고 친구를 초대하여 함께 플레이하세요! \ n3. 파티 한정 애완 동물 알을 열고 친구들과 행복을 나누세요!
+ui_party_create_title1=파티 만들기
+ui_party_create_title2=파티 이름
+ui_party_create_title3=파티 설명
+ui_party_setting_title=파티 설정
+
+gui_give_love_fail=실패한 것처럼 하루에 한 번만 좋아할 수 있습니다!
+ui_inability_give_love=좋아할 수 있으려면 섬 레벨이 10이어야합니다!
+gui_give_love_success=성공처럼!
+ui_create_party_fail_1=이미 내 파티에
+ui_create_party_fail_2=파티 생성 실패
+ui_abnormal_exit_1=파티에서 나가라는 요청을 받았습니다! {.} 초 후에 자동으로 종료됩니다.
+ui_abnormal_exit_2=파티가 끝나고 집으로 돌아 왔습니다!
+gui_join_party_fail_1=파티가 상한선에 도달했습니다. 나중에 시도하세요!
+gui_join_party_fail_2=참여하지 못했습니다. 파티가 끝났습니다!
+gui_join_party_fail_3=가입하지 못했습니다.
+
+tip_party_master_jump_confirm=파티 소유자가 떠나면 현재 파티가 일찍 종료됩니다.
+ui_party_main_back_party=내 파티로 돌아가
+ui_party_over_manual=파티 주인이 파티를 일찍 마감했습니다.
+
+language_end:party

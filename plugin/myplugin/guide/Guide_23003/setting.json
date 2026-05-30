@@ -1,0 +1,39 @@
+{
+  "next_step": 23006,
+  "params": {
+    "confirmName": "shop_pet_animal_direct_confirm",
+    "shopCfg": "myplugin/pet_egg_guide",
+    "navigation": {
+      "target_show_arrow": "myplugin/guide_arrow_effect",
+      "image": "plugin/myplugin/image/guide_arrow.png",
+      "speed": 0.01,
+      "toMap": "map_pet",
+      "toPos": {
+        "x": 18.87,
+        "y": 11,
+        "z": 23.63
+      },
+      "uniqueKey": "newcomer_guide_to_guide_target"
+    }
+  },
+  "endParams": {
+    "forceTeleport": {
+      "toMap": "map_pet",
+      "toPos": {
+        "x": 22.80,
+        "y": 12.02,
+        "z": 25.06
+      },
+      "toYaw": -343.32
+    }
+  },
+  "remark": "宠物店-成功买蛋",
+  "step": 23003,
+  "step_activate_func": "guide2BuyGuideEgg",
+  "step_effect": 10007,
+  "step_end_func": "closeGuide2BuyGuideEgg",
+  "step_listen_key": "petHatchingDialog",
+  "step_listen_type": "CloseUI",
+  "step_save_listen_key": "myplugin/pet_egg_guide",
+  "step_save_listen_type": "BuySuccess"
+}

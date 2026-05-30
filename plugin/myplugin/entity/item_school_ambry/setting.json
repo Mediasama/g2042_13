@@ -1,0 +1,38 @@
+{
+  "base": "decorate_base",
+  "actorName": "g2042_school_ambry.actor",
+    "clickProps": [
+        {
+            "func": "decorationEdit"
+        }
+    ],
+  "collision": true,
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Box",
+        "extent": {
+          "x": 2.35,
+          "y": 3.88,
+          "z": 1.15
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.03
+        }
+      }
+    ]
+  }
+}

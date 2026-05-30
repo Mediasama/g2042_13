@@ -1,0 +1,64 @@
+{
+  "actorName": "g2042_import_blue_livingroom_laptop.actor",
+  "base": "fur_base",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "type": "Box",
+        "extent": {
+          "x": 1.2,
+          "y": 0.15,
+          "z": 1
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 1.2,
+          "y": 1,
+          "z": 0.1
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.4
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ],
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

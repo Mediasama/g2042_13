@@ -1,0 +1,153 @@
+<?xml version = "1.0" encoding = "GB2312"?>
+<ActorTemplates>
+	<ActorTemplate name="g2042_pet_test_2.actor" Originalscale="1 1 1" Skeleton="g2042_pet2_pose.skel" AttackScale="1" TextHeight="0" IsShowShadow="true" WoundBone="" WoundAngle="25" SelectedRingSize="1" SoundName1="" SoundName2="" SoundName3="" SoundName4="" SoundName5="" SoundFileNum="0" Volume="0.8" MinDistance="1" MaxDistance="16" IntervalTime="2" Alpha="1"  ThreadPriority="0">
+		<SubActors>
+		</SubActors>
+		<BodyParts>
+			<BodyPart MasterName="body" SlaveName="1" LodName="0" DefaultUse="true" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<Skin MeshName = "g2042_pet2_pose.skin" ChangeColor = "2.75587e+23 2.01125e-19 2.93863e+29 1.41093e-08" UVSpeed = "0 0" LocalAlpha = "1" LocalBrightnessScale = "1" UseBloom = "false" UseTransparentNearestSlice = "false" OverlayColor = "1 1 1 1" SpecularColor = "1 1 1 1" SpecularCoef = "0.15" SpecularStrength = "1">
+				</Skin>
+			</BodyPart>
+		</BodyParts>
+		<Skills>
+			<Skill Name="evolve" EnableWound="false" UserDefineTime="-2" TextMode="0">
+				<Animation Name = "g2042_idle_pet2.anim" BeginTime = "0" Times = "-1" Length = "1.366" FadeTime = "0.25" Channel = "" TimeScale = "1">
+				</Animation>
+				<Effect>
+					<FileName value="g2042_pet_evolve_1.effect"/>
+					<SocketName value="BuSuiFu"/>
+					<BeginTime value="0"/>
+					<Times value="1"/>
+					<Position_X value="0"/>
+					<Position_Y value="0.4"/>
+					<Position_Z value="0"/>
+					<yaw value="0"/>
+					<pitch value="0"/>
+					<roll value="0"/>
+					<scale value="1"/>
+					<TimeScale value="1"/>
+					<Alpha value="1"/>
+					<CycleTime value="-1"/>
+					<FollowActor value="true"/>
+					<Persist value="false"/>
+					<isSlowdownValuable value="true"/>
+				</Effect>
+				<Effect>
+					<FileName value="g2042_pet_evolve_2.effect"/>
+					<SocketName value="BuSuiFu"/>
+					<BeginTime value="0.5"/>
+					<Times value="2"/>
+					<Position_X value="0"/>
+					<Position_Y value="0.4"/>
+					<Position_Z value="0"/>
+					<yaw value="0"/>
+					<pitch value="0"/>
+					<roll value="0"/>
+					<scale value="1"/>
+					<TimeScale value="1"/>
+					<Alpha value="1"/>
+					<CycleTime value="-1"/>
+					<FollowActor value="true"/>
+					<Persist value="false"/>
+					<isSlowdownValuable value="true"/>
+				</Effect>
+				<Effect>
+					<FileName value="g2042_pet_evolve_2.effect"/>
+					<SocketName value="BuSuiFu"/>
+					<BeginTime value="0.8"/>
+					<Times value="2"/>
+					<Position_X value="0"/>
+					<Position_Y value="0.4"/>
+					<Position_Z value="0"/>
+					<yaw value="0"/>
+					<pitch value="180"/>
+					<roll value="0"/>
+					<scale value="1"/>
+					<TimeScale value="1"/>
+					<Alpha value="1"/>
+					<CycleTime value="-1"/>
+					<FollowActor value="true"/>
+					<Persist value="false"/>
+					<isSlowdownValuable value="true"/>
+				</Effect>
+				<Effect>
+					<FileName value="g2042_pet_exp.effect"/>
+					<SocketName value="BuSuiFu"/>
+					<BeginTime value="0.5"/>
+					<Times value="2"/>
+					<Position_X value="0"/>
+					<Position_Y value="0.4"/>
+					<Position_Z value="0"/>
+					<yaw value="0"/>
+					<pitch value="0"/>
+					<roll value="0"/>
+					<scale value="1"/>
+					<TimeScale value="1"/>
+					<Alpha value="1"/>
+					<CycleTime value="-1"/>
+					<FollowActor value="true"/>
+					<Persist value="false"/>
+					<isSlowdownValuable value="true"/>
+				</Effect>
+				<ColorChange BeginTime = "0.5" R = "255" G = "255" B = "0" A = "1" Cascade = "true"  SmoothTime = "5"  DurationTime = "1"  ResumeTime = "1">
+				</ColorChange>
+				<ColorChange BeginTime = "0.5" R = "255" G = "255" B = "0" A = "1" Cascade = "true"  SmoothTime = "5"  DurationTime = "7"  ResumeTime = "8">
+				</ColorChange>
+				<ColorChange BeginTime = "0.5" R = "255" G = "0" B = "255" A = "1" Cascade = "true"  SmoothTime = "3"  DurationTime = "1"  ResumeTime = "1">
+				</ColorChange>
+				<ColorChange BeginTime = "0.5" R = "255" G = "0" B = "255" A = "1" Cascade = "true"  SmoothTime = "2"  DurationTime = "1"  ResumeTime = "1">
+				</ColorChange>
+				<ColorChange BeginTime = "0.5" R = "255" G = "255" B = "255" A = "1" Cascade = "true"  SmoothTime = "2"  DurationTime = "1"  ResumeTime = "1">
+				</ColorChange>
+				<ColorChange BeginTime = "0.5" R = "255" G = "0" B = "255" A = "1" Cascade = "true"  SmoothTime = "2"  DurationTime = "2"  ResumeTime = "1">
+				</ColorChange>
+			</Skill>
+			<Skill Name="evolve2" EnableWound="false" UserDefineTime="-2" TextMode="0">
+				<Animation Name = "g2042_idle_pet2.anim" BeginTime = "0" Times = "-1" Length = "1.366" FadeTime = "0.25" Channel = "" TimeScale = "1">
+				</Animation>
+				<Effect>
+					<FileName value="g2042_pet_evolve_3.effect"/>
+					<SocketName value="BuSuiFu"/>
+					<BeginTime value="0"/>
+					<Times value="1"/>
+					<Position_X value="0"/>
+					<Position_Y value="0.4"/>
+					<Position_Z value="0"/>
+					<yaw value="50"/>
+					<pitch value="0"/>
+					<roll value="0"/>
+					<scale value="1"/>
+					<TimeScale value="0.3"/>
+					<Alpha value="1"/>
+					<CycleTime value="-1"/>
+					<FollowActor value="true"/>
+					<Persist value="false"/>
+					<isSlowdownValuable value="true"/>
+				</Effect>
+				<ColorChange BeginTime = "0" R = "255" G = "0" B = "255" A = "1" Cascade = "true"  SmoothTime = "0.1"  DurationTime = "2"  ResumeTime = "1">
+				</ColorChange>
+				<ColorChange BeginTime = "0" R = "255" G = "0" B = "255" A = "1" Cascade = "true"  SmoothTime = "0.1"  DurationTime = "0.5"  ResumeTime = "0.5">
+				</ColorChange>
+			</Skill>
+			<Skill Name="idle" EnableWound="false" UserDefineTime="-2" TextMode="0">
+				<Animation Name = "g2042_idle_pet2.anim" BeginTime = "0" Times = "-1" Length = "1.366" FadeTime = "0.25" Channel = "" TimeScale = "1">
+				</Animation>
+			</Skill>
+			<Skill Name="pose" EnableWound="false" UserDefineTime="-2" TextMode="0">
+				<Animation Name = "g2042_pose_pet2.anim" BeginTime = "0" Times = "1" Length = "2.5" FadeTime = "0.25" Channel = "" TimeScale = "1">
+				</Animation>
+			</Skill>
+			<Skill Name="run" EnableWound="false" UserDefineTime="-2" TextMode="0">
+				<Animation Name = "g2042_walk_pet2.anim" BeginTime = "0" Times = "-1" Length = "1.1" FadeTime = "0.25" Channel = "" TimeScale = "3">
+				</Animation>
+			</Skill>
+		</Skills>
+		<Anims>
+				<Anim Name="g2042_stroke_pet2.anim"/>
+				<Anim Name="g2042_idle_pet2.anim"/>
+				<Anim Name="g2042_pickup_pet2.anim"/>
+				<Anim Name="g2042_pose_pet2.anim"/>
+				<Anim Name="g2042_walk_pet2.anim"/>
+		</Anims>
+	</ActorTemplate>
+</ActorTemplates>

@@ -1,0 +1,820 @@
+{
+    "Dialog": {
+        "Window": {
+            "Type": "Layout",
+            "Name": "win_editRegionTool",
+            "Property": [
+                {
+                    "Name": "Area",
+                    "Value": "{{0,2},{0,116},{0,272},{0,600}}"
+                },
+                {
+                    "Name": "BackgroundColor",
+                    "Value": "0 0 0 0.784314"
+                },
+                {
+                    "Name": "WndOpenSound",
+                    "Value": "0"
+                },
+                {
+                    "Name": "WndCloseSound",
+                    "Value": "0"
+                }
+            ],
+            "Window": [
+                {
+                    "Type": "Button",
+                    "Name": "win_editRegionTool-Use",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,12},{0,185},{0,85},{0,220}}"
+                        },
+                        {
+                            "Name": "Text",
+                            "Value": "传送"
+                        },
+                        {
+                            "Name": "BackgroundColor",
+                            "Value": "0 0.25098 0 1"
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "SoundName",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "HexgonTopImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonTopColor",
+                            "Value": "1 1 1 1"
+                        },
+                        {
+                            "Name": "HexgonSideImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonSideColor",
+                            "Value": "1 1 1 1"
+                        },
+                        {
+                            "Name": "HexgonOverlayerImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonOverlayerColor",
+                            "Value": "1 1 1 1"
+                        }
+                    ]
+                },
+                {
+                    "Type": "Button",
+                    "Name": "win_editRegionTool-Create",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,94},{0,186},{0,172},{0,224}}"
+                        },
+                        {
+                            "Name": "Text",
+                            "Value": "创建"
+                        },
+                        {
+                            "Name": "BackgroundColor",
+                            "Value": "0 0.25098 0.25098 1"
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "SoundName",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "HexgonTopImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonTopColor",
+                            "Value": "1 1 1 1"
+                        },
+                        {
+                            "Name": "HexgonSideImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonSideColor",
+                            "Value": "1 1 1 1"
+                        },
+                        {
+                            "Name": "HexgonOverlayerImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonOverlayerColor",
+                            "Value": "1 1 1 1"
+                        }
+                    ]
+                },
+                {
+                    "Type": "StaticText",
+                    "Name": "win_editRegionTool-Pos_c",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,20},{0,75},{0,70},{0,125}}"
+                        },
+                        {
+                            "Name": "Text",
+                            "Value": "plugin："
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "TextLineExtraSpace",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "TextAutoOmission",
+                            "Value": "false"
+                        }
+                    ]
+                },
+                {
+                    "Type": "Edit",
+                    "Name": "win_editRegionTool-Type-Edit",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,99},{0,74},{0,226},{0,107}}"
+                        },
+                        {
+                            "Name": "Text",
+                            "Value": "test"
+                        },
+                        {
+                            "Name": "BackgroundColor",
+                            "Value": "0.752941 0.752941 0.752941 1"
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "MaxTextLength",
+                            "Value": "50"
+                        }
+                    ]
+                },
+                {
+                    "Type": "Button",
+                    "Name": "win_editRegionTool-Up",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,25},{0,331},{0,104},{0,374}}"
+                        },
+                        {
+                            "Name": "Text",
+                            "Value": "设置起点"
+                        },
+                        {
+                            "Name": "BackgroundColor",
+                            "Value": "0.501961 0.501961 0.501961 1"
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "SoundName",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "HexgonTopImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonTopColor",
+                            "Value": "1 1 1 1"
+                        },
+                        {
+                            "Name": "HexgonSideImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonSideColor",
+                            "Value": "1 1 1 1"
+                        },
+                        {
+                            "Name": "HexgonOverlayerImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonOverlayerColor",
+                            "Value": "1 1 1 1"
+                        }
+                    ]
+                },
+                {
+                    "Type": "Button",
+                    "Name": "win_editRegionTool-Down",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,134},{0,332},{0,213},{0,375}}"
+                        },
+                        {
+                            "Name": "Text",
+                            "Value": "取消起点"
+                        },
+                        {
+                            "Name": "BackgroundColor",
+                            "Value": "0.501961 0.501961 0.501961 1"
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "SoundName",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "HexgonTopImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonTopColor",
+                            "Value": "1 1 1 1"
+                        },
+                        {
+                            "Name": "HexgonSideImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonSideColor",
+                            "Value": "1 1 1 1"
+                        },
+                        {
+                            "Name": "HexgonOverlayerImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonOverlayerColor",
+                            "Value": "1 1 1 1"
+                        }
+                    ]
+                },
+                {
+                    "Type": "Edit",
+                    "Name": "win_editRegionTool-Name-Edit",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,122},{0,127},{0,249},{0,160}}"
+                        },
+                        {
+                            "Name": "Text",
+                            "Value": "test"
+                        },
+                        {
+                            "Name": "BackgroundColor",
+                            "Value": "0.752941 0.752941 0.752941 1"
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "MaxTextLength",
+                            "Value": "50"
+                        }
+                    ]
+                },
+                {
+                    "Type": "StaticText",
+                    "Name": "win_editRegionTool-Pos_c_c",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,8},{0,131},{0,58},{0,181}}"
+                        },
+                        {
+                            "Name": "Text",
+                            "Value": "地图中的名字："
+                        },
+                        {
+                            "Name": "Font",
+                            "Value": "HT12"
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "TextLineExtraSpace",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "TextAutoOmission",
+                            "Value": "false"
+                        }
+                    ]
+                },
+                {
+                    "Type": "Button",
+                    "Name": "win_editRegionTool-Close",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,246},{0,-12},{0,287},{0,23}}"
+                        },
+                        {
+                            "Name": "Text",
+                            "Value": "X"
+                        },
+                        {
+                            "Name": "BackgroundColor",
+                            "Value": "0.501961 0 0 1"
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "SoundName",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "HexgonTopImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonTopColor",
+                            "Value": "1 1 1 1"
+                        },
+                        {
+                            "Name": "HexgonSideImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonSideColor",
+                            "Value": "1 1 1 1"
+                        },
+                        {
+                            "Name": "HexgonOverlayerImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonOverlayerColor",
+                            "Value": "1 1 1 1"
+                        }
+                    ]
+                },
+                {
+                    "Type": "StaticText",
+                    "Name": "win_editRegionTool-Pos_c_c_c",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,89},{0,20},{0,139},{0,70}}"
+                        },
+                        {
+                            "Name": "Text",
+                            "Value": "区域编辑"
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "TextLineExtraSpace",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "TextAutoOmission",
+                            "Value": "false"
+                        }
+                    ]
+                },
+                {
+                    "Type": "Button",
+                    "Name": "win_editRegionTool-Del",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,183},{0,184},{0,261},{0,222}}"
+                        },
+                        {
+                            "Name": "Text",
+                            "Value": "删除"
+                        },
+                        {
+                            "Name": "BackgroundColor",
+                            "Value": "0.501961 0 0 1"
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "SoundName",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "HexgonTopImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonTopColor",
+                            "Value": "1 1 1 1"
+                        },
+                        {
+                            "Name": "HexgonSideImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonSideColor",
+                            "Value": "1 1 1 1"
+                        },
+                        {
+                            "Name": "HexgonOverlayerImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonOverlayerColor",
+                            "Value": "1 1 1 1"
+                        }
+                    ]
+                },
+                {
+                    "Type": "StaticText",
+                    "Name": "win_editRegionTool-Start-Pos",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,6},{0,243},{0,56},{0,293}}"
+                        },
+                        {
+                            "Name": "Text",
+                            "Value": "起点坐标：0，0，0"
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "TextLineExtraSpace",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "TextAutoOmission",
+                            "Value": "false"
+                        }
+                    ]
+                },
+                {
+                    "Type": "StaticText",
+                    "Name": "win_editRegionTool-End-Pos",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,4},{0,277},{0,54},{0,327}}"
+                        },
+                        {
+                            "Name": "Text",
+                            "Value": "终点坐标：0，0，0"
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "TextLineExtraSpace",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "TextAutoOmission",
+                            "Value": "false"
+                        }
+                    ]
+                },
+                {
+                    "Type": "StaticText",
+                    "Name": "win_editRegionTool-Pos_c_c_c_c",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,10},{0,397},{0,60},{0,447}}"
+                        },
+                        {
+                            "Name": "Text",
+                            "Value": "快速位移："
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "TextLineExtraSpace",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "TextAutoOmission",
+                            "Value": "false"
+                        }
+                    ]
+                },
+                {
+                    "Type": "Edit",
+                    "Name": "win_editRegionTool-Pos-Edit",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,123},{0,395},{0,250},{0,428}}"
+                        },
+                        {
+                            "Name": "Text",
+                            "Value": "0,0,0"
+                        },
+                        {
+                            "Name": "BackgroundColor",
+                            "Value": "0.752941 0.752941 0.752941 1"
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "MaxTextLength",
+                            "Value": "50"
+                        }
+                    ]
+                },
+                {
+                    "Type": "Button",
+                    "Name": "win_editRegionTool-Go",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,82},{0,437},{0,155},{0,472}}"
+                        },
+                        {
+                            "Name": "Text",
+                            "Value": "传送"
+                        },
+                        {
+                            "Name": "BackgroundColor",
+                            "Value": "0 0.25098 0 1"
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "SoundName",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "HexgonTopImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonTopColor",
+                            "Value": "1 1 1 1"
+                        },
+                        {
+                            "Name": "HexgonSideImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonSideColor",
+                            "Value": "1 1 1 1"
+                        },
+                        {
+                            "Name": "HexgonOverlayerImage",
+                            "Value": ""
+                        },
+                        {
+                            "Name": "HexgonOverlayerColor",
+                            "Value": "1 1 1 1"
+                        }
+                    ]
+                },
+                {
+                    "Type": "Layout",
+                    "Name": "win_editRegionTool-Move-Bg",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,200},{0,0},{0,400},{0,100}}"
+                        },
+                        {
+                            "Name": "VerticalAlignment",
+                            "Value": "Bottom"
+                        },
+                        {
+                            "Name": "HorizontalAlignment",
+                            "Value": "Right"
+                        },
+                        {
+                            "Name": "BackgroundColor",
+                            "Value": "0 0 0 0.470588"
+                        },
+                        {
+                            "Name": "WndOpenSound",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "WndCloseSound",
+                            "Value": "0"
+                        }
+                    ],
+                    "Window": [
+                        {
+                            "Type": "Button",
+                            "Name": "win_editRegionTool-Up-Go",
+                            "Property": [
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,10},{0,27},{0,91},{0,74}}"
+                                },
+                                {
+                                    "Name": "Text",
+                                    "Value": "升"
+                                },
+                                {
+                                    "Name": "BackgroundColor",
+                                    "Value": "0.752941 0.752941 0.752941 1"
+                                },
+                                {
+                                    "Name": "WndOpenSound",
+                                    "Value": "0"
+                                },
+                                {
+                                    "Name": "WndCloseSound",
+                                    "Value": "0"
+                                },
+                                {
+                                    "Name": "SoundName",
+                                    "Value": "0"
+                                },
+                                {
+                                    "Name": "HexgonTopImage",
+                                    "Value": ""
+                                },
+                                {
+                                    "Name": "HexgonTopColor",
+                                    "Value": "1 1 1 1"
+                                },
+                                {
+                                    "Name": "HexgonSideImage",
+                                    "Value": ""
+                                },
+                                {
+                                    "Name": "HexgonSideColor",
+                                    "Value": "1 1 1 1"
+                                },
+                                {
+                                    "Name": "HexgonOverlayerImage",
+                                    "Value": ""
+                                },
+                                {
+                                    "Name": "HexgonOverlayerColor",
+                                    "Value": "1 1 1 1"
+                                }
+                            ]
+                        },
+                        {
+                            "Type": "Button",
+                            "Name": "win_editRegionTool-Down-Go",
+                            "Property": [
+                                {
+                                    "Name": "Area",
+                                    "Value": "{{0,104},{0,27},{0,185},{0,74}}"
+                                },
+                                {
+                                    "Name": "Text",
+                                    "Value": "降"
+                                },
+                                {
+                                    "Name": "BackgroundColor",
+                                    "Value": "0.752941 0.752941 0.752941 1"
+                                },
+                                {
+                                    "Name": "WndOpenSound",
+                                    "Value": "0"
+                                },
+                                {
+                                    "Name": "WndCloseSound",
+                                    "Value": "0"
+                                },
+                                {
+                                    "Name": "SoundName",
+                                    "Value": "0"
+                                },
+                                {
+                                    "Name": "HexgonTopImage",
+                                    "Value": ""
+                                },
+                                {
+                                    "Name": "HexgonTopColor",
+                                    "Value": "1 1 1 1"
+                                },
+                                {
+                                    "Name": "HexgonSideImage",
+                                    "Value": ""
+                                },
+                                {
+                                    "Name": "HexgonSideColor",
+                                    "Value": "1 1 1 1"
+                                },
+                                {
+                                    "Name": "HexgonOverlayerImage",
+                                    "Value": ""
+                                },
+                                {
+                                    "Name": "HexgonOverlayerColor",
+                                    "Value": "1 1 1 1"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

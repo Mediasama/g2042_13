@@ -1,0 +1,10 @@
+{
+    "actionMap": {
+        "idle": "up",
+        "jump2": "up"
+    },
+    "legacyBuff": {
+        "cfg": "myplugin/dec_end_movement_effect_buff",
+        "time": 200
+    }
+}

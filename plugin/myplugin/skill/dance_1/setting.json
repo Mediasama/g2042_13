@@ -1,0 +1,6 @@
+{
+    "type": "Base",
+    "isResetBaseAction": true,
+    "castActionTime": -1,
+    "castAction": "g2042_look"
+}

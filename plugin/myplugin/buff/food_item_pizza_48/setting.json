@@ -1,0 +1,20 @@
+{
+    "base": "food_item_pizza_test",
+    "sound": {
+        "sound": "/sound/g2042_eat.mp3",
+        "loop": false,
+        "volume": 1
+    },
+    "scale": {
+        "x": 0.65,
+        "y": 0.65,
+        "z": 0.65
+    },
+    "interactionUiOffset": {
+        "x": 0,
+        "y": 0.7,
+        "z": 0
+    },
+    "eyeHeight": 0,
+    "textHeight": -0.9
+}

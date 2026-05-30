@@ -1,0 +1,32 @@
+{
+    "frames": {
+        "img_bg_emoji": {
+            "frame": {
+                "x": 1,
+                "y": 1,
+                "w": 1183,
+                "h": 683
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 1183,
+                "h": 683
+            },
+            "sourceSize": {
+                "w": 1183,
+                "h": 683
+            }
+        }
+    },
+    "meta": {
+        "image": "g2042_receive_reward.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 1185,
+            "h": 685
+        },
+        "scale": "1",
+        "type": "frame"
+    }
+}

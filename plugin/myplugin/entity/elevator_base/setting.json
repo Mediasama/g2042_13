@@ -1,0 +1,33 @@
+{
+  "actorName": "empty.actor",
+  "autoRotateColliderBox": true,
+  "brightnessScale": 1.3,
+  "checkBlockCollision": false,
+  "checkBlockTouchEvent": false,
+  "checkEnterEvent": true,
+  "checkEntityTouchEvent": false,
+  "checkTouchEvent": false,
+  "collider": {
+    "height": 1,
+    "offset": {
+      "x": 0,
+      "y": -0.5,
+      "z": 0
+    },
+    "radius": 2,
+    "type": "Cylinder"
+  },
+  "collision": true,
+  "collisionGroup": 2,
+  "collisionMask": 1,
+  "disableCheckTouch": true,
+  "disableShadow": true,
+  "entityType": 3,
+  "isStatic": 1,
+  "name": "",
+  "skin": {
+    "body": "1"
+  },
+  "stopChangeYaw": 1,
+  "useStaticCollider": true
+}

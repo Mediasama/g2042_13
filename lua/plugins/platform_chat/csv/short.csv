@@ -1,0 +1,3 @@
+id	name	text	headText	event	eventArgs
+顺序	按钮上显示的短语	实际发送的短语	头顶显示的文字	事件	事件参数
+1	gui_short_right_1	gui_short_left_1	gui_short_head_1	teleportNextToMe	

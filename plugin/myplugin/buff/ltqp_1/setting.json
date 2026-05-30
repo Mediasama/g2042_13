@@ -1,0 +1,16 @@
+{
+    "avoidBuff": [
+        "myplugin/ltqp_1"
+    ],
+    "effect": {
+        "effect": "g2042_ui_ltqp_1.effect",
+        "once": true,
+        "pos": {
+            "x": 0,
+            "y": 2.5,
+            "z": 0
+        },
+        "yaw": 0
+    },
+    "deadRemove": true
+}

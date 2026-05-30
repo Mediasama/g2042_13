@@ -1,0 +1,152 @@
+{
+  "base": "fur_base",
+  "actorName": "g2042_school_seat.actor",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "collision": true,
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Box",
+        "extent": {
+          "x": 13.6,
+          "y": 0.65,
+          "z": 2.85
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0.25
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 13.6,
+          "y": 1.2,
+          "z": 2
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.25
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 13.6,
+          "y": 1.7,
+          "z": 1
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.7
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 0.5,
+          "y": 1.2,
+          "z": 2.85
+        },
+        "offset": {
+          "x": 6.68,
+          "y": 0,
+          "z": 0.25
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 0.5,
+          "y": 1.2,
+          "z": 2.85
+        },
+        "offset": {
+          "x": -7.1,
+          "y": 0,
+          "z": 0.25
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 0.5,
+          "y": 2.22,
+          "z": 1
+        },
+        "offset": {
+          "x": 6.68,
+          "y": 0,
+          "z": -0.7
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 0.5,
+          "y": 2.22,
+          "z": 1
+        },
+        "offset": {
+          "x": -7.1,
+          "y": 0,
+          "z": -0.7
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 0.5,
+          "y": 2.22,
+          "z": 1
+        },
+        "offset": {
+          "x": 6.68,
+          "y": 0.7,
+          "z": 1.45
+        },
+        "rotation": {
+          "x": -60,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 0.5,
+          "y": 2.22,
+          "z": 1
+        },
+        "offset": {
+          "x": -7.1,
+          "y": 0.7,
+          "z": 1.45
+        },
+        "rotation": {
+          "x": -60,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  }
+}

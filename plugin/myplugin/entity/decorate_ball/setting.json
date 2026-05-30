@@ -1,0 +1,39 @@
+{
+    "base": "decorate_base",
+    "actorName": "ball.actor",
+    "collision": true,
+    "collider": {
+        "type": "Compound",
+        "offset": {
+            "x": 0,
+            "y": -5,
+            "z": 0
+        },
+        "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "child": [
+            {
+                "type": "Sphere",
+                "radius": 5,
+                "offset": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            }
+        ]
+    },
+    "passiveBuffs": [
+        {
+            "name": "myplugin/ball_buff"
+        }
+    ]
+}

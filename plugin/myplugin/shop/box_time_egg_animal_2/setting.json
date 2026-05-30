@@ -1,0 +1,23 @@
+{
+    "base": "box_time_egg_base",
+    "actorName": "g2042_pet_egg_animal.actor",
+    "skin": {
+        "body": "1"
+    },
+    "timePrice": {
+        "timeLength": 28800,
+        "perPrice": 1,
+        "perTime": 1800,
+        "priceType": "gDiamonds"
+    },
+    "randomReward": {
+        "num": 1,
+        "ifReduce": false,
+        "randomPool": true,
+        "obtainRecords": true,
+        "filtrationFun": "filtrationHaveGotShopItem",
+        "sparePool": "egg_animal_2_spare",
+        "normalPool": "egg_animal_2_all",
+        "poolType": "egg_animal_2"
+    }
+}

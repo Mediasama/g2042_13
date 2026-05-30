@@ -1,0 +1,52 @@
+
+
+language_start:party
+
+ui_party_create_room_name=Вечеринка
+ui_party_create_room_desc=Пожалуйста, приходи и поиграй со мной!
+ui_create_a_party=[Вечеринка] FF FF39F3FF{.} FF FF39F3FF создал вечеринку,приходите и играйте вместе!
+tip_party_new_egg=[Вечеринка▢FF39F3FF{.}▢FF39F3FFоткрывает▢FFFF8400Лавовое яйцо ▢FF39F3FF,приходите и заберите▢FFFF8400 подарок▢FF39F3FF!
+ui_party_player_max=Вечеринка полна народу
+ui_party_over=Вечеринка окончена
+ui_party_almost_over=Вечеринка закончится через минуту.
+ui_party_host=Хозяин
+ui_party_kick=Выгнать
+tip_party_leave_confirm=Ты уверен, что хотите уйти с вечеринки?
+tip_party_no_party=Приходите и создайте свою вечеринку!
+gui_party_map_name=Японские купальни
+gui_party_remain_time=Оставшееся время вечеринки: {.}мин
+
+ui_create_party_fail_3=Создание не удалось, ошибка: {.}
+
+ui_lang_show=Язык:{.}
+gui_partying_tip=На вечеринке <▢FFFFD700{.}▢FFFFFFFF>
+ui_party_main_title2=Популярные вечеринки
+ui_party_main_title1=Лучшие вечеринки
+ui_party_main_title3=Вечеринки друзей
+ui_party_main_title5=Поиск Вечеринок
+ui_party_main_create_party=Создать
+ui_party_main_setting_party=Настройки
+ui_party_main_join_btn=Присоединиться
+ui_party_help_title=Как играть
+ui_party_help_content=1.Присоединяйтесь к вечеринке и познакомьтесь с новыми людьми!\n2.Создайте вечеринку и пригласите друзей поиграть вместе!\n3.Откройте вечеринку с ограниченным количеством яиц для питомцев и поделитесь счастьем с друзьями!
+ui_party_create_title1=Создать вечеринку
+ui_party_create_title2=Название вечеринки
+ui_party_create_title3=Описание вечеринки
+ui_party_setting_title=Настройки вечеринки
+
+gui_give_love_fail=Неудалось, лайкать можно только раз в день!
+ui_inability_give_love=Ваш остров должен быть уровня 10,чтобы лайкать!
+gui_give_love_success=Лайкать успешно!
+ui_create_party_fail_1=Уже в своей вечеринке
+ui_create_party_fail_2=Не удалось создать вечеринку
+ui_abnormal_exit_1=Вас попросили покинуть вечеринку! Автоматический выход через {.} Секунд
+ui_abnormal_exit_2=Вечеринка закончилась, и вы вернулись домой!
+gui_join_party_fail_1=Количество людей на вечеринке достигло предела, попробуйте позже!
+gui_join_party_fail_2=Не удалось присоединиться, вечеринка окончена!
+gui_join_party_fail_3=Не удалось присоединиться
+
+tip_party_master_jump_confirm=Если владелец вечеринки уйдет, текущая вечеринка закончится досрочно
+ui_party_main_back_party=Вернуться на мою вечеринку
+ui_party_over_manual=Хозяин вечеринки досрочно закрыл вечеринку
+
+language_end:party

@@ -1,0 +1,24 @@
+{
+    "effect": {
+        "effect": "g2038_buff_green.effect",
+        "once": false,
+        "pos": {"x":0,"y":0.05,"z":0},
+        "scale": {"x":1,"y":1,"z":1},
+        "yaw": 0
+    },
+    "removeBuff": [
+        "myplugin/hand_item_water_green",
+        "myplugin/hand_item_water_red",
+        "myplugin/hand_item_water_yellow",
+        "myplugin/hand_item_water_orange",
+        "myplugin/hand_item_water_blue",
+        "myplugin/hand_item_water_pink",
+        "myplugin/hand_item_water_purple",
+        "myplugin/food_item_pizza_08"
+    ],
+    "sound": {
+        "sound": "/sound/g2042_drink.mp3",
+        "loop": false,
+        "volume": 1
+    }
+}

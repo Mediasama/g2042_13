@@ -1,0 +1,36 @@
+{
+  "actorName": "g2042_import_red_kitchen_shelfOnWheels.actor",
+  "base": "fur_base",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "type": "Box",
+        "extent": {
+          "x": 1.65,
+          "y": 1.2,
+          "z": 1.2
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

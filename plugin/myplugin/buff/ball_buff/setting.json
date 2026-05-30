@@ -1,0 +1,8 @@
+{
+  "aura": {
+    "name": "ball_buff",
+    "buffName": "myplugin/ball_gravity_buff",
+    "range": 10
+  },
+  "removeBuff": ["myplugin/ball_buff"]
+}

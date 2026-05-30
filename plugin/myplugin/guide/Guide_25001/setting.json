@@ -1,0 +1,19 @@
+{
+  "next_step": 22006,
+  "remark": "完成装修引导-去宠物引导",
+  "step": 25001,
+  "params": {
+    "navigation": {
+      "image": "plugin/myplugin/image/guide_arrow.png",
+      "speed": 0.01,
+      "toMap": "map001",
+      "uniqueKey": "newcomer_guide_to_guide_target"
+    }
+  },
+  "step_also_finish": [
+    24001
+  ],
+  "step_listen_key": "map001",
+  "step_listen_type": "EnterMap",
+  "step_strong_guide_cant_change_by_area": true
+}

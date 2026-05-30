@@ -1,0 +1,8 @@
+{
+    "avoidBuff": [
+        "myplugin/school_basketball_buff"
+    ],
+    "skateCamera":{
+        "skateCameraDis": 0.3
+    }
+}

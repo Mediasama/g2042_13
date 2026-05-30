@@ -1,0 +1,21 @@
+{
+    "sound": {
+        "sound": "/sound/g2042_eat.mp3",
+        "loop": false,
+        "volume": 1
+    },
+    "removeBuff": [
+        "myplugin/food_item_pizza_48",
+        "myplugin/food_item_pizza_54",
+        "myplugin/food_item_pizza_63",
+        "myplugin/food_item_pizza_08",
+        "myplugin/food_item_pizza_22",
+        "myplugin/food_item_pizza_25",
+        "myplugin/food_item_pizza_35",
+        "myplugin/food_item_pizza_41",
+        "myplugin/food_item_pizza_47",
+        "myplugin/food_item_pizza_party",
+        "myplugin/food_item_pizza_test",
+        "myplugin/hand_buff_pizza_party"
+      ]
+}

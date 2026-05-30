@@ -1,0 +1,101 @@
+{
+  "actorName": "g2042_import_blue_bedroom_singlebed.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "attachPoints": [
+    {
+      "bone": "s_drc",
+      "name": "s_danrenchuang",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": -90
+      }
+    }
+  ],
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 3,
+          "y": 0.7,
+          "z": 4.2
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 3,
+          "y": 1.2,
+          "z": 0.3
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -2.15
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 3,
+          "y": 1.1,
+          "z": 0.3
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 2.1
+        },
+        "type": "Box"
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "ridePos": [
+    {
+      "attachPoint": "s_danrenchuang",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "g2042_lie"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rideAction": {
+        "idle": "g2042_lie"
+      },
+      "view": false,
+      "yaw": 0
+    }
+  ],
+  "skin": {
+    "body": 1
+  }
+}

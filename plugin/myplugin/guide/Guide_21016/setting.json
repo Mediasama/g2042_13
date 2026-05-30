@@ -1,0 +1,15 @@
+{
+  "next_step": 22001,
+  "params": {
+    "hideChatMain": true
+  },
+  "remark": "强引导点击换房并成功换房",
+  "step": 21016,
+  "step_activate_func": "guideBuyHouse",
+  "step_effect": 101,
+  "step_end_func": "closeBuyHouse",
+  "step_listen_key": "decorationHouse",
+  "step_listen_type": "CloseUI",
+  "step_save_listen_key": "buyFur",
+  "step_save_listen_type": "BuySuccess"
+}

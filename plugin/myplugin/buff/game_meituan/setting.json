@@ -1,0 +1,23 @@
+{
+    "skin": {
+        "gun": "g2042_pizza",
+        "clothes_pants": "g2042_pizza",
+        "clothes_tops": "g2042_pizza",
+        "custom_shoes": "g2042_pizza",
+        "custom_crown": "g2042_pizza"
+    },
+    "actionMap": {
+        "idle": "g2042_pizza_idle",
+        "sprint": "g2042_pizza_run",
+        "run": "g2042_pizza_walk",
+        "jump1": "g2042_pizza_jump1",
+        "jump2": "g2042_pizza_jump2",
+        "jump3": "g2042_pizza_jump3"
+    },
+    "removeBuff": [
+        "myplugin/game_none",
+        "myplugin/game_meituan",
+        "myplugin/game_fruit",
+        "myplugin/game_parkour"
+    ]
+}

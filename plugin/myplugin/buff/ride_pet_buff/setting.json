@@ -1,0 +1,10 @@
+{
+	"scale": {
+		"x": 2, 
+		"y": 2,
+		"z": 2
+	 },
+	 "moveFactor": -0.1,
+	"rotateResetMotionAngle": 25,
+	"moveAcc": 1.3
+}

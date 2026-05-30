@@ -1,0 +1,5 @@
+{
+    "moveSpeed": -99,
+    "stopChangeYaw" : 1,
+    "skill": "myplugin/action_close_skill"
+}

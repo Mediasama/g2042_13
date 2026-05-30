@@ -1,0 +1,33 @@
+{
+  "actorName": "g2042_school_pizzaoven1.actor",
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "useOven",
+      "preBuffCfg": "myplugin/food_buff_pizza",
+      "ovenStartBuff": "myplugin/oven_buff_test",
+      "ovenFinishBuff": "myplugin/oven_ok_buff_test",
+      "errorTips": "gui_need_get_pizza_tips",
+      "usingTips": "gui_oven_using_tips",
+      "ovenTime": 100
+    }
+  ],
+  "name": "",
+  "collider": {
+    "child": [
+      {
+        "type": "Box",
+        "extent": { "x": 3, "y": 2.85, "z": 2.7 },
+        "offset": { "x": 0, "y": 0, "z": 0 },
+        "rotation": { "x": 0, "y": 0, "z": 0 }
+    }
+    ],
+    "type": "Compound"
+  },
+  "skin": {
+    "body": 1
+  }
+}

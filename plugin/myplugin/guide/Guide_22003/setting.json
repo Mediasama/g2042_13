@@ -1,0 +1,13 @@
+{
+  "next_step": 22006,
+  "params": {
+    "hideChatMain": true
+  },
+  "remark": "装修-购买家具",
+  "step": 22003,
+  "step_activate_func": "showDecEditTip",
+  "step_effect": 10001,
+  "step_end_func": "closeDecEditTip",
+  "step_listen_key": "myplugin/fur_space_livingroom_sofa1",
+  "step_listen_type": "add"
+}

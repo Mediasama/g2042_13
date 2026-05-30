@@ -1,0 +1,21 @@
+{
+    "type": "Missile",
+    "missileCfg": "myplugin/shot_basketball",
+    "missileCount": 1,
+    "isResetBaseAction": true,
+    "castAction": "g2042_basketball_shoot",
+    "castActionTime": 20,
+    "startPos": [
+        {
+            "x": 0,
+            "y": 2,
+            "z": 0.4
+        }
+    ],
+    "targetType": "Viewer",
+    "pos": "itemSkill",
+    "icon": "set:g2042_operation_button.json image:btn_0_basketball_on",
+    "pushImage": "set:g2042_operation_button.json image:btn_0_basketball_on",
+    "callBackSelfDefineSkill": "useHandItems",
+    "startWait": 10
+}

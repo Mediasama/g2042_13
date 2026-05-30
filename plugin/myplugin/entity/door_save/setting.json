@@ -1,0 +1,14 @@
+{
+  "actorName": "empty.actor",
+  "collider": {
+    "height": 2,
+    "radius": 200,
+    "type": "Cylinder"
+  },
+  "enterEntityParams": {
+    "functionName": "enterTrigger",
+    "showTransitions": true,
+    "skillName": "myplugin/fall_save"
+  },
+  "name": ""
+}

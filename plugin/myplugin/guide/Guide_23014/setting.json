@@ -1,0 +1,18 @@
+{
+  "next_step": 23011,
+  "params": {
+    "openUI": {
+      "uiData": [
+        {
+          "detailText": "congratulation_finish_pet_guide",
+          "name": "gui_lang_pilot"
+        }
+      ],
+      "uiName": "npcDialog"
+    }
+  },
+  "remark": "宠物-NPC对话3-已掌握照顾方法",
+  "step": 23014,
+  "step_listen_key": "npcDialog",
+  "step_listen_type": "CloseUI"
+}

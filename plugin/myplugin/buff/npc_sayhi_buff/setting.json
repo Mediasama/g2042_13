@@ -1,0 +1,8 @@
+{
+    "actionMap": {
+        "idle": "idle_1"
+    },
+    "avoidBuff": [
+        "myplugin/npc_sayhi_buff"
+    ]
+}

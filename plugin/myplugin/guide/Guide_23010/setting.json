@@ -1,0 +1,43 @@
+{
+  "next_step": 23013,
+  "params": {
+    "releaseSpeedSec": 2,
+    "status_taskId": 101,
+    "navigation": {
+      "timeout_delivery": {
+        "uiData": [
+          {
+            "detailText": "gui_lang_guide_timeout_delivery",
+            "name": "gui_lang_pilot"
+          }
+        ],
+        "uiName": "npcDialog",
+        "sec": 20
+      },
+      "target_show_arrow": "myplugin/guide_arrow_effect",
+      "image": "plugin/myplugin/image/guide_arrow.png",
+      "speed": 0.01,
+      "toMap": "map_pet",
+      "toPos": {
+        "x": 26.7,
+        "y": 11,
+        "z": 32.08
+      },
+      "uniqueKey": "newcomer_guide_to_guide_target"
+    },
+    "openUI": {
+      "uiData": {
+        "detail": "guide_picture_text_5",
+        "img": "set:g2042_newbie_guide.json image:img_0_comic011",
+        "title": "guide_picture_title_5"
+      },
+      "uiName": "graphic"
+    }
+  },
+  "remark": "宠物店-宠物完成吃饭",
+  "step": 23010,
+  "step_activate_func": "guideReleaseStatus",
+  "step_end_func": "finishGuideReleaseStatus",
+  "step_listen_key": "release_hungry",
+  "step_listen_type": "ReleaseStatus"
+}

@@ -1,0 +1,24 @@
+{
+  "actorName": "empty.actor",
+  "autoRotateColliderBox": true,
+  "base": "base_door",
+  "boundingVolume": {
+    "params": [
+      {
+        "params": [
+          3,
+          2,
+          1
+        ],
+        "type": "VerticalBox"
+      }
+    ],
+    "type": "Composite"
+  },
+  "canClick": false,
+  "collision": false,
+  "enterEntityParams": {
+    "functionName": "showExpectation"
+  },
+  "name": ""
+}

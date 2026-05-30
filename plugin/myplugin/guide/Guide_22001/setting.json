@@ -1,0 +1,37 @@
+{
+  "next_step": 22002,
+  "params": {
+    "navigation": {
+      "target_show_arrow": "myplugin/guide_arrow_effect_2",
+      "timeout_delivery": {
+        "uiData": [
+          {
+            "detailText": "gui_lang_guide_timeout_delivery",
+            "name": "gui_lang_pilot"
+          }
+        ],
+        "uiName": "npcDialog",
+        "sec": 20
+      },
+      "image": "plugin/myplugin/image/guide_arrow.png",
+      "speed": 0.01,
+      "toMap": "self_house",
+      "uniqueKey": "newcomer_guide_to_guide_target"
+    },
+    "bottomTip": {
+      "tip": "guide_lang_welcome_home",
+      "showTime": 5,
+      "timerKey": "GuideToSelfHouseTip"
+    }
+  },
+  "endParams": {
+    "hideChatMain": null
+  },
+  "remark": "装修-箭头指引",
+  "save_step": 22002,
+  "step": 22001,
+  "step_activate_func": "guideToSelfHouse",
+  "step_end_func": "closeGuideToSelfHouse",
+  "step_listen_key": "self_house",
+  "step_listen_type": "EnterMap"
+}

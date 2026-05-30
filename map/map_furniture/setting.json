@@ -1,0 +1,267 @@
+{
+  "uiActorLight": {
+    "subLightColor": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "mainLightColor": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "brightness": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "ambientLightColor": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    }
+  },
+  "region": {
+    "pet_area": {
+      "regionCfg": "myplugin/region_pet_shop",
+      "box": {
+        "min": {
+          "x": -100,
+          "y": 0,
+          "z": -100
+        },
+        "max": {
+          "x": 511,
+          "y": 511,
+          "z": 511
+        }
+      }
+    },
+    "bgm_area": {
+      "regionCfg": "myplugin/bgm_region_public",
+      "box": {
+        "min": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "max": {
+          "x": 511,
+          "y": 511,
+          "z": 511
+        }
+      }
+    }
+  },
+  "skyBox": [
+    {
+      "transition": 0,
+      "time": 0,
+      "texture": [
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png"
+      ]
+    }
+  ],
+  "entity": [
+    {
+      "cfg": "myplugin/door_to_furniture_map001",
+      "ry": 359.04,
+      "pos": {
+        "x": 30,
+        "y": 11,
+        "z": 6.85
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/door_to_map_furniture_2F",
+      "ry": -180.52,
+      "pos": {
+        "x": 30.09,
+        "y": 12.01,
+        "z": 17.73
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/door_to_map_furniture_1F",
+      "ry": -176.54,
+      "pos": {
+        "x": 30.05,
+        "y": 12.01,
+        "z": -18.99
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/g2042_build_furniture_shinei",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 30,
+        "y": 11.010000228882,
+        "z": 30
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/decorate_house_ground",
+      "ry": 0,
+      "pos": {
+        "x": 100,
+        "y": 11,
+        "z": 100
+      },
+      "pitch": 0
+    },
+    {
+      "cfg": "myplugin/decorate_pet_robot",
+      "ry": 180,
+      "rr": 0,
+      "pos": {
+        "x": 30,
+        "y": 11,
+        "z": 39
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/fur_spacegold_livingroom_tv",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 12.520000457764,
+        "y": 12.109999656677,
+        "z": -7
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/fur_spacegold_livingroom_carpet",
+      "ry": -90,
+      "rr": 0,
+      "pos": {
+        "x": 15.460000038147,
+        "y": 12.109999656677,
+        "z": -7
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/fur_spacegold_livingroom_sofa_1",
+      "ry": 135,
+      "rr": 0,
+      "pos": {
+        "x": 16.200000762939,
+        "y": 12.109999656677,
+        "z": -2.4000000953674
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/fur_spacegold_livingroom_table",
+      "ry": -135,
+      "rr": 0,
+      "pos": {
+        "x": 16,
+        "y": 12.10000038147,
+        "z": -11.810000419617
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/fur_spacegold_bathroom_shower",
+      "ry": -300,
+      "rr": 0,
+      "pos": {
+        "x": 23.290000915527,
+        "y": 11.560000419617,
+        "z": -18.319999694824
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/fur_spacegold_kitchen_fridge",
+      "ry": 330,
+      "rr": 0,
+      "pos": {
+        "x": 16.819999694824,
+        "y": 11.560000419617,
+        "z": -14.979999542236
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/fur_spacegold_kitchen_table",
+      "ry": 0,
+      "rr": 0,
+      "pos": {
+        "x": 20.569999694824,
+        "y": 11.569999694824,
+        "z": -14.699999809265
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/fur_spacegold_bedroom_doublebed",
+      "ry": 210,
+      "rr": 0,
+      "pos": {
+        "x": 18.110000610352,
+        "y": 11.569999694824,
+        "z": 1.5800000429153
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/fur_spacegold_bedroom_cabinet",
+      "ry": 200,
+      "rr": 0,
+      "pos": {
+        "x": 22.170000076294,
+        "y": 11.560000419617,
+        "z": 3.9700000286102
+      },
+      "pitch": 0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/fur_spacegold_bedroom_bedsidetable",
+      "ry": 90.0,
+      "rr": 0.0,
+      "pos": {
+        "x": 24.700000762939,
+        "y": 11.560000419617,
+        "z": 1.9099999666214
+      },
+      "pitch": 0.0,
+      "isNew": true
+    },
+    {
+      "cfg": "myplugin/fur_spacegold_kitchen_chair",
+      "ry": 210,
+      "rr": 0,
+      "pos": {
+        "x": 19.219999313354,
+        "y": 11.560000419617,
+        "z": -12.159999847412
+      },
+      "pitch": 0,
+      "isNew": true
+    }
+  ]
+}

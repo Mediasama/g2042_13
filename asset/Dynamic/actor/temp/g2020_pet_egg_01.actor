@@ -1,0 +1,379 @@
+<?xml version = "1.0" encoding = "GB2312"?>
+<ActorTemplates>
+	<ActorTemplate name="g2020_pet_egg_01.actor" Originalscale="1 1 1" Skeleton="g2020_pet_egg_motion.skel" AttackScale="1" TextHeight="0" IsShowShadow="true" WoundBone="" WoundAngle="25" SelectedRingSize="1" SoundName1="" SoundName2="" SoundName3="" SoundName4="" SoundName5="" SoundFileNum="0" Volume="0.8" MinDistance="1" MaxDistance="16" IntervalTime="2" Alpha="1">
+		<BodyParts>
+			<BodyPart MasterName="body" SlaveName="1" DefaultUse="true" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<Skin MeshName = "g2020_pet_egg_actor_01.skin" ChangeColor = "5.55803e+31 3.09903e+32 2.21368e-10 1.86198e+25" UVSpeed = "0 0" LocalAlpha = "1" LocalBrightnessScale = "1" UseBloom = "false">
+				</Skin>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="1" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2020_food_apple.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.286363"/>
+					<Position_Y value="0.316834"/>
+					<Position_Z value="0.294919"/>
+					<yaw value="144.729"/>
+					<pitch value="16.6739"/>
+					<roll value="133.541"/>
+					<scale value="1"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="10" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2020_lolipop_01_02.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.286363"/>
+					<Position_Y value="0.371702"/>
+					<Position_Z value="0.294919"/>
+					<yaw value="144.729"/>
+					<pitch value="16.6739"/>
+					<roll value="133.541"/>
+					<scale value="1"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="11" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2020_lolipop_02_01.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.286363"/>
+					<Position_Y value="0.334912"/>
+					<Position_Z value="0.294919"/>
+					<yaw value="125.213"/>
+					<pitch value="13.4286"/>
+					<roll value="-175.826"/>
+					<scale value="1"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="12" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2020_lolipop_02_02.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.286363"/>
+					<Position_Y value="0.342794"/>
+					<Position_Z value="0.294919"/>
+					<yaw value="126.472"/>
+					<pitch value="13.1009"/>
+					<roll value="-179.467"/>
+					<scale value="1"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="13" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2020_lolipop_03_01.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.346019"/>
+					<Position_Y value="0.354569"/>
+					<Position_Z value="0.322853"/>
+					<yaw value="130.173"/>
+					<pitch value="17.1591"/>
+					<roll value="94.4978"/>
+					<scale value="0.6"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="14" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2020_lolipop_model_03_02.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.313612"/>
+					<Position_Y value="0.345355"/>
+					<Position_Z value="0.294919"/>
+					<yaw value="130.173"/>
+					<pitch value="17.1591"/>
+					<roll value="94.4978"/>
+					<scale value="0.6"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="15" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2020_food_f01.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.198465"/>
+					<Position_Y value="0.376682"/>
+					<Position_Z value="0.294919"/>
+					<yaw value="145.223"/>
+					<pitch value="86.7501"/>
+					<roll value="-164.505"/>
+					<scale value="0.7"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="2" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2024_food_burger.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.249479"/>
+					<Position_Y value="0.328879"/>
+					<Position_Z value="0.307388"/>
+					<yaw value="18.0515"/>
+					<pitch value="-62.5182"/>
+					<roll value="123.627"/>
+					<scale value="0.6"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="21" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2020_hotdog_01.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.346169"/>
+					<Position_Y value="0.300759"/>
+					<Position_Z value="0.182891"/>
+					<yaw value="-141.055"/>
+					<pitch value="88.2142"/>
+					<roll value="172.655"/>
+					<scale value="0.6"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="23" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2020_food_goldapple.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.310458"/>
+					<Position_Y value="0.312318"/>
+					<Position_Z value="0.303166"/>
+					<yaw value="2.74298e-06"/>
+					<pitch value="-51.5"/>
+					<roll value="-30"/>
+					<scale value="0.4"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="3" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2022_drink_tea.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.176389"/>
+					<Position_Y value="0.316097"/>
+					<Position_Z value="0.483608"/>
+					<yaw value="-169.45"/>
+					<pitch value="-18.3969"/>
+					<roll value="-8.77784"/>
+					<scale value="1"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="4" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2023_drink_coke.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.36402"/>
+					<Position_Y value="0.348223"/>
+					<Position_Z value="0.382831"/>
+					<yaw value="133.196"/>
+					<pitch value="-4.13761"/>
+					<roll value="108.478"/>
+					<scale value="1"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="5" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2021_food_cookie.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.263912"/>
+					<Position_Y value="0.273687"/>
+					<Position_Z value="0.294919"/>
+					<yaw value="-110.696"/>
+					<pitch value="13.031"/>
+					<roll value="90.8617"/>
+					<scale value="1"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="50" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2020_pet_food_03.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.363254"/>
+					<Position_Y value="0.306435"/>
+					<Position_Z value="0.361388"/>
+					<yaw value="-139.5"/>
+					<pitch value="-87.4998"/>
+					<roll value="89.9998"/>
+					<scale value="0.6"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="51" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2020_pet_food_02.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.363254"/>
+					<Position_Y value="0.311281"/>
+					<Position_Z value="0.361388"/>
+					<yaw value="-139.5"/>
+					<pitch value="-87.4998"/>
+					<roll value="89.9998"/>
+					<scale value="0.6"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="52" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2020_pet_food_04.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.363254"/>
+					<Position_Y value="0.300852"/>
+					<Position_Z value="0.361388"/>
+					<yaw value="-139.5"/>
+					<pitch value="-87.4998"/>
+					<roll value="89.9998"/>
+					<scale value="0.6"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="53" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2020_pet_food_01.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.363254"/>
+					<Position_Y value="0.320186"/>
+					<Position_Z value="0.361388"/>
+					<yaw value="-139.5"/>
+					<pitch value="-87.4998"/>
+					<roll value="89.9998"/>
+					<scale value="0.6"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="6" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2025_drink_juice.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.243049"/>
+					<Position_Y value="0.281907"/>
+					<Position_Z value="0.294919"/>
+					<yaw value="124.414"/>
+					<pitch value="-47.2174"/>
+					<roll value="102.356"/>
+					<scale value="0.6"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="7" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2026_drink_milk.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.266731"/>
+					<Position_Y value="0.307238"/>
+					<Position_Z value="0.205133"/>
+					<yaw value="125.345"/>
+					<pitch value="11.4174"/>
+					<roll value="170.391"/>
+					<scale value="0.6"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="8" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2024_food_pizza.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.258913"/>
+					<Position_Y value="0.370565"/>
+					<Position_Z value="0.251938"/>
+					<yaw value="154.896"/>
+					<pitch value="46.5799"/>
+					<roll value="-153.524"/>
+					<scale value="0.6"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+			<BodyPart MasterName="mouth_pet" SlaveName="9" DefaultUse="false" EdgeColor="1 1 1 1" ColorParams="1 1 1 1">
+				<StaticMesh LocalAlpha = "1" >
+					<FileName value="g2020_lolipop_01_01.mesh"/>
+					<SocketName value="Bone003"/>
+					<Position_X value="-0.286363"/>
+					<Position_Y value="0.35504"/>
+					<Position_Z value="0.294919"/>
+					<yaw value="122.21"/>
+					<pitch value="26.6847"/>
+					<roll value="124.437"/>
+					<scale value="1"/>
+					<UseBloom value="false"/>
+					<LocalBrightnessScale value="1"/>
+				</StaticMesh>
+			</BodyPart>
+		</BodyParts>
+		<Skills>
+			<Skill Name="eat" EnableWound="false" UserDefineTime="-2" TextMode="0">
+				<Animation Name = "g2020_pet_egg_motion_eat.anim" BeginTime = "0" Times = "1" Length = "1.833" FadeTime = "0.25" Channel = "" TimeScale = "1">
+				</Animation>
+			</Skill>
+			<Skill Name="eat1" EnableWound="false" UserDefineTime="-2" TextMode="0">
+				<Animation Name = "g2020_pet_egg_motion_eat.anim" BeginTime = "0" Times = "-1" Length = "1.833" FadeTime = "0.25" Channel = "" TimeScale = "1">
+				</Animation>
+			</Skill>
+			<Skill Name="hug" EnableWound="false" UserDefineTime="-2" TextMode="0">
+				<Animation Name = "g2020_pet_egg_motion_hug.anim" BeginTime = "0" Times = "-1" Length = "1.7" FadeTime = "0.25" Channel = "" TimeScale = "1">
+				</Animation>
+			</Skill>
+			<Skill Name="idle" EnableWound="false" UserDefineTime="-2" TextMode="0">
+				<Animation Name = "g2020_pet_egg_motion_idle.anim" BeginTime = "0" Times = "-1" Length = "1.7" FadeTime = "0.25" Channel = "" TimeScale = "1">
+				</Animation>
+			</Skill>
+			<Skill Name="qiaoqiaoban" EnableWound="false" UserDefineTime="-2" TextMode="0">
+				<Animation Name = "g2020_pet_egg_motion_idle.anim" BeginTime = "0" Times = "-1" Length = "1.7" FadeTime = "0.25" Channel = "" TimeScale = "1">
+				</Animation>
+			</Skill>
+			<Skill Name="qiuqian" EnableWound="false" UserDefineTime="-2" TextMode="0">
+				<Animation Name = "g2020_pet_egg_motion_idle.anim" BeginTime = "0" Times = "-1" Length = "1.7" FadeTime = "0.25" Channel = "" TimeScale = "1">
+				</Animation>
+			</Skill>
+			<Skill Name="run" EnableWound="false" UserDefineTime="-2" TextMode="0">
+				<Animation Name = "g2020_pet_egg_motion_run.anim" BeginTime = "0" Times = "-1" Length = "1" FadeTime = "0.25" Channel = "" TimeScale = "1">
+				</Animation>
+			</Skill>
+			<Skill Name="sit1" EnableWound="false" UserDefineTime="-2" TextMode="0">
+				<Animation Name = "g2020_pet_egg_motion_idle.anim" BeginTime = "0" Times = "-1" Length = "1.7" FadeTime = "0.25" Channel = "" TimeScale = "1">
+				</Animation>
+			</Skill>
+			<Skill Name="sit2" EnableWound="false" UserDefineTime="-2" TextMode="0">
+				<Animation Name = "g2020_pet_egg_motion_idle.anim" BeginTime = "0" Times = "-1" Length = "1.7" FadeTime = "0.25" Channel = "" TimeScale = "1">
+				</Animation>
+			</Skill>
+			<Skill Name="sleep" EnableWound="false" UserDefineTime="-2" TextMode="0">
+				<Animation Name = "g2020_pet_egg_motion_sleep.anim" BeginTime = "0" Times = "-1" Length = "1.7" FadeTime = "0.25" Channel = "" TimeScale = "1">
+				</Animation>
+			</Skill>
+			<Skill Name="sleep1" EnableWound="false" UserDefineTime="-2" TextMode="0">
+				<Animation Name = "g2020_pet_egg_motion_sleep.anim" BeginTime = "0" Times = "-1" Length = "1.7" FadeTime = "0.25" Channel = "" TimeScale = "1">
+				</Animation>
+			</Skill>
+		</Skills>
+		<Anims>
+				<Anim Name="g2020_pet_egg_motion_eat.anim"/>
+				<Anim Name="g2020_pet_egg_motion_hug.anim"/>
+				<Anim Name="g2020_pet_egg_motion_idle.anim"/>
+				<Anim Name="g2020_pet_egg_motion_run.anim"/>
+				<Anim Name="g2020_pet_egg_motion_sleep.anim"/>
+		</Anims>
+	</ActorTemplate>
+</ActorTemplates>

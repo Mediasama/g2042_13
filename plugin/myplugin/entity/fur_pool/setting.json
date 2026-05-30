@@ -1,0 +1,61 @@
+{
+    "actorName": "g2020_fru_chairs4.actor",
+    "base": "fur_base",
+    "boundingVolume": {
+        "type": "Composite",
+        "params": [
+            {
+                "type": "VerticalBox",
+                "params": [
+                    2,
+                    1.3,
+                    2,
+                    -2,
+                    0,
+                    1.67
+                ]
+            },
+            {
+                "type": "VerticalBox",
+                "params": [
+                    2,
+                    1.3,
+                    -2,
+                    -2,
+                    0,
+                    -1.67
+                ]
+            },
+            {
+                "type": "VerticalBox",
+                "params": [
+                    2,
+                    1.3,
+                    2,
+                    1.7,
+                    0,
+                    -2
+                ]
+            },
+            {
+                "type": "VerticalBox",
+                "params": [
+                    -2,
+                    1.3,
+                    2,
+                    -1.7,
+                    0,
+                    -2
+                ]
+            }
+        ]
+    },
+    "clickProps": [
+        {
+            "func": "decorationEdit"
+        }
+    ],
+    "skin": {
+        "body": "2"
+    }
+}

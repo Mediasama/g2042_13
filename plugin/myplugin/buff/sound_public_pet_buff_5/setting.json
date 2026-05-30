@@ -1,0 +1,8 @@
+{
+  "aura": {
+    "name": "sound_public_pet_buff_5",
+    "buffName": "myplugin/public_pet_up_buff_5",
+    "range": 2
+  },
+  "removeBuff": ["myplugin/sound_public_pet_buff_5"]
+}

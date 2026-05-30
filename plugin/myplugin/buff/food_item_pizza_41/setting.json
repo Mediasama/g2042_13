@@ -1,0 +1,11 @@
+{
+  "base": "food_item_pizza_test",
+  "sound": {
+    "sound": "/sound/g2042_eat.mp3",
+    "loop": false,
+    "volume": 1
+  },
+  "skin": {
+    "g2042_pizza": "41"
+  }
+}

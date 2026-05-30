@@ -1,0 +1,114 @@
+{
+  "actorName": "g2042_import_blue_bathroom_shower.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_2",
+  "base": "fur_base_outline",
+  "attachPoints": [
+    {
+      "bone": "bip01",
+      "name": "bip01",
+      "position": {
+        "x": 0,
+        "y": 0.25,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -45,
+        "z": 0
+      }
+    }
+  ],
+  "ridePos": [
+    {
+      "attachPoint": "bip01",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "g2042_bath_1"
+      },
+      "rideAction": {
+        "base": "bath"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0.4,
+        "z": 0
+      },
+      "view": true,
+      "yaw": 0
+    }
+  ],
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 0.2,
+          "y": 3.4,
+          "z": 2.2
+        },
+        "offset": {
+          "x": 1.1,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 2.2,
+          "y": 3.4,
+          "z": 0.2
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -1.05
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 2.3,
+          "y": 0.25,
+          "z": 2.3
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 1.4,
+          "y": 0.4,
+          "z": 0.6
+        },
+        "offset": {
+          "x": 0.4,
+          "y": 3,
+          "z": -0.1
+        },
+        "type": "Box"
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

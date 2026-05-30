@@ -1,0 +1,38 @@
+{
+  "actorName": "empty.actor",
+  "brightnessScale": 1.3,
+  "checkBlockCollision": false,
+  "checkBlockTouchEvent": false,
+  "checkEnterEvent": false,
+  "checkEnterEventOnClient": false,
+  "checkEnterEventOnServer": false,
+  "checkEntityTouchEvent": false,
+  "checkTouchEvent": false,
+  "collision": false,
+  "collisionGroup": 2,
+  "collisionMask": 1,
+  "disableCheckTouch": true,
+  "disableShadow": true,
+  "entityType": 3,
+  "goodsArea": [
+    {
+      "x": -0.25,
+      "y": 0,
+      "z": -1.25
+    },
+    {
+      "x": -1.2,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  ],
+  "name": "",
+  "shieldTouch": true,
+  "stopChangeYaw": 1,
+  "useStaticCollider": true
+}

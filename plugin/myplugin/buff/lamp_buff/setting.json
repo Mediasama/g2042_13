@@ -1,0 +1,14 @@
+{
+    "actionMap": {
+        "idle": "run",
+        "jump2": "run"
+    },
+    "removeBuff": [
+        "myplugin/lamp_buff"
+    ],
+    "sound": {
+        "sound": "/sound/g2042_lamp.mp3",
+        "loop": false,
+        "volume": 1
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "base": "pet_egg_base",
+    "actorName": "g2042_pet_egg_animal_lv4.actor",
+    "skin": {
+        "body": "1"
+    },
+    "price": {
+        "gold": 4000
+    },
+    "shopDisplay": {
+        "name": "pet_egg_animal_3_name",
+        "dec": "pet_egg_animal_3_desc",
+        "icon": "set:g2042_pet_egg.json image:g2042_pet_egg_3",
+        "quality": "purple",
+        "lang": "gui_max_pet_num"
+    },
+    "randomReward": {
+        "num": 1,
+        "ifReduce": false,
+        "randomPool": true,
+        "obtainRecords": true,
+        "filtrationFun": "filtrationHaveGotShopItem",
+        "sparePool": "egg_animal_3_spare",
+        "normalPool": "egg_animal_3_all",
+        "poolType": "egg_animal_3"
+    },
+    "info": {
+        "items": [
+            {
+                "quality": 1,
+                "text": "pet_shop_animal3_random_1"
+            },
+            {
+                "quality": 2,
+                "text": "pet_shop_animal3_random_2"
+            },
+            {
+                "quality": 3,
+                "text": "pet_shop_animal3_random_3"
+            },
+            {
+                "quality": 4,
+                "text": "pet_shop_animal3_random_4"
+            },
+            {
+                "quality": 5,
+                "text": "pet_shop_animal3_random_5"
+            }
+        ]
+    }
+}

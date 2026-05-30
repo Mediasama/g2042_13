@@ -1,0 +1,28 @@
+{
+  "next_step": 25001,
+  "params": {
+    "openUI": {
+      "uiData": {
+        "detail": "gui_teach_spin_scene",
+        "img": "g2042_guide_spin.effect",
+        "justShowMain2": true,
+        "countDown": 3
+      },
+      "uiName": "graphic"
+    },
+    "hideChatMain": true
+  },
+  "endParams": {
+    "bottomTip": {
+      "tip": "guide_lang_decoration_4",
+      "showTime": 3,
+      "timerKey": "FinishTeachSceneSpin"
+    }
+  },
+  "remark": "装修-旋转屏幕教学",
+  "step": 22016,
+  "step_activate_func": "teachSceneSpin",
+  "step_end_func": "finishTeachSceneSpin",
+  "step_listen_key": "graphic",
+  "step_listen_type": "CloseUI"
+}

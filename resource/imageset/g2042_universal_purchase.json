@@ -1,0 +1,158 @@
+{
+    "frames": {
+        "img_0_feeding": {
+            "frame": {
+                "x": 75,
+                "y": 1,
+                "w": 48,
+                "h": 48
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 48,
+                "h": 48
+            },
+            "sourceSize": {
+                "w": 48,
+                "h": 48
+            }
+        },
+        "img_0_feedwater": {
+            "frame": {
+                "x": 222,
+                "y": 1,
+                "w": 48,
+                "h": 48
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 48,
+                "h": 48
+            },
+            "sourceSize": {
+                "w": 48,
+                "h": 48
+            }
+        },
+        "img_0_gold": {
+            "frame": {
+                "x": 34,
+                "y": 1,
+                "w": 40,
+                "h": 39
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 40,
+                "h": 39
+            },
+            "sourceSize": {
+                "w": 40,
+                "h": 39
+            }
+        },
+        "img_0_light": {
+            "frame": {
+                "x": 1,
+                "y": 130,
+                "w": 437,
+                "h": 474
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 437,
+                "h": 474
+            },
+            "sourceSize": {
+                "w": 437,
+                "h": 474
+            }
+        },
+        "img_0_sleep": {
+            "frame": {
+                "x": 173,
+                "y": 1,
+                "w": 48,
+                "h": 48
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 48,
+                "h": 48
+            },
+            "sourceSize": {
+                "w": 48,
+                "h": 48
+            }
+        },
+        "img_0_takeabath": {
+            "frame": {
+                "x": 124,
+                "y": 1,
+                "w": 48,
+                "h": 48
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 48,
+                "h": 48
+            },
+            "sourceSize": {
+                "w": 48,
+                "h": 48
+            }
+        },
+        "img_9_bottom": {
+            "frame": {
+                "x": 271,
+                "y": 1,
+                "w": 128,
+                "h": 128
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 128,
+                "h": 128
+            },
+            "sourceSize": {
+                "w": 128,
+                "h": 128
+            }
+        },
+        "img_9_bottom_in": {
+            "frame": {
+                "x": 1,
+                "y": 1,
+                "w": 32,
+                "h": 32
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 32,
+                "h": 32
+            },
+            "sourceSize": {
+                "w": 32,
+                "h": 32
+            }
+        }
+    },
+    "meta": {
+        "image": "g2042_universal_purchase.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 439,
+            "h": 605
+        },
+        "scale": "1",
+        "type": "frame"
+    }
+}

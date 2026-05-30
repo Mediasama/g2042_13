@@ -1,0 +1,54 @@
+{
+  "actorName": "g2042_teleport.actor",
+  "base": "base_door",
+  "enterEntityParams": {
+    "functionName": "teleportMapPos",
+    "pitch": 15,
+    "map": "map001",
+    "pos": {
+      "x": -149.59,
+      "y": 42.11,
+      "z": 121.03
+    },
+    "yaw": 185.93
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  },
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 180,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Cylinder",
+        "radius": 1.3,
+        "height": 3,
+        "offset": {
+          "x": 0,
+          "y": 0.5,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  "passiveBuffs": [
+    {
+      "name": "myplugin/sound_teleport_buff"
+    }
+  ]
+}

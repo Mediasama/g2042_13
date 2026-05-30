@@ -1,0 +1,140 @@
+{
+  "actorName": "g2042_space_bathroom_shower.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_2",
+  "base": "fur_base_outline",
+  "attachPoints": [
+    {
+      "bone": "bip01",
+      "name": "bip01",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 40,
+        "z": 0
+      }
+    }
+  ],
+  "ridePos": [
+    {
+      "attachPoint": "bip01",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "g2042_bath_1"
+      },
+      "rideAction": {
+        "base": "bath"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "view": true,
+      "yaw": 0
+    }
+  ],
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 0.3,
+          "y": 5.2,
+          "z": 2.7
+        },
+        "offset": {
+          "x": -1.25,
+          "y": 0,
+          "z": 0.1
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 0.3,
+          "y": 5.2,
+          "z": 1.2
+        },
+        "offset": {
+          "x": 1.25,
+          "y": 0,
+          "z": -0.7
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 2.5,
+          "y": 5.2,
+          "z": 0.2
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -1.2
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 1,
+          "y": 5.2,
+          "z": 0.2
+        },
+        "offset": {
+          "x": -0.8,
+          "y": 0,
+          "z": 1.4
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 2.65,
+          "y": 0.2,
+          "z": 2.65
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 2.65,
+          "y": 0.2,
+          "z": 2.65
+        },
+        "offset": {
+          "x": 0,
+          "y": 4.8,
+          "z": 0
+        },
+        "type": "Box"
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

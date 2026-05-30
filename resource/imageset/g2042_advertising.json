@@ -1,0 +1,212 @@
+{
+    "frames": {
+        "btn_0_close2": {
+            "frame": {
+                "x": 1,
+                "y": 1,
+                "w": 33,
+                "h": 33
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 33,
+                "h": 33
+            },
+            "sourceSize": {
+                "w": 33,
+                "h": 33
+            }
+        },
+        "btn_9_yellow": {
+            "frame": {
+                "x": 35,
+                "y": 1,
+                "w": 64,
+                "h": 82
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 64,
+                "h": 82
+            },
+            "sourceSize": {
+                "w": 64,
+                "h": 82
+            }
+        },
+        "img_0_bottom_outside": {
+            "frame": {
+                "x": 100,
+                "y": 1,
+                "w": 712,
+                "h": 624
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 712,
+                "h": 624
+            },
+            "sourceSize": {
+                "w": 712,
+                "h": 624
+            }
+        },
+        "img_0_illustrations_1": {
+            "frame": {
+                "x": 813,
+                "y": 1,
+                "w": 521,
+                "h": 477
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 521,
+                "h": 477
+            },
+            "sourceSize": {
+                "w": 521,
+                "h": 477
+            }
+        },
+        "img_0_illustrations_2": {
+            "frame": {
+                "x": 1,
+                "y": 626,
+                "w": 521,
+                "h": 477
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 521,
+                "h": 477
+            },
+            "sourceSize": {
+                "w": 521,
+                "h": 477
+            }
+        },
+        "img_0_illustrations_3": {
+            "frame": {
+                "x": 523,
+                "y": 626,
+                "w": 521,
+                "h": 477
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 521,
+                "h": 477
+            },
+            "sourceSize": {
+                "w": 521,
+                "h": 477
+            }
+        },
+        "img_0_illustrations_4": {
+            "frame": {
+                "x": 1045,
+                "y": 626,
+                "w": 521,
+                "h": 477
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 521,
+                "h": 477
+            },
+            "sourceSize": {
+                "w": 521,
+                "h": 477
+            }
+        },
+        "img_0_illustrations_5": {
+            "frame": {
+                "x": 1,
+                "y": 1104,
+                "w": 521,
+                "h": 477
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 521,
+                "h": 477
+            },
+            "sourceSize": {
+                "w": 521,
+                "h": 477
+            }
+        },
+        "img_0_illustrations_6": {
+            "frame": {
+                "x": 523,
+                "y": 1104,
+                "w": 521,
+                "h": 477
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 521,
+                "h": 477
+            },
+            "sourceSize": {
+                "w": 521,
+                "h": 477
+            }
+        },
+        "img_0_star": {
+            "frame": {
+                "x": 1045,
+                "y": 1104,
+                "w": 38,
+                "h": 42
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 38,
+                "h": 42
+            },
+            "sourceSize": {
+                "w": 38,
+                "h": 42
+            }
+        },
+        "img_9_bottom_inside": {
+            "frame": {
+                "x": 1084,
+                "y": 1104,
+                "w": 64,
+                "h": 64
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 64,
+                "h": 64
+            },
+            "sourceSize": {
+                "w": 64,
+                "h": 64
+            }
+        }
+    },
+    "meta": {
+        "image": "g2042_advertising.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 1567,
+            "h": 1582
+        },
+        "scale": "1",
+        "type": "frame"
+    }
+}

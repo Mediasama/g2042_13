@@ -1,0 +1,64 @@
+{
+  "base": "decorate_base",
+  "actorName": "g2042_school_cubicle.actor",
+    "clickProps": [
+        {
+            "func": "decorationEdit"
+        }
+    ],
+  "collision": true,
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Box",
+        "extent": {
+          "x": 0.12,
+          "y": 2.15,
+          "z": 2.6
+        },
+        "offset": {
+          "x": 0,
+          "y": 0.3,
+          "z": -0.15
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 0.12,
+          "y": 2.15,
+          "z": 2.6
+        },
+        "offset": {
+          "x": 2.1,
+          "y": 0.3,
+          "z": -0.15
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 0.12,
+          "y": 2.15,
+          "z": 2.6
+        },
+        "offset": {
+          "x": -2.1,
+          "y": 0.3,
+          "z": -0.15
+        }
+      }
+    ]
+  }
+}

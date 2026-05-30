@@ -1,0 +1,18 @@
+{
+    "gravity": -0.08,
+    "removeBuff": [
+        "myplugin/pet_skill_buff_52",
+        "myplugin/pet_skill_buff_52_start"
+    ],
+    "sync": "other",
+    "skin": {
+        "effect": 1
+    },
+    "actorAlpha": 0.7,
+    "actionMap": {
+        "jump2": "run",
+        "base": "run",
+        "jump_fall": "run"
+
+    }
+}

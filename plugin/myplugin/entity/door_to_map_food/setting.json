@@ -1,0 +1,19 @@
+{
+  "actorName": "empty.actor",
+  "base": "base_door",
+  "enterEntityParams": {
+    "functionName": "teleportMapPos",
+    "pitch": 0,
+    "map": "map_food",
+    "pos": {
+      "x": 25,
+      "y": 11.1,
+      "z": 10
+    },
+    "yaw": 0
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

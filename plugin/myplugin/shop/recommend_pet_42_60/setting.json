@@ -1,0 +1,54 @@
+{
+  "price": {
+    "gDiamonds": 299
+  },
+  "shopDisplay": {
+    "?advertisingImg": "左侧大的宣传图",
+    "advertisingImg": "set:g2042_advertising.json image:img_0_illustrations_3",
+    "?valueDesc": "价值标题多语言",
+    "valueDesc": "gui_recommend_pet_42_60_value",
+    "coinName": "gDiamonds",
+    "bottomTips": "gui_recommend_bottom_tips_pet_42",
+    "rewardTitle": "gui_recommend_reward_title_pet_42"
+  },
+  "?triggerUserIds": "玩家账号ID尾号两位的数值",
+  "triggerUserIds": [20],
+  "?NoPetIds": "玩家无某只宠物（配置宠物的cfgId）",
+  "NoPetIds": [18,42],
+  "?havePetNum": "拥有宠物数量大于某数值",
+  "havePetNum": 1,
+  "?triggerCount": "各个条件的触发次数配置",
+  "triggerCount": {
+    "getPet": 1
+  },
+  "rewardParams": {
+    "reward": [
+      {
+        "name": "",
+        "type": "Event",
+        "event": "ADD_NEW_PET",
+        "subKey": 42,
+        "rewardIcon": "set:g2042_pet_icon.json image:pet_icon_42_1",
+        "count": 1,
+        "?frameImg": "物品边框图片 蓝色，绿色，紫色...",
+        "frameImg": "set:g2042_transaction.json image:img_9_orange",
+        "bg": "set:g2042_pet_bag.json image:img_0_card_orange"
+      }
+    ]
+  },
+  "type": "MoneyShop",
+  "uiParams": {
+      "confirmUIName": "shopDialog",
+      "args": {
+          "title": "buy_confirm_tip",
+          "content": "buy_recommend_hatch_contents",
+          "confirm": "buy_sure",
+          "cancel": "buy_cancel"
+      },
+      "successOpenUI": "petHatchingDialog"
+  },
+  "notHatchPet": true,
+  "?showTime": "礼包存在时间，单位：秒",
+  "showTime": 10800,
+  "entranceIcon": "set:g2042_main_interface.json image:btn_0_limited_time_package"
+}

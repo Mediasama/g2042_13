@@ -1,0 +1,156 @@
+{
+  "actorName": "g2042_boy.actor",
+  "actorGirlName": "g2042_girl.actor",
+  "guideTexture":"plugin/myplugin/image/guide_arrow.png",
+  "hideSelfName": true,
+  "brightnessScale": 1.3,
+  "canTurnHead": false,
+  "checkBlockTouchEvent": false,
+  "checkEnterEvent": false,
+  "needCheckTouch": false,
+  "disableCheckTouch": true,
+  "checkTouchEvent": true,
+  "checkEntityTouchEvent": false,
+  "disableShadow": false,
+  "autoRotateColliderBox": true,
+  "collision": false,
+  "collisionGroup": 1,
+  "collisionMask": 6,
+  "defaultSkills": [
+    "/click"
+  ],
+  "entityType": 1,
+  "moveSpeed": 0.15,
+  "enableRotateResetMotion": true,
+  "rotateResetMotionAngle": 45,
+  "jumpSpeed": 0.7,
+  "stepHeight": 1,
+  "jumpHeight": 0.5,
+  "visibleGuideLineNumber": 3,
+  "guideLineHeight": 0.3,
+  "guideLineFaceCamera": false,
+  "touchdownPosY": 5,
+  "sprintUpRate": 2.2,
+  "ridePos": [
+    {
+      "yaw": 0,
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "out": {
+        "x": 0.25,
+        "y": -1,
+        "z": 0
+      },
+      "rideAction": {
+        "idle": "double_pickup_idle",
+        "sprint": "double_pickup_run",
+        "run": "double_pickup_walk",
+        "sneak": "double_pickup_idle",
+        "walk": "double_pickup_walk",
+        "jump1": "double_pickup_run",
+        "jump2": "double_pickup_run",
+        "jump3": "double_pickup_run",
+        "jump_fall": "double_pickup_run"
+      },
+      "attachPoint": "pickup",
+      "passengerAction": {
+        "base": "pickup"
+      },
+      "ctrl": false,
+      "view": false
+    }
+  ],
+  "attachPoints": [
+    {
+      "name": "pickup",
+      "bone": "s_hand_r",
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 90
+      },
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": 1,
+      "propagateScaling": false,
+      "matchActorOrientation": true
+    },
+    {
+      "name": "b_spine",
+      "bone": "b_spine",
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 90
+      },
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": 1,
+      "propagateScaling": false,
+      "matchActorOrientation": true
+    },
+    {
+      "name": "s_foot_r",
+      "bone": "s_foot_r",
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 90
+      },
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": 1,
+      "propagateScaling": false,
+      "matchActorOrientation": true
+    }
+  ],
+  "showShowingPetsOnEnterMap": true,
+  "collider": {
+    "height": 1.75,
+    "radius": 0.3,
+    "type": "Cylinder"
+  },
+  "bodyTurnSpeed": 180,
+  "bodyTurnMin": 0,
+  "bodyTurnMax": 360,
+  "touchPetAction": "g2042_boy_stroke",
+  "touchPetDuration": 30,
+  "petTouchPosOffset": {
+    "x": 0,
+    "y": 0,
+    "z": 0.9
+  },
+  "skillList": [
+    {
+      "fullName": "/jump_trigger"
+    }
+  ],
+  "stanceCfg": [
+    [
+      [
+        0.9,
+        0,
+        0
+      ]
+    ]
+  ],
+  "headUIHeight": -0.8,
+  "canClick": true,
+  "clickProps": [
+    {
+      "func": "showPlayerInteractionUI"
+    }
+  ]
+}

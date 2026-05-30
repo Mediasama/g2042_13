@@ -1,0 +1,31 @@
+{
+  "actorName": "g2042_minimalist_bedroom_cabinet.actor",
+  "base": "fur_base",
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 2.3,
+          "y": 3.95,
+          "z": 1.5
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.1
+        },
+        "type": "Box"
+      }
+    ],
+    "type": "Compound"
+  },
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

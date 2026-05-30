@@ -1,0 +1,10 @@
+{
+    "jumpSpeed": 1,
+    "removeBuff": [
+        "myplugin/pet_skill_buff_36"
+    ],
+    "sync": "other",
+    "skin": {
+        "effect": 1
+    }
+}

@@ -1,0 +1,46 @@
+{
+  "actorName": "g2042_minimalist_bathroom_window.actor",
+  "base": "fur_base",
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 2.2,
+          "y": 0.15,
+          "z": 2.2
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      }
+    ],
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "type": "Compound"
+  },
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

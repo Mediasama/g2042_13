@@ -1,0 +1,132 @@
+{
+  "actorName": "g2042_space_kitchen_chair.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "ridePos": [
+    {
+      "attachPoint": "s_canzhuoyizi",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rideAction": {
+        "idle": "idle"
+      },
+      "view": false,
+      "yaw": 0
+    }
+  ],
+  "attachPoints": [
+    {
+      "bone": "s_canzhuoyizi",
+      "name": "s_canzhuoyizi",
+      "position": {
+        "x": -0.1,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      }
+    }
+  ],
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "height": 0.3,
+        "offset": {
+          "x": 0,
+          "y": 0.6,
+          "z": 0.1
+        },
+        "radius": 0.7,
+        "type": "Cylinder"
+      },
+      {
+        "type": "Cylinder",
+        "radius": 0.7,
+        "height": 0.4,
+        "offset": {
+          "x": 0,
+          "y": 1.3,
+          "z": -0.7
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "type": "Cylinder",
+        "radius": 0.8,
+        "height": 0.4,
+        "offset": {
+          "x": 0,
+          "y": 1.1,
+          "z": -0.7
+        },
+        "rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "type": "Cylinder",
+        "radius": 0.5,
+        "height": 0.05,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.2
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "type": "Cylinder",
+        "radius": 0.15,
+        "height": 0.5,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.2
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

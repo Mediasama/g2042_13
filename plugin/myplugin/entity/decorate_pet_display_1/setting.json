@@ -1,0 +1,42 @@
+{
+    "base": "decorate_base",
+    "actorName": "g2042_build_pet_display.actor",
+    "skin": {
+        "body": 1
+    },
+    "collision": true,
+    "brightnessScale": 1.3,
+    "collider": {
+        "type": "Compound",
+        "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "child": [
+            {
+                "type": "Box",
+                "extent": {
+                    "x": 3.3,
+                    "y": 2.53,
+                    "z": 0.6
+                },
+                "offset": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            }
+        ]
+    }
+}

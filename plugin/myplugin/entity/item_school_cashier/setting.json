@@ -1,0 +1,80 @@
+{
+  "base": "decorate_base",
+  "actorName": "g2042_school_cashier.actor",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collision": true,
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Box",
+        "extent": {
+          "x": 0.8,
+          "y": 0.05,
+          "z": 0.3
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0.3
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 0.85,
+          "y": 0.15,
+          "z": 0.5
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.12
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 0.9,
+          "y": 0.88,
+          "z": 0.1
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.24
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 0.45,
+          "y": 0.05,
+          "z": 0.45
+        },
+        "offset": {
+          "x": 0.87,
+          "y": 0,
+          "z": 0.17
+        }
+      }
+    ]
+  }
+}

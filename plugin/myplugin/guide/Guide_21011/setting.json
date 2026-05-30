@@ -1,0 +1,17 @@
+{
+  "params": {
+    "openUI": {
+      "uiData": {
+        "detail": "guide_picture_text_6",
+        "img": "set:g2042_newbie_guide.json image:img_0_comic012",
+        "title": "guide_picture_title_6"
+      },
+      "uiName": "graphic"
+    }
+  },
+  "remark": "赚钱-图文",
+  "save_step": "FINISH",
+  "step": 21011,
+  "step_listen_key": "graphic",
+  "step_listen_type": "CloseUI"
+}

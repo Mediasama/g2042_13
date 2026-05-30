@@ -1,0 +1,48 @@
+{
+  "actorName": "g2042_import_blue_kitchen_table.actor",
+  "base": "fur_base",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "height": 0.35,
+        "offset": {
+          "x": 0,
+          "y": 1.2,
+          "z": 0
+        },
+        "radius": 0.85,
+        "type": "Cylinder"
+      },
+      {
+        "height": 0.1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "radius": 0.5,
+        "type": "Cylinder"
+      },
+      {
+        "height": 1.3,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "radius": 0.1,
+        "type": "Cylinder"
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

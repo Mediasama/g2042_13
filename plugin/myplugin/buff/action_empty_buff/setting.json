@@ -1,0 +1,5 @@
+{
+    "base" : "action_base_buff",
+    "moveSpeed": 0,
+    "stopChangeYaw" : 0
+}

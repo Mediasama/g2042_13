@@ -1,0 +1,20 @@
+{
+    "base": "basketball_stands",
+    "actorName": "empty.actor",
+    "entityType": 11,
+    "reboundMissile": false,
+    "collider": {
+        "type": "Compound",
+        "offset": { "x": 0, "y": 0, "z": 0 },
+        "rotation": { "x": 0, "y": 0, "z": 0 },
+        "child": [
+            {
+                "type": "Cylinder",
+                "radius": 0.5,
+                "height": 0.2,
+                "offset": { "x": 0, "y": 0, "z": 0 },
+                "rotation": { "x": 0, "y": 0, "z": 0 }
+            }
+        ]
+    }
+}

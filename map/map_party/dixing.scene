@@ -1,0 +1,674 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<BlockSize>128 128</BlockSize>
+<BlockCount>4 4</BlockCount>
+<DefaultCameraPos>50 50 136.6</DefaultCameraPos>
+<DefaultCameraDir>0 -0.500011 -0.866019</DefaultCameraDir>
+<LightDir>0.16169 0.808452 -0.565916</LightDir>
+<LightColor>0.36 0.36 0.36 1</LightColor>
+<BakeColor>0 0 0 1</BakeColor>
+<AmbientColor>0.36 0.36 0.36 1</AmbientColor>
+<ActorLightDir>2.21731e+27 0 0</ActorLightDir>
+<ActorLightColor>0.64 0.64 0.64 1</ActorLightColor>
+<ActorAmbientColor>0.36 0.36 0.36 1</ActorAmbientColor>
+<Bright>1</Bright>
+<BloomExp>1</BloomExp>
+<BloomIntensity>1</BloomIntensity>
+<LightShaftDensity>1.5</LightShaftDensity>
+<ColorGrading>ColorGrading.tga</ColorGrading>
+<TerrainRoot>
+	<DefaultTexture value="defaultTex.tga"/>
+	<ColNum value="4"/>
+	<RowNum value="4"/>
+	<GridSize value="1"/>
+	<WaveThreshold value="2"/>
+	<TextureThreshold value="1"/>
+	<TextureFarThreshold value="1.5"/>
+	<DiffuseBoost value="1"/>
+	<LayerScale/>
+	<MaskTexture value="defaultTex.tga"/>
+	<BatchRoot Layer1="defaultTex.tga" Layer2="defaultTex.tga" Layer3="defaultTex.tga" Layer4="defaultTex.tga" UVScaleL1L2="2 2 2 2" UVScaleL3L4="2 2 2 2" UVScaleL5L6="2 2 2 2" LightMapSize="128 128"/>
+	<BatchRoot Layer1="defaultTex.tga" Layer2="defaultTex.tga" Layer3="defaultTex.tga" Layer4="defaultTex.tga" UVScaleL1L2="2 2 2 2" UVScaleL3L4="2 2 2 2" UVScaleL5L6="2 2 2 2" LightMapSize="128 128"/>
+	<BatchRoot Layer1="defaultTex.tga" Layer2="defaultTex.tga" Layer3="defaultTex.tga" Layer4="defaultTex.tga" UVScaleL1L2="2 2 2 2" UVScaleL3L4="2 2 2 2" UVScaleL5L6="2 2 2 2" LightMapSize="128 128"/>
+	<BatchRoot Layer1="defaultTex.tga" Layer2="defaultTex.tga" Layer3="defaultTex.tga" Layer4="defaultTex.tga" UVScaleL1L2="2 2 2 2" UVScaleL3L4="2 2 2 2" UVScaleL5L6="2 2 2 2" LightMapSize="128 128"/>
+	<BatchRoot Layer1="defaultTex.tga" Layer2="defaultTex.tga" Layer3="defaultTex.tga" Layer4="defaultTex.tga" UVScaleL1L2="2 2 2 2" UVScaleL3L4="2 2 2 2" UVScaleL5L6="2 2 2 2" LightMapSize="128 128"/>
+	<BatchRoot Layer1="defaultTex.tga" Layer2="defaultTex.tga" Layer3="defaultTex.tga" Layer4="defaultTex.tga" UVScaleL1L2="2 2 2 2" UVScaleL3L4="2 2 2 2" UVScaleL5L6="2 2 2 2" LightMapSize="128 128"/>
+	<BatchRoot Layer1="defaultTex.tga" Layer2="defaultTex.tga" Layer3="defaultTex.tga" Layer4="defaultTex.tga" UVScaleL1L2="2 2 2 2" UVScaleL3L4="2 2 2 2" UVScaleL5L6="2 2 2 2" LightMapSize="128 128"/>
+	<BatchRoot Layer1="defaultTex.tga" Layer2="defaultTex.tga" Layer3="defaultTex.tga" Layer4="defaultTex.tga" UVScaleL1L2="2 2 2 2" UVScaleL3L4="2 2 2 2" UVScaleL5L6="2 2 2 2" LightMapSize="128 128"/>
+	<BatchRoot Layer1="defaultTex.tga" Layer2="defaultTex.tga" Layer3="defaultTex.tga" Layer4="defaultTex.tga" UVScaleL1L2="2 2 2 2" UVScaleL3L4="2 2 2 2" UVScaleL5L6="2 2 2 2" LightMapSize="128 128"/>
+	<BatchRoot Layer1="defaultTex.tga" Layer2="defaultTex.tga" Layer3="defaultTex.tga" Layer4="defaultTex.tga" UVScaleL1L2="2 2 2 2" UVScaleL3L4="2 2 2 2" UVScaleL5L6="2 2 2 2" LightMapSize="128 128"/>
+	<BatchRoot Layer1="defaultTex.tga" Layer2="defaultTex.tga" Layer3="defaultTex.tga" Layer4="defaultTex.tga" UVScaleL1L2="2 2 2 2" UVScaleL3L4="2 2 2 2" UVScaleL5L6="2 2 2 2" LightMapSize="128 128"/>
+	<BatchRoot Layer1="defaultTex.tga" Layer2="defaultTex.tga" Layer3="defaultTex.tga" Layer4="defaultTex.tga" UVScaleL1L2="2 2 2 2" UVScaleL3L4="2 2 2 2" UVScaleL5L6="2 2 2 2" LightMapSize="128 128"/>
+	<BatchRoot Layer1="defaultTex.tga" Layer2="defaultTex.tga" Layer3="defaultTex.tga" Layer4="defaultTex.tga" UVScaleL1L2="2 2 2 2" UVScaleL3L4="2 2 2 2" UVScaleL5L6="2 2 2 2" LightMapSize="128 128"/>
+	<BatchRoot Layer1="defaultTex.tga" Layer2="defaultTex.tga" Layer3="defaultTex.tga" Layer4="defaultTex.tga" UVScaleL1L2="2 2 2 2" UVScaleL3L4="2 2 2 2" UVScaleL5L6="2 2 2 2" LightMapSize="128 128"/>
+	<BatchRoot Layer1="defaultTex.tga" Layer2="defaultTex.tga" Layer3="defaultTex.tga" Layer4="defaultTex.tga" UVScaleL1L2="2 2 2 2" UVScaleL3L4="2 2 2 2" UVScaleL5L6="2 2 2 2" LightMapSize="128 128"/>
+	<BatchRoot Layer1="defaultTex.tga" Layer2="defaultTex.tga" Layer3="defaultTex.tga" Layer4="defaultTex.tga" UVScaleL1L2="2 2 2 2" UVScaleL3L4="2 2 2 2" UVScaleL5L6="2 2 2 2" LightMapSize="128 128"/>
+</TerrainRoot>
+<GameObjectRoot>
+	<GameObject type="1" name="1">
+		<Property name="obj_name" value="1"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_01.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="2">
+		<Property name="obj_name" value="2"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_1.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="3">
+		<Property name="obj_name" value="3"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_1_1.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="4">
+		<Property name="obj_name" value="4"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_1_2.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="5">
+		<Property name="obj_name" value="5"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_3.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="6">
+		<Property name="obj_name" value="6"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_04.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="7">
+		<Property name="obj_name" value="7"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_cao_1.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="8">
+		<Property name="obj_name" value="8"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_cao_2.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="9">
+		<Property name="obj_name" value="9"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_cao_3.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="10">
+		<Property name="obj_name" value="10"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_cao_4.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="12">
+		<Property name="obj_name" value="12"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_zhuozi.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="13">
+		<Property name="obj_name" value="13"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_taiyansan.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="14">
+		<Property name="obj_name" value="14"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_shouchi_4.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="15">
+		<Property name="obj_name" value="15"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_shouchi_3.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="16">
+		<Property name="obj_name" value="16"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_shouchi_2.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="17">
+		<Property name="obj_name" value="17"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_shouchi_1.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="18">
+		<Property name="obj_name" value="18"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_shitou_2.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="19">
+		<Property name="obj_name" value="19"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_shitou_1.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="20">
+		<Property name="obj_name" value="20"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_shideng.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="21">
+		<Property name="obj_name" value="21"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_liyvqi.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="23">
+		<Property name="obj_name" value="23"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing_zhuozi_da.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="24">
+		<Property name="obj_name" value="24"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing02.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="25">
+		<Property name="obj_name" value="25"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing2.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="26">
+		<Property name="obj_name" value="26"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing03.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="27">
+		<Property name="obj_name" value="27"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing4.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="28">
+		<Property name="obj_name" value="28"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing13.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="29">
+		<Property name="obj_name" value="29"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dixing14.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="30">
+		<Property name="obj_name" value="30"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="xiaomuwu.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="32">
+		<Property name="obj_name" value="32"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="cangtinyi.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="36">
+		<Property name="obj_name" value="36"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dapinmu.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="47">
+		<Property name="obj_name" value="47"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="dengta.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="48">
+		<Property name="obj_name" value="48"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="shu_1.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="49">
+		<Property name="obj_name" value="49"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="shu_2.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="50">
+		<Property name="obj_name" value="50"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="shu_3.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+	<GameObject type="1" name="59">
+		<Property name="obj_name" value="59"/>
+		<Property name="obj_position" value="90 45 80"/>
+		<Property name="obj_oritation" value="1 0 0 0"/>
+		<Property name="obj_scale" value="1 1 1"/>
+		<Property name="obj_mirror" value="NONE"/>
+		<Property name="obj_piror" value="1"/>
+		<Property name="obj_resource" value="gongmen.mesh"/>
+		<Property name="obj_reflectobj" value=""/>
+		<Property name="obj_reflectprobe" value=""/>
+		<Property name="sm_uvscale" value="0 0"/>
+		<Property name="sm_fog" value="true"/>
+		<Property name="sm_blendcolor" value="1 1 1 0"/>
+		<Property name="sm_specialimposter" value="false"/>
+	</GameObject>
+</GameObjectRoot>
+<CloudRoot/>
+<ZoomRoot>
+	<ZoomCount value="16">
+		<Zoom ObjectCount="50">
+			<Object Name="40"/>
+			<Object Name="38"/>
+			<Object Name="37"/>
+			<Object Name="36"/>
+			<Object Name="35"/>
+			<Object Name="33"/>
+			<Object Name="32"/>
+			<Object Name="31"/>
+			<Object Name="30"/>
+			<Object Name="29"/>
+			<Object Name="28"/>
+			<Object Name="27"/>
+			<Object Name="26"/>
+			<Object Name="25"/>
+			<Object Name="24"/>
+			<Object Name="23"/>
+			<Object Name="22"/>
+			<Object Name="21"/>
+			<Object Name="20"/>
+			<Object Name="19"/>
+			<Object Name="18"/>
+			<Object Name="17"/>
+			<Object Name="16"/>
+			<Object Name="15"/>
+			<Object Name="14"/>
+			<Object Name="13"/>
+			<Object Name="12"/>
+			<Object Name="10"/>
+			<Object Name="9"/>
+			<Object Name="8"/>
+			<Object Name="7"/>
+			<Object Name="6"/>
+			<Object Name="5"/>
+			<Object Name="4"/>
+			<Object Name="3"/>
+			<Object Name="2"/>
+			<Object Name="1"/>
+			<Object Name="59"/>
+			<Object Name="58"/>
+			<Object Name="57"/>
+			<Object Name="56"/>
+			<Object Name="55"/>
+			<Object Name="54"/>
+			<Object Name="53"/>
+			<Object Name="52"/>
+			<Object Name="51"/>
+			<Object Name="50"/>
+			<Object Name="49"/>
+			<Object Name="48"/>
+			<Object Name="47"/>
+		</Zoom>
+		<Zoom ObjectCount="5">
+			<Object Name="29"/>
+			<Object Name="28"/>
+			<Object Name="27"/>
+			<Object Name="2"/>
+			<Object Name="59"/>
+		</Zoom>
+		<Zoom ObjectCount="0"/>
+		<Zoom ObjectCount="0"/>
+		<Zoom ObjectCount="0"/>
+		<Zoom ObjectCount="0"/>
+		<Zoom ObjectCount="0"/>
+		<Zoom ObjectCount="0"/>
+		<Zoom ObjectCount="0"/>
+		<Zoom ObjectCount="0"/>
+		<Zoom ObjectCount="0"/>
+		<Zoom ObjectCount="0"/>
+		<Zoom ObjectCount="0"/>
+		<Zoom ObjectCount="0"/>
+		<Zoom ObjectCount="0"/>
+		<Zoom ObjectCount="0"/>
+	</ZoomCount>
+</ZoomRoot>
+<CameraRoot>
+	<NearClip value="0.1"/>
+	<FarClip value="100"/>
+	<Fov value="0.785398"/>
+</CameraRoot>
+<FogRoot>
+	<FogStart value="35"/>
+	<FogDistance value="80"/>
+	<FogHeightBegin value="10"/>
+	<FogGlobalDensityEnd value="1"/>
+	<FogHeightFalloff value="1"/>
+	<FogColor value="0.37 0.8 0.6"/>
+</FogRoot>
+<GrassRoot>
+	<HasGrass value="false"/>
+</GrassRoot>
+<WeatherRoot>
+	<WeatherEffectNode Resource="" UVScale="1 1" UVSpeed="0 0" Pitch="0" Roll="0"/>
+	<WeatherEffectNode Resource="" UVScale="1 1" UVSpeed="0 0" Pitch="0" Roll="0"/>
+	<WeatherEffectNode Resource="" UVScale="1 1" UVSpeed="0 0" Pitch="0" Roll="0"/>
+</WeatherRoot>
+<RememberRoot value="59.4011 118.297 136.798"/>
+<GroupRoot/>
+

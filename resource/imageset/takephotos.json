@@ -1,0 +1,50 @@
+{
+    "frames": {
+        "close_camera": {
+            "frame": {
+                "x": 1,
+                "y": 1,
+                "w": 70,
+                "h": 70
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 70,
+                "h": 70
+            },
+            "sourceSize": {
+                "w": 70,
+                "h": 70
+            }
+        },
+        "close_camera_photos": {
+            "frame": {
+                "x": 72,
+                "y": 1,
+                "w": 137,
+                "h": 137
+            },
+            "offset": {
+                "x": 0,
+                "y": 0,
+                "w": 137,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 137,
+                "h": 137
+            }
+        }
+    },
+    "meta": {
+        "image": "takephotos.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 210,
+            "h": 139
+        },
+        "scale": "1",
+        "type": "frame"
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "Dialog": {
+        "Window": {
+            "Type": "Layout",
+            "Name": "OpenApplicationJumpAnimation",
+            "Property": [
+                {
+                    "Name": "Area",
+                    "Value": "{{0,0},{0,0},{1,0},{1,0}}"
+                }
+            ],
+            "Window": [
+                {
+                    "Type": "StaticImage",
+                    "Name": "OpenApplicationJumpAnimation-Effect-Wnd",
+                    "Property": [
+                        {
+                            "Name": "Area",
+                            "Value": "{{0,50},{0,50},{0,100},{0,100}}"
+                        },
+                        {
+                            "Name": "ImageName",
+                            "Value": "set:g2042_pet_bag.json image:img_0_bg"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,4 @@
+{
+    "base": "myplugin/user_hand_item_skill_base",
+    "castAction": "eat"
+}

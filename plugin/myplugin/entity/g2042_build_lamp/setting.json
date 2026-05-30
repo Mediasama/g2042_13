@@ -1,0 +1,76 @@
+{
+  "actorName": "g2042_build_lamp.actor",
+  "base": "decorate_base",
+  "viewDistance": 100,
+  "blockCameraOnCollision": 0,
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Cylinder",
+        "radius": 0.5,
+        "height": 0.2,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "type": "Cylinder",
+        "radius": 0.1,
+        "height": 3,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "type": "Cylinder",
+        "radius": 0.3,
+        "height": 1.5,
+        "offset": {
+          "x": 0,
+          "y": 2.5,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+          "type": "Sphere",
+          "radius": 0.9,
+          "offset": { "x": 0, "y": 3.2, "z": 0 },
+          "rotation": { "x": 0, "y": 0, "z": 0 }
+      }
+    ]
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

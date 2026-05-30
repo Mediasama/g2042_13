@@ -1,0 +1,64 @@
+{
+  "actorName": "g2042_import_blue_livingroom_tv.actor",
+  "base": "fur_base",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "type": "Box",
+        "extent": {
+          "x": 3.3,
+          "y": 2.05,
+          "z": 0.2
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0.2
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      {
+        "type": "Box",
+        "extent": {
+          "x": 1,
+          "y": 0.5,
+          "z": 0.5
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.1
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ],
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

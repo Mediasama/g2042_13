@@ -1,0 +1,7 @@
+{
+  "antiGravity": 0.1,
+  "avoidBuff": [
+    "myplugin/public_pet_up_buff_2"
+  ],
+  "leaveMapRemove": true
+}

@@ -1,0 +1,883 @@
+{
+  "openGM": false,
+  "cameraFarClip":512,
+  "lowEndDeviceMemoryLimit": 2100,
+  "noShowRewaitPlayerTip": true,
+  "noShowWaitPlayerTip": true,
+  "asyncUICreation": true,
+  "disableStaticEntityTick": true,
+  "dragMoveAreaSize": 500,
+  "innerCircleSize": 100,
+  "playerCfg": "myplugin/player1",
+  "enableClientEntity": true,
+  "defaultMap": "map001",
+  "disableDrawSelectionBox": true,
+  "initPos": {
+    "x": 112,
+    "y": 40.1,
+    "z": 171
+  },
+  "?enablePhysicsSimulation": "是否使用物理模拟？关闭后只有碰撞检测，没有物理模拟",
+  "enablePhysicsSimulation": false,
+  "noLoadHp": true,
+  "noLoadVp": true,
+  "minPlayers": 1,
+  "maxPlayers": 999,
+  "needSave": true,
+  "savePlayerDataInterval": 1200,
+  "needReport": true,
+  "enableUIAnimation": true,
+  "canJoinMidway": true,
+  "useNewQuadConfig": true,
+  "waitPlayerTime": 0,
+  "waitStartTime": 0,
+  "waitGoTime": 0,
+  "playTime": -1,
+  "hideNewMainChat": true,
+  "personalShop": false,
+  "hideTeamStatusBar": true,
+  "hidehandItemName": true,
+  "isDragControl": true,
+  "hidePerSpec": true,
+  "hideItemBar": true,
+  "showPlayerList": false,
+  "isShowPlayerControlUi": true,
+  "disableBreakBlockProgress": true,
+  "defaultBlockRenderPass": 0,
+  "enableShowEditEntityPosRot": false,
+  "initActionId": 7,
+  "personalSettingUI": {
+    "volume": true,
+    "horizon": true,
+    "sensitive": true,
+    "guiSize": false,
+    "controlMode": false,
+    "jumpSneakState": false,
+    "imageQuality": true
+  },
+  "cameraCfg": {
+    "viewModeConfig": [
+      {
+        "enable": false,
+        "viewFovAngle": 55
+      },
+      {
+        "enable": false
+      },
+      {
+        "enable": false
+      },
+      {
+        "enable": true,
+        "distance": 3.5,
+        "minPitch": -60,
+        "maxPitch": 60,
+        "lockBodyRotation": false,
+        "horizontalFollow": false,
+        "viewFovAngle": 90
+      },
+      {
+        "enable": true,
+        "enableCollisionDetect": false,
+        "distance": 3.5,
+        "viewFovAngle": 90,
+        "lockBodyRotation": false,
+        "lockViewPos": true,
+        "lockSlideScreen": true
+      }
+    ],
+    "defaultPitch": 15,
+    "cameraMinDis": 3
+  },
+  "viewMode": 3,
+  "jumpIcon": "set:g2042_operation_button.json image:btn_0_jump_normal",
+  "jumpProgressIconIncrementSize": 0,
+  "dragNormalImage": "plugin/myplugin/image/control_bg_normal.png",
+  "dragPushImage": "plugin/myplugin/image/control_bg_push.png",
+  "innerCircleImg": "plugin/myplugin/image/btn_0_analogstick_normal.png",
+  "dragAreaSize": 200,
+  "dragAreaStartPoint": [
+    80,
+    -73
+  ],
+  "plugins": [
+    "platform_chat",
+    "red_dot",
+    "party",
+    "easter_eggs",
+    "limited_time_activity",
+    "subscribe_vip",
+    "subscription_privileges",
+    "new_video"
+  ],
+  "maxFps": 60,
+  "chatSetting": {
+    "chatTabList": [1,3,5,8],
+    "emojiTabList": [1,4],
+    "?privateChannel":"私聊分页，默认false",
+    "privateChannel":true,
+    "?chatBar": "独立聊天入口，默认关闭",
+    "chatBar": true,
+    "?chatLevel": "聊天界面层级，默认48，入口以此-1，喇叭商店以此-2",
+    "chatLevel": 50,
+    "guideUILevel": 49,
+    "?chtBarHeight": "聊天小窗文本单行聊天高度，不填默认30",
+    "chtBarHeight": 23,
+    "?miniContentspacing":"聊天小窗文本换行后行距，默认为0，可以填负数",
+    "miniContentspacing" :-5,
+    "?chatFont": "聊天字体，默认HT16",
+    "chatFont": "HT16",
+    "mainSelfFontColor": "FFFFFF",
+    "?miniFontColorUsePre":"聊天小窗文本颜色是否使用频道前缀颜色一致，如果一致下面填的颜色会失效",
+    "miniFontColorUsePre":true,
+    "?chatFontColor": "聊天小窗文字颜色（不填则为黑色）",
+    "chatFontColor": "ffffff",
+    "mainNickFontColor": "ffffff",
+    "?chatNiceNameColor": "聊天普通人名文字颜色（不填则为红色）",
+    "chatNiceNameColor": "ffffff",
+    "?chatSystemColor": "聊天系统颜色，默认黑色",
+    "chatSystemColor": "39f3ff",
+    "?chatVoiceColor": "聊天语音小天线颜色、语音时长颜色(默认2038的配色8e4e16)",
+    "chatVoiceColor": "39f3ff",
+    "?familyVal": "家族面板读取的valueDef键名，如不填则不会出现家族分页",
+    "?familyIcon": "使用valueDef同步回调时机修改，如业务重写请自行派发Lib.emitEvent(Event.EVENT_FAMILY_ICON_CHANGE, value)",
+    "tabBgImg": {
+      "normal": "set:chat_main.json image:bg_page_normal_s",
+      "select": "set:chat_main.json image:bg_page_n"
+    },
+    "alignment": {
+      "horizontalAlignment": 1,
+      "verticalAlignment": 2,
+      "offset": [0, 0, 0, -19],
+      "miniSize": [ 500, 90, 280 ],
+      "?barOffset": "聊天小窗bar位置，前面四个是小小窗的位置，最后一个是小窗展开时的Y坐标",
+      "barOffset": [0, -400, 0, -24, -24]
+    },
+    "isShowChannel": false,
+    "?maxChatsCnt": "单位：条，聊天队列最大数",
+    "maxChatsCnt": 200,
+    "?hideWaitTime": "单位：s，丢失焦点后的隐藏时间",
+    "hideWaitTime": 10,
+    "?voiceMaxTime": "单位：s，最长语音时间，默认59s",
+    "voiceMaxTime": 59,
+    "?voiceLastTime": "单位：s，语音倒计时开始时间，默认10s",
+    "voiceLastTime": 10,
+    "?maxMsgSize": "单位：条，文字聊天最大长度，中文算2，不填默认150字",
+    "maxMsgSize": 80,
+    "?duration": "发送语音/表情间隔事件",
+    "duration": 2.5,
+    "?emojiSendLimit": "表情发送限制,例:15秒前已发过3次表情后，进入30秒cd",
+    "emojiSendLimit": {
+      "limitTime": 10,
+      "limitTimes": 3,
+      "cdTime": 30
+    },
+    "?freeSoundPerDay": "每日免费语音次数",
+    "freeSoundPerDay": 15,
+    "infoButtons": [
+      {
+        "name": "ui.chat.visit",
+        "clickEvent": {
+          "isClient": false,
+          "name": "visitPlayer"
+        }
+      },
+      {
+        "name": "ui.chat.private",
+        "clickEvent": {
+          "isClient": true,
+          "name": "EVENT_OPEN_PRIVATE_CHAT"
+        }
+      },
+      {
+        "name": "gui_card",
+        "clickEvent": {
+          "isClient": true,
+          "name": "EVENT_OPEN_CARD"
+        }
+      }
+    ],
+    "?chatHeadColor": "玩家在此房间第一次发言时，玩家名字颜色，此后该玩家在本房间发言，其名字颜色均为该颜色（包括括号与冒号，[名字]:）",
+    "chatHeadColor": [
+      "FFA500",
+      "00FFFF",
+      "FFC0CB",
+      "FF5ED5",
+      "CD5C5C",
+      "FFFF00"
+    ],
+    "?chatTypeColor": "各频道聊天前缀颜色",
+    "chatTypeColor": [ "ffffff", "00ff00", "d39655", "ffffff", "39F3FF", "6bb54b", "6bb54b", "6bb54b" ],
+    "?tabIcon": "顺序为世界，阵营，私聊,当前,系统,队伍,职业,好友,平台私聊",
+    "?chatBubbleSetting": "聊天头顶气泡配置:停留时间（毫秒），每行字数，字体大小",
+    "chatBubbleSetting": {
+      "time": 10000,
+      "size": 40,
+      "font": "HT24",
+      "offsetY": 0.5
+    },
+    "?chatSelfNameColor": "自己名字颜色",
+    "chatSelfNameColor": "00EC00",
+    "isShowChatBtn": false,
+    "isShowFriendBtn": false,
+    "miniChatNameMaxLen": 24,
+    "isOpenChatHeadColor": true,
+    "tabIcon": [
+      {
+        "tabName": "ui.chat.chatMsgType1",
+        "nameSColor": "F0FF00",
+        "nameNColor": "17FFFF",
+        "normal": "",
+        "select": "set:chat.json image:chb_9_select",
+        "point": "set:chat.json image:img_9_reddot"
+      },
+      {
+        "tabName": "ui.chat.chatMsgType2",
+        "nameSColor": "F0FF00",
+        "nameNColor": "17FFFF",
+        "normal": "",
+        "select": "set:chat.json image:chb_9_select",
+        "point": "set:chat.json image:img_9_reddot"
+      },
+      {
+        "tabName": "ui.chat.chatMsgType3",
+        "nameSColor": "F0FF00",
+        "nameNColor": "17FFFF",
+        "normal": "",
+        "select": "set:chat.json image:chb_9_select",
+        "point": "set:chat.json image:img_9_reddot"
+      },
+      {
+        "tabName": "ui.chat.chatMsgType4",
+        "nameSColor": "F0FF00",
+        "nameNColor": "17FFFF",
+        "normal": "",
+        "select": "set:chat.json image:chb_9_select",
+        "point": "set:chat.json image:img_9_reddot"
+      },
+      {
+        "tabName": "ui.chat.chatMsgType5",
+        "nameSColor": "F0FF00",
+        "nameNColor": "17FFFF",
+        "normal": "",
+        "select": "set:chat.json image:chb_9_select",
+        "point": "set:chat.json image:img_9_reddot"
+      },
+      {
+        "tabName": "ui.chat.chatMsgType6",
+        "nameSColor": "F0FF00",
+        "nameNColor": "17FFFF",
+        "normal": "",
+        "select": "set:chat.json image:chb_9_select",
+        "point": "set:chat.json image:img_9_reddot"
+      },
+      {
+        "tabName": "ui.chat.chatMsgType7",
+        "nameSColor": "F0FF00",
+        "nameNColor": "17FFFF",
+        "normal": "",
+        "select": "set:chat.json image:chb_9_select",
+        "point": "set:chat.json image:img_9_reddot"
+      },
+      {
+        "tabName": "ui.chat.chatMsgType8",
+        "nameSColor": "F0FF00",
+        "nameNColor": "17FFFF",
+        "normal": "",
+        "select": "set:chat.json image:chb_9_select",
+        "point": "set:chat.json image:img_9_reddot"
+      }
+    ],
+    "isShowAutoPlayVoice": false,
+    "isShowLanguage": true
+  },
+  "partySetting": {
+    "maxPartyNameLength" : 13,
+    "maxPartyDescLength" : 80,
+    "partyInviteNumFactor" : 10,
+    "partyInfo": [
+      {
+        "time" : 15,
+        "price" : 1,
+        "partyMaxPlayer" : 16,
+        "canUseFree" : true,
+        "discount" : 100
+      },
+      {
+        "time" : 30,
+        "price" : 3,
+        "partyMaxPlayer" : 16,
+        "canUseFree" : false,
+        "discount" : 0
+      },
+      {
+        "time" : 60,
+        "price" : 5,
+        "partyMaxPlayer" : 16,
+        "canUseFree" : false,
+        "discount" : 40
+      }
+    ]
+  },
+  "dragAreaOffset": 0.4,
+  "skillJack": {
+    "AJackArea": [
+      [
+        0,
+        -50
+      ],
+      [
+        0,
+        -50
+      ],
+      [
+        0,
+        175
+      ],
+      [
+        0,
+        175
+      ]
+    ],
+    "hideBJack": true,
+    "scatteredSkills": [
+      {
+        "posKey": "itemSkill",
+        "area": [
+          [
+            -0.18,
+            0
+          ],
+          [
+            -0.21,
+            0
+          ],
+          [
+            0,
+            100
+          ],
+          [
+            0,
+            100
+          ]
+        ],
+        "vAlign": 2,
+        "hAlign": 2
+      },
+      {
+        "posKey": "itemJump",
+        "area": [
+          [
+            0,
+            -50
+          ],
+          [
+            0,
+            -50
+          ],
+          [
+            0,
+            175
+          ],
+          [
+            0,
+            175
+          ]
+        ],
+        "vAlign": 2,
+        "hAlign": 2
+      }
+    ]
+  },
+  "delayOpenMainWndTimeMap": {
+    "editContainer": 10,
+    "interactionContainer": 1
+  },
+  "openShop": true,
+  "boxCfg": [
+    {
+      "numLimit": 1,
+      "openLimit": 1
+    }
+  ],
+  "baseMainWndListNormal": [
+    "main",
+    "skills",
+    "actionControl",
+    "gameMain",
+    "interactionContainer"
+  ],
+  "baseCustomMainWndList": [],
+  "maxPetNum": 100,
+  "petHeadInfo": {
+    "scale": {
+      "width": 4,
+      "offset": {
+        "x": -0.16,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "showStatusSpan": 10,
+    "showStatusInterval ": 5
+  },
+  "customProp": {
+    "decorating": 0,
+    "areaStatus": 0,
+    "starCfgId": 0
+  },
+  "CustomTextColor": {
+    "BuiltinGameCD": {
+      "rate": [
+        0.6,
+        0.25,
+        0
+      ],
+      "rgba": [
+        [
+          255,
+          0,
+          0,
+          255
+        ],
+        [
+          255,
+          165,
+          0,
+          255
+        ],
+        [
+          0,
+          238,
+          118,
+          255
+        ]
+      ]
+    },
+    "BuiltinGame_Not_Enough_CD": {
+      "rate": [
+        0.9,
+        0.8,
+        0.4,
+        0.1
+      ],
+      "rgba": [
+        [
+          73,
+          131,
+          135,
+          255
+        ],
+        [
+          73,
+          131,
+          135,
+          255
+        ],
+        [
+          73,
+          131,
+          135,
+          255
+        ],
+        [
+          73,
+          131,
+          135,
+          255
+        ]
+      ]
+    },
+    "FruitFullRgba": [
+      61,
+      214,
+      38,
+      255
+    ],
+    "FruitNotFullRgba": [
+      101,
+      147,
+      171,
+      255
+    ]
+  },
+  "freeFurList": {
+    "myplugin/fur_space_livingroom_sofa1": 1,
+    "myplugin/fur_space_livingroom_sofa2": 1,
+    "myplugin/fur_space_kitchen_table": 1,
+    "myplugin/fur_space_kitchen_chair": 1,
+    "myplugin/fur_space_bedroom_singlebed": 1
+  },
+  "freeAuthList": [
+    "g2042_interior_wall_01.tga",
+    "g2042_interior_ground_01.tga",
+    "g2042_house_1_page1.png",
+    "g2042_house_2_page1.png",
+    "g2042_house_3_page1.png",
+    "g2042_house_5_page1.png",
+    "g2042_house_6_page1.png",
+    "g2042_house_1_page2.png",
+    "g2042_house_2_page2.png",
+    "g2042_house_3_page2.png",
+    "g2042_house_5_page2.png",
+    "g2042_house_6_page2.png",
+    "g2042_house_1_page3.png",
+    "g2042_house_2_page3.png",
+    "g2042_house_3_page3.png",
+    "g2042_house_5_page3.png",
+    "g2042_house_6_page3.png"
+  ],
+  "buildParams": {
+    "effectInitPos": {
+      "x": 10,
+      "y": 10,
+      "z": 10
+    },
+    "upDownSensitivity": 0.1,
+    "entityGroundDiffY": 0.1,
+    "initUpDownCheckDiffY": 0.15,
+    "rotateAngleBoundary": 10,
+    "rotateAngleMin": 0.15,
+    "pinchLengthBoundary": 100,
+    "pinchLengthRatio": 10,
+    "outCameraSmooth": 20,
+    "groundHeight": 0.35,
+    "ignoreTgaGoldLimit": 600
+  },
+  "uiBackgroundColor": {
+    "petBag": [
+      0.2235,
+      0.9529,
+      1,
+      1
+    ]
+  },
+  "inviteCdSecond": 60,
+  "addFriendCdSecond": 60,
+  "visitCdSecond": 60,
+  "?phoneBtnList": "手机按钮：shop, gift, pet, signIn, photo, announce, home, guide, synthetic, card",
+  "phoneBtnList": [
+    "signIn",
+    "photo",
+    "synthetic",
+    "guide",
+    "home",
+    "fragmentLottery",
+    "dailyTurntable",
+    "card"
+  ],
+  "mainSystemBtnList": [
+    "limitTimeCombined",
+    "LimitTimeSignal",
+    "limitTimeActivity",
+    "subscribeVip",
+    "friend",
+    "pet"
+  ],
+  "businessPos": {
+    "pitch": 20,
+    "map": "map001",
+    "pos": {
+      "x": -136.60,
+      "y": 42,
+      "z": 141.16
+    },
+    "cameraYaw": 529.34
+  },
+  "phoneActionTime": {
+    "get2Play": 10,
+    "play2Away": 13
+  },
+  "?hookGoldSetting": "挂机金币奖励，时间单位：秒",
+  "hookGoldSetting": {
+    "num": 20,
+    "vipAdd": 30,
+    "time": 120,
+    "max": 60
+  },
+  "defaultAvatar": "set:default_icon.json image:header_icon",
+  "goldCoinExchangeContent": [
+    {
+      "cube": 50,
+      "gold": 3000
+    },
+    {
+      "cube": 100,
+      "gold": 6000
+    },
+    {
+      "cube": 150,
+      "gold": 9000
+    },
+    {
+      "cube": 200,
+      "gold": 12000
+    },
+    {
+      "cube": 250,
+      "gold": 15000
+    },
+    {
+      "cube": 300,
+      "gold": 18000
+    },
+    {
+      "cube": 350,
+      "gold": 21000
+    },
+    {
+      "cube": 400,
+      "gold": 24000
+    },
+    {
+      "cube": 450,
+      "gold": 27000
+    },
+    {
+      "cube": 500,
+      "gold": 30000
+    }
+  ],
+  "pickStarConfig": {
+    "clientShowLimit": 4,
+    "list": [
+      {
+        "time": 0,
+        "class1": 2,
+        "class2": 2
+      },
+      {
+        "time": 1200,
+        "class1": 2,
+        "class2": 2
+      },
+      {
+        "time": 2400,
+        "class1": 2,
+        "class2": 2
+      },
+      {
+        "time": 4800,
+        "class1": 2,
+        "class2": 2
+      },
+      {
+        "time": 7200,
+        "class1": 2,
+        "class2": 2
+      }
+    ]
+  },
+  "petHatchUiSound": {
+    "sound": "/sound/g2042_hatch_pre.mp3",
+    "selfOnly": true,
+    "loop": true,
+    "volume": 1,
+    "path": "plugin/myplugin/sound/g2042_hatch_pre.mp3"
+  },
+  "petHatchingSound": {
+    "sound": "/sound/g2042_hatch.mp3",
+    "selfOnly": true,
+    "loop": false,
+    "volume": 1,
+    "path": "plugin/myplugin/sound/g2042_hatch.mp3"
+  },
+  "rewardDialogActor": {
+    "builtinGameTreasureActor": [
+      false,
+      "g2042_pizzabox.actor",
+      "g2042_fruitbox.actor"
+    ]
+  },
+  "petEvolveUiSound": {
+    "sound": "/sound/g2042_hatch_pre.mp3",
+    "selfOnly": true,
+    "loop": true,
+    "volume": 1,
+    "path": "plugin/myplugin/sound/g2042_hatch_pre.mp3"
+  },
+  "petEvolvingSound": {
+    "sound": "/sound/g2042_evolve.mp3",
+    "selfOnly": true,
+    "loop": false,
+    "volume": 1,
+    "path": "plugin/myplugin/sound/g2042_evolve.mp3"
+  },
+  "eggBuySound": {
+    "sound": "/sound/g2042_buy_egg.mp3",
+    "selfOnly": true,
+    "loop": false,
+    "volume": 1,
+    "path": "plugin/myplugin/sound/g2042_buy_egg.mp3"
+  },
+  "GetGoldSound": {
+    "sound": "/sound/g2042_coin.mp3",
+    "selfOnly": true,
+    "loop": false,
+    "volume": 0.5,
+    "path": "plugin/myplugin/sound/g2042_coin.mp3"
+  },
+  "GetPetSound": {
+    "sound": "/sound/g2042_pet_common.mp3",
+    "selfOnly": true,
+    "loop": false,
+    "volume": 0.8,
+    "path": "plugin/myplugin/sound/g2042_pet_common.mp3"
+  },
+  "GetTurntableSound": {
+    "sound": "/sound/g2042_turntable.mp3",
+    "selfOnly": true,
+    "loop": false,
+    "volume": 0.8,
+    "path": "plugin/myplugin/sound/g2042_turntable.mp3"
+  },
+  "closeLikeUi": {
+    "sound": "/sound/g2042_like_board_off.mp3",
+    "selfOnly": true,
+    "loop": false,
+    "volume": 1,
+    "path": "plugin/myplugin/sound/g2042_like_board_off.mp3"
+  },
+  "openLikeUi": {
+    "sound": "/sound/g2042_like_board_on.mp3",
+    "selfOnly": true,
+    "loop": false,
+    "volume": 1,
+    "path": "plugin/myplugin/sound/g2042_like_board_on.mp3"
+  },
+  "firstGuideStep": {
+    "starting": 21001,
+    "decoration": 21015,
+    "decorationEnd": 22003,
+    "pet": 23001,
+    "ending": 21010
+  },
+  "handItemLimit": 10,
+  "bulletScreenSetting": {
+    "maxMsgSize": 50,
+    "maxInputSize": 50,
+    "maxCommentCount": 3,
+    "speed": 3
+  },
+  "?dailyGoldCoinTurntableInfo": [
+    "初始速度",
+    "最快频率 minRate帧一闪",
+    "加速速率 每次减少accelerate帧",
+    "减速速率 每次增加slowDown帧",
+    "在差startSlowDown到终点 时开始减速",
+    "结束时 闪烁endTipCount次",
+    "固定有inherentQuantity次移动",
+    "variable 特殊变量 总移动个数 剩余个数*variable + inherentQuantity"
+  ],
+  "dailyGoldCoinTurntableInfo": {
+    "initialRate": 14,
+    "minRate": 2,
+    "accelerate": 4,
+    "slowDown": 2,
+    "startSlowDown": 7,
+    "endTipCount": 3,
+    "inherentQuantity": 14,
+    "variable": 2
+  },
+  "interaction": {
+    "calmDownTick": 20
+  },
+  "oldPlayerTips": {
+    "detail": "old_player_pet_change_detail",
+    "img": "set:g2042_newbie_guide.json image:img_0_comic014",
+    "title": "old_player_pet_change_title",
+    "countDown": 10
+  },
+  "tradingRequestInterval": 30,
+  "worldCommonTipTime": 10,
+  "blackboardMaxChatCount": 80,
+  "cardAutographMaxChatCount": 80,
+  "interactionDis": 3,
+  "basketball": {
+    "maxCount": 5,
+    "waitHitHoopDownSec": 0.5
+  },
+  "blackboardFont": "NF24",
+  "mapWaitBuffTime": {
+    "map_school": 80
+  },
+  "timeZoneDiff": 8,
+  "petSkillCD": 10,
+  "maxPhotoCount": 6,
+  "waitStopServerTime": 800,
+  "runSolveTouch": false,
+  "new_videoSetting": {
+    "HideUiWhiteList": [
+      "actionControl",
+      "videoMode",
+      "decorationEdit",
+      "builtinGame",
+      "decorationHouse",
+      "petEggBuyConfirm"
+    ],
+    "AlphaTo0UiList": [
+      "actionControl"
+    ]
+  },
+  "subscribe_vipSetting": {
+    "?privilegePetExpAddition": "宠物培育经验加成",
+    "privilegePetExpAddition": 0.3,
+    "?premiumVipFreeShopItemList": "高级vip免费商店商品(相同的商品数量和普V叠加),格式为{ shopId:201, count:1 }的json数组",
+    "premiumVipFreeShopItemList": [],
+    "?ordinaryVipFreeShopItemList": "普通vip免费商店商品,格式为{ shopId:201, count:1 }的json数组",
+    "ordinaryVipFreeShopItemList": [],
+    "?premiumVipDailyFreeLimitDrawCount": "高级vip每日现时抽奖免费次数(和普V叠加)",
+    "premiumVipDailyFreeLimitDrawCount": 2,
+    "?ordinaryVipDailyFreeLimitDrawCount": "普通vip每日现时抽奖免费次数",
+    "ordinaryVipDailyFreeLimitDrawCount": 1,
+    "?ordinaryVipFreeLimitCard": "普通vip是否赠送限时月卡",
+    "ordinaryVipFreeLimitCard": true,
+    "?ordinaryVipFreeLimitCardAutoPurchase": "普通vip赠送限时月卡是否无限续",
+    "ordinaryVipFreeLimitCardAutoPurchase": true,
+    "?subscribeRewardItem": "订阅奖励描述显示item",
+    "subscribeRewardItem": [
+        {
+            "?itemText": "描述多语言",
+            "itemText": "subscribe_reward_tips1",
+            "?itemParma": "多语言的参数队列，对应 subscribe_vipSetting 的某个key",
+            "itemParma": [
+            ]
+        }
+    ],
+    "?vipRewardItem": "订阅VIP特权描述显示item",
+    "vipRewardItem": [
+        [
+            {
+                "?itemText": "普V奖励描述多语言1",
+                "itemText": "common_vip_reward_tips1",
+                "?itemParma": "多语言的参数队列，对应 subscribe_vipSetting 的某个key",
+                "itemParma": [
+                ]
+            },
+            {
+              "?itemText": "普V奖励描述多语言1",
+              "itemText": "common_vip_reward_tips2",
+              "?itemParma": "多语言的参数队列，对应 subscribe_vipSetting 的某个key",
+              "itemParma": [
+              ]
+          }
+        ],
+        [
+           {
+            "?itemText": "高V包含普V奖励描述多语言1",
+            "itemText": "common_vip_reward_tips1",
+            "?itemParma": "多语言的参数队列，对应 subscribe_vipSetting 的某个key",
+            "itemParma": [
+            ]
+          },
+          {
+          "?itemText": "高V奖励描述多语言2",
+          "itemText": "premium_vip_reward_tips2",
+          "?itemParma": "多语言的参数队列，对应 subscribe_vipSetting 的某个key",
+          "itemParma": [
+          ]
+          }
+        ]
+    ]
+  }
+}

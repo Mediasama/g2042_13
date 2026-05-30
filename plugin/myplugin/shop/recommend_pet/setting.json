@@ -1,0 +1,8 @@
+{
+  "?triggerRate": "填1~100,100为必定触发",
+  "triggerRate": 1,
+  "recommendPetShopNames": [
+
+  ],
+  "type": "MoneyShop"
+}

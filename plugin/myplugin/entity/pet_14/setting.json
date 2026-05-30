@@ -1,0 +1,47 @@
+{
+    "base": "pet_base",
+    "name": "",
+    "carrierBuff": "myplugin/ride_pet_buff_15",
+    "ridePos": [
+        {
+            "yaw": 0,
+            "pos": {
+                "y": 0.5,
+                "z": 0,
+                "x": 0
+            },
+            "out": {
+                "y": 0,
+                "z": 0,
+                "x": 0
+            },
+            "ctrl": true,
+            "view": true,
+            "rideAction": {
+            },
+            "passengerAction": {
+                "base": "riding"
+            },
+            "attachPoint": "ride1"
+        }
+    ],
+    "attachPoints": [
+        {
+            "name": "ride1",
+            "bone": "Bip001_Spine1",
+            "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "position": {
+                "x": 0,
+                "y": -0.16,
+                "z": 0.35
+            },
+            "scale": 1,
+            "propagateScaling": false,
+            "matchActorOrientation": true
+        }
+    ]
+}

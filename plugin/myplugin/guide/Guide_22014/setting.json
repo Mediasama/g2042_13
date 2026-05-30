@@ -1,0 +1,22 @@
+{
+  "next_step": 22003,
+  "params": {
+    "startingFund": 1500,
+    "openUI": {
+      "uiData": [
+        {
+          "actorName": "g2042_gold.actor",
+          "count": 1500
+        }
+      ],
+      "uiName": "obtainRewardDialog"
+    }
+  },
+  "remark": "装修-给买家具的资金",
+  "step": 22014,
+  "step_activate_func": "obtainHouseFund",
+  "step_listen_key": "obtainRewardDialog",
+  "step_listen_type": "CloseUI",
+  "step_save_listen_key": "addCurrency_gold_1500",
+  "step_save_listen_type": "Special"
+}

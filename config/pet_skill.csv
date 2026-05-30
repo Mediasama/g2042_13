@@ -1,0 +1,15 @@
+n_id	s_notUnlockIcon	s_unlockIcon	s_skillName
+序号	技能未解锁图标	技能解锁后图标	技能路径
+1	set:g2042_pet_bag.json image:img_0_ride_dark	set:g2042_pet_bag.json image:img_0_ride_on	
+2	set:g2042_pet_bag.json image:img_0_flight_dark	set:g2042_pet_bag.json image:img_0_flight_on	
+3	set:g2042_pet_bag.json image:img_0_skill_dark	set:g2042_operation_button.json image:btn_0_skill	myplugin/pet_skill
+4	set:g2042_pet_bag.json image:img_0_skill_dark	set:g2042_operation_button.json image:btn_0_skill	myplugin/pet_skill_17
+5	set:g2042_pet_bag.json image:img_0_skill_dark	set:g2042_operation_button.json image:btn_0_skill	myplugin/pet_skill_36
+6	set:g2042_pet_bag.json image:img_0_skill_dark	set:g2042_operation_button.json image:btn_0_skill	myplugin/pet_skill_35
+7	set:g2042_pet_bag.json image:img_0_skill_dark	set:g2042_operation_button.json image:btn_0_skill	myplugin/pet_skill_21
+8	set:g2042_pet_bag.json image:img_0_skill_dark	set:g2042_operation_button.json image:btn_0_skill	myplugin/pet_skill_43
+9	set:g2042_pet_bag.json image:img_0_skill_dark	set:g2042_operation_button.json image:btn_0_skill	myplugin/pet_skill_47
+10	set:g2042_pet_bag.json image:img_0_skill_dark	set:g2042_operation_button.json image:btn_0_skill	myplugin/pet_skill_48
+11	set:g2042_pet_bag.json image:img_0_skill_dark	set:g2042_operation_button.json image:btn_0_skill	myplugin/pet_skill_49
+12	set:g2042_pet_bag.json image:img_0_skill_dark	set:g2042_operation_button.json image:btn_0_skill	myplugin/pet_skill_52
+13	set:g2042_pet_bag.json image:img_0_skill_dark	set:g2042_operation_button.json image:btn_0_skill	myplugin/pet_skill_54

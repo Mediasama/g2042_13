@@ -1,0 +1,30 @@
+{
+  "next_step": 23003,
+  "params": {
+    "openUI": {
+      "uiData": [
+        {
+          "detailText": "guide_lang_pet_1",
+          "name": "gui_lang_pilot"
+        },
+        {
+          "detailText": "guide_lang_pet_2",
+          "name": "gui_lang_pilot"
+        },
+        {
+          "detailText": "guide_lang_pet_3",
+          "name": "gui_lang_pilot"
+        }
+      ],
+      "uiName": "npcDialog"
+    }
+  },
+  "reconnect": {
+    "activate_func": "jump2PetGuidePos"
+  },
+  "remark": "宠物店-NPC对话1",
+  "save_step": 23002,
+  "step": 23002,
+  "step_listen_key": "npcDialog",
+  "step_listen_type": "CloseUI"
+}

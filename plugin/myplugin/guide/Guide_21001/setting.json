@@ -1,0 +1,126 @@
+{
+  "next_step": 21002,
+  "params": {
+    "openUI": {
+      "uiData": [
+        {
+          "leftImg": "set:g2042_newbie_guide.json image:img_0_comic01",
+          "leftWH": {
+            "h": [
+              0,
+              665
+            ],
+            "w": [
+              0,
+              517
+            ]
+          }
+        },
+        {
+          "leftImg": "set:g2042_newbie_guide.json image:img_0_comic01",
+          "leftWH": {
+            "h": [
+              0,
+              665
+            ],
+            "w": [
+              0,
+              517
+            ]
+          },
+          "rightImg": "set:g2042_newbie_guide.json image:img_0_comic02",
+          "rightWH": {
+            "h": [
+              0,
+              665
+            ],
+            "w": [
+              0,
+              810
+            ]
+          }
+        },
+        {
+          "leftImg": "set:g2042_newbie_guide.json image:img_0_comic03",
+          "leftWH": {
+            "h": [
+              0,
+              665
+            ],
+            "w": [
+              0,
+              767
+            ]
+          }
+        },
+        {
+          "leftImg": "set:g2042_newbie_guide.json image:img_0_comic03",
+          "leftWH": {
+            "h": [
+              0,
+              665
+            ],
+            "w": [
+              0,
+              767
+            ]
+          },
+          "rightImg": "set:g2042_newbie_guide.json image:img_0_comic04",
+          "rightWH": {
+            "h": [
+              0,
+              665
+            ],
+            "w": [
+              0,
+              573
+            ]
+          }
+        },
+        {
+          "leftImg": "set:g2042_newbie_guide.json image:img_0_comic05",
+          "leftWH": {
+            "h": [
+              0,
+              665
+            ],
+            "w": [
+              0,
+              666
+            ]
+          }
+        },
+        {
+          "leftImg": "set:g2042_newbie_guide.json image:img_0_comic05",
+          "leftWH": {
+            "h": [
+              0,
+              665
+            ],
+            "w": [
+              0,
+              666
+            ]
+          },
+          "rightImg": "set:g2042_newbie_guide.json image:img_0_comic06",
+          "rightWH": {
+            "h": [
+              0,
+              665
+            ],
+            "w": [
+              0,
+              649
+            ]
+          }
+        }
+      ],
+      "uiName": "illustration"
+    }
+  },
+  "remark": "开场-插画",
+  "save_step": 21001,
+  "step": 21001,
+  "step_listen_key": "illustration",
+  "step_listen_type": "CloseUI"
+}

@@ -1,0 +1,54 @@
+{
+  "actorName": "g2042_air.actor",
+  "base": "base_door",
+  "enterEntityParams": {
+    "functionName": "teleportMapPos",
+    "pitch": 15,
+    "map": "map_pet",
+    "pos": {
+      "x": 29.05,
+      "y": 14.1,
+      "z": 25.74
+    },
+    "yaw": 495.18
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  },
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Cylinder",
+        "radius": 3,
+        "height": 2,
+        "offset": {
+          "x": 0,
+          "y": 5.3,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  "passiveBuffs": [
+    {
+      "name": "myplugin/sound_public_pet_buff"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "skin": {
+    "custom_hand": "g2042_school_pizza_01"
+  },
+  "skill": "myplugin/food_ok_pizza_eat_test",
+  "legacyRemoveBuff": [
+    "myplugin/food_buff_changzai_1",
+    "myplugin/food_buff_changzai_2",
+    "myplugin/food_buff_changzai_3",
+    "myplugin/food_buff_changzai_4",
+    "myplugin/food_buff_changzai_5",
+    "myplugin/food_buff_changzai_6"
+  ],
+  "sound": {
+      "sound": "/sound/g2042_school_get_food.mp3",
+      "loop": false,
+      "volume": 0.5
+  },
+  "actionMap": {
+      "idle": "g2042_pizza_idle",
+      "sprint": "g2042_pizza_run",
+      "run": "g2042_pizza_walk",
+      "jump1": "g2042_pizza_jump1",
+      "jump2": "g2042_pizza_jump2",
+      "jump3": "g2042_pizza_jump3"
+  }
+}

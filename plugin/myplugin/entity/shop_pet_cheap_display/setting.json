@@ -1,0 +1,25 @@
+{
+    "actorName": "empty.actor",
+    "base": "decorate_base",
+    "name": "",
+    "skin": {
+        "body": "1"
+    },
+    "brightnessScale": 1.3,
+    "collision": false,
+    "sceneUI": {
+        "shopName": "myplugin/pet_egg_cheap_ice",
+        "key": "littleAtlas",
+        "width": 6.4,
+        "rotate": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "position": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "forPlayer": true,
+    "avoidBuff": [
+        "myplugin/roller_run_effect_buff"
+    ],
+    "skin": {
+        "g2042": "skate"
+    }
+}

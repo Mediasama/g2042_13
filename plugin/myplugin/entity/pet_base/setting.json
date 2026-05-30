@@ -1,0 +1,316 @@
+{
+  "actorName": "",
+  "aiAlwayRun": true,
+  "aiData": {
+    "runMovingDiffPos": {
+      "x": 0,
+      "z": 5
+    },
+    "walkMovingDiffPos": {
+      "x": 0,
+      "z": 1
+    }
+  },
+  "aiTickInterval": 1,
+  "autoMove": true,
+  "autoRotateColliderBox": true,
+  "bodyTurnMax": 360,
+  "bodyTurnMin": 0,
+  "bodyTurnSpeed": 180,
+  "brightnessScale": 1.3,
+  "canClick": true,
+  "canMove": true,
+  "checkBlockCollision": false,
+  "checkBlockTouchEvent": false,
+  "checkEnterEvent": false,
+  "checkEnterEventOnClient": false,
+  "checkEnterEventOnServer": false,
+  "checkEntityTouchEvent": false,
+  "checkTouchEvent": true,
+  "clickProps": [
+    {
+      "func": "showPetInteractionUI"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 0.7,
+          "y": 0.8,
+          "z": 1.2
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      }
+    ],
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "type": "Compound"
+  },
+  "collisionGroup": 1,
+  "collisionMask": 2,
+  "disableCheckTouch": true,
+  "disableShadow": true,
+  "driverJumpShiled": true,
+  "enableAI": true,
+  "enableRotateResetMotion": true,
+  "enableStateMachine": true,
+  "entityType": 4,
+  "followAmbientLight": false,
+  "followEntityDecelerateModulus": 0.3,
+  "followEntityDecelerateZoneRangeModulus": 1.5,
+  "followEntityDistanceWhenNotTarget": 1,
+  "followEntityEnableDecelerate": true,
+  "followEntityTransferDisSqr": 550,
+  "headTextHeight": -1,
+  "headTextScale": 0.7,
+  "headUIHeight": -1.5,
+  "idleTime": [
+    1,
+    1
+  ],
+  "interaction": {
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "radius": 2
+  },
+  "interactionHideUI": [
+    "petHeadInfo"
+  ],
+  "interactionUI": [
+    {
+      "aroundBtns": [
+        {
+          "customCheckCanShow": {
+            "conditions": [
+              {
+                "compareType": "==",
+                "key": "getPetClickInteractionValue",
+                "objType": "self",
+                "type": "func",
+                "value": true
+              },
+              {
+                "compareType": "<=",
+                "key": "decorating",
+                "objType": "other",
+                "type": "EntityProp",
+                "value": 0
+              },
+              {
+                "compareType": "~=",
+                "key": "isPetInteractWithFurniture",
+                "objType": "self",
+                "type": "func",
+                "value": true
+              }
+            ],
+            "funcName": "CheckShowPetTouchUI"
+          },
+          "event": "interact_with_pet_hug",
+          "image": "set:g2042_interactive_icon.json image:btn_0_pickup_normal",
+          "imageSize": {
+            "height": "70",
+            "width": "70"
+          },
+          "widgetFileName": "widget_button_image_center"
+        },
+        {
+          "customCheckCanShow": {
+            "conditions": [
+              {
+                "compareType": "==",
+                "key": "getPetClickInteractionValue",
+                "objType": "self",
+                "type": "func",
+                "value": true
+              },
+              {
+                "compareType": "~=",
+                "key": "isPetMaxLevel",
+                "objType": "self",
+                "type": "func",
+                "value": true
+              },
+              {
+                "compareType": "<=",
+                "key": "decorating",
+                "objType": "other",
+                "type": "EntityProp",
+                "value": 0
+              },
+              {
+                "compareType": "~=",
+                "key": "isPetInteractWithFurniture",
+                "objType": "self",
+                "type": "func",
+                "value": true
+              }
+            ],
+            "funcName": "CheckShowPetTouchUI"
+          },
+          "event": "interact_with_pet_touch",
+          "imageFunc": "getStatusInteractionIcon",
+          "image": "set:g2042_interactive_icon.json image:btn_0_touchhead_normal",
+          "imageSize": {
+            "height": "70",
+            "width": "70"
+          },
+          "releaseDesignateStatus": "bored",
+          "widgetFileName": "widget_button_image_center"
+        }
+      ],
+      "aroundParams": {
+        "endAngle": 90,
+        "radius": 40,
+        "startAngle": -90
+      },
+      "cfgKey": "interactionUI",
+      "followParams": {
+        "followScenePos": false,
+        "offset": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        }
+      }
+    },
+    {
+      "centerBtns": [
+        {
+          "customCheckCanShow": {
+            "conditions": [
+              {
+                "compareType": "==",
+                "key": "isPetInteractWithFurniture",
+                "objType": "self",
+                "type": "func",
+                "value": true
+              },
+              {
+                "compareType": "<=",
+                "key": "decorating",
+                "objType": "other",
+                "type": "EntityProp",
+                "value": 0
+              }
+            ],
+            "funcName": "CheckShowPetInterruptUI"
+          },
+          "event": "interact_with_pet_close",
+          "image": "set:g2042_interactive_icon.json image:btn_0_close",
+          "imageSize": {
+            "height": "80",
+            "width": "80"
+          },
+          "shieldsInteractionHideUI": true,
+          "widgetFileName": "widget_button_image_center"
+        }
+      ],
+      "cfgKey": "interactionUI",
+      "followParams": {
+        "followScenePos": false,
+        "offset": {
+          "x": -0.5,
+          "y": 1,
+          "z": 0.5
+        }
+      }
+    },
+    {
+      "centerBtns": [
+        {
+          "customCheckCanShow": {
+            "conditions": [
+              {
+                "compareType": "==",
+                "key": "isPetCanBeUpgraded",
+                "objType": "self",
+                "type": "func",
+                "value": true
+              },
+              {
+                "compareType": "<=",
+                "key": "decorating",
+                "objType": "other",
+                "type": "EntityProp",
+                "value": 0
+              }
+            ],
+            "funcName": "CheckShowPetInterruptUI"
+          },
+          "event": "complete_the_pet_evolve",
+          "image": "set:g2042_interactive_icon.json image:btn_0_evolution",
+          "imageSize": {
+            "height": "100",
+            "width": "100"
+          },
+          "widgetFileName": "widget_button_image_center"
+        }
+      ],
+      "cfgKey": "interactionUI",
+      "followParams": {
+        "followScenePos": false,
+        "offset": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        }
+      }
+    }
+  ],
+  "jumpSpeed": 0.7,
+  "moveSpeed": 1.5,
+  "moveToFrequency": 1,
+  "name": "",
+  "nameBorder": true,
+  "posSyncDelay": 1,
+  "ridePos": [
+    {
+      "attachPoint": "idle",
+      "ctrl": true,
+      "out": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "riding"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "view": true,
+      "yaw": 0
+    }
+  ],
+  "rotateResetMotionAngle": 20,
+  "stepHeight": 1.1,
+  "touchPetAction": "stroke",
+  "skin":{
+      "body": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "bgmSound": "bgm_home.mp3",
+  "bgmVolume": 0.2,
+  "avoidBuff": ["myplugin/bgm_home_buff"],
+  "removeBuff": [
+    "myplugin/bgm_buff",
+    "myplugin/bgm_public_buff"
+  ]
+}

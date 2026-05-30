@@ -1,0 +1,124 @@
+{
+  "actorName": "g2042_import_blue_livingroom_chair.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "attachPoints": [
+    {
+      "bone": "bip01",
+      "name": "s_toilet",
+      "position": {
+        "x": 0,
+        "y": 1,
+        "z": 0.3
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "bone": "bip01",
+      "name": "s_toilet1",
+      "position": {
+        "x": 0,
+        "y": 1,
+        "z": -0.3
+      },
+      "rotation": {
+        "x": 0,
+        "y": 180,
+        "z": 0
+      }
+    }
+  ],
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "height": 0.9,
+        "offset": {
+          "x": 0.4,
+          "y": 0,
+          "z": 0
+        },
+        "radius": 0.7,
+        "type": "Cylinder"
+      },
+      {
+        "height": 0.9,
+        "offset": {
+          "x": -0.4,
+          "y": 0,
+          "z": 0
+        },
+        "radius": 0.7,
+        "type": "Cylinder"
+      },
+      {
+        "type": "Box",
+        "extent": { "x": 1.1, "y": 0.9, "z": 1.4 },
+        "offset": { "x": 0, "y": 0, "z": 0 },
+        "rotation": { "x": 0, "y": 0, "z": 0 }
+    }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "ridePos": [
+    {
+      "attachPoint": "s_toilet1",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0
+      },
+      "rideAction": {
+        "base": "sit2"
+      },
+      "view": false,
+      "yaw": 0
+    },
+    {
+      "attachPoint": "s_toilet",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": -1.3,
+        "y": 0.5,
+        "z": 0
+      },
+      "rideAction": {
+        "base": "sit2"
+      },
+      "view": false,
+      "yaw": 0
+    }
+  ],
+  "skin": {
+    "body": 1
+  }
+}

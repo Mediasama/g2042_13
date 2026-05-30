@@ -1,0 +1,20 @@
+{
+    "sync": "all",
+    "avoidBuff": [
+        "myplugin/guide_arrow_effect",
+        "myplugin/guide_arrow_effect_2"
+    ],
+    "effect": {
+        "effect": "g2042_guide_arrow.effect",
+        "once": true,
+        "pos": {
+            "x": 0,
+            "y":2,
+            "z": 0
+        },
+        
+        "yaw": 0
+    },
+    "scale": {"x":2,"y":2,"z":2},
+    "deadRemove": true
+}

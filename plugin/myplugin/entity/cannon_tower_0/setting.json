@@ -1,0 +1,60 @@
+{
+    "actorName": "mob_Chomper_fire.actor",
+    "name": "",
+    "boundingVolume": {
+        "params": [
+            {
+                "params": [
+                    -0.3,
+                    0,
+                    -0.1,
+                    0.3,
+                    0.7,
+                    0.1
+                ],
+                "type": "VerticalBox"
+            }
+        ],
+        "type": "Composite"
+    },
+    "triggerSkill": "myplugin/cannon_tower_0",
+    "canClick": true,
+    "checkBlockTouchEvent": false,
+    "checkEntityTouchEvent": false,
+    "checkTouchEvent": false,
+    "collision": true,
+    "disableCheckTouch": true,
+    "disableShadow": true,
+    "entityType": 5,
+    "interaction": {
+        "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "radius": 2.5
+    },
+    "interactionUI": {
+        "centerBtns": [
+            {
+                "event": "interaction_with_trigger_event",
+                "image": "plugin/myplugin/image/hand_click.png",
+                "imageSize": {
+                    "height": "60",
+                    "width": "60"
+                },
+                "text": "",
+                "widgetFileName": "widget_button_image_center"
+            }
+        ],
+        "cfgKey": "interactionUI",
+        "followParams": {
+            "followScenePos": false,
+            "offset": {
+                "x": -0.8,
+                "y": 0.9,
+                "z": 0
+            }
+        }
+    }
+}

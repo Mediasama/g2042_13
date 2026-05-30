@@ -1,0 +1,7 @@
+{
+  "actionMap": {
+    "idle": "jump"
+  },
+  "moveSpeed": -99,
+  "collision": false
+}

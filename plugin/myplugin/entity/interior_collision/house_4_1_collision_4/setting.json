@@ -1,0 +1,1 @@
+{"actorName": "empty.actor","collision": true,"base": "base_house_collsion_wall","raw_y": 180,"collider": {"type": "Compound","offset": {"x": -8.6,"y": 0,"z": -27.3},"rotation": {"x": 0,"y": 180,"z": 0},"child": [{"type": "Box","extent": { "x": 12, "y": 6, "z": 0.3 },"offset": { "x": -8.6, "y": 0, "z": -12.15 },"rotation": { "x": 0, "y": 180, "z": 0 }}]}}

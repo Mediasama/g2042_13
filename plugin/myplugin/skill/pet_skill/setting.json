@@ -1,0 +1,36 @@
+{
+    "type": "Missile",
+    "castAction": "skill",
+    "castActionTime": -1,
+    "isResetBaseAction": true,
+    "cdTime": 20,
+    "enableCdMask": true,
+    "onceTime": true,
+    "missileCfg": "myplugin/pet_skill_30_missile",
+    "missileCount": 1,
+    "castSound": {
+      "loop": false,
+      "selfOnly": false,
+      "sound": "/sound/g2042_pet_common.mp3",
+      "volume": 1
+    },
+    "startPos": [
+        {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        }
+    ],
+    "startWait": [
+        20
+    ],
+    "target": "self",
+    "targetType": "Self",
+    "strategy": {
+        "jump": 3.1,
+        "move": 3.1,
+        "hook": 3.1,
+        "fly": 3.1,
+        "atk": 3.1
+      }
+}

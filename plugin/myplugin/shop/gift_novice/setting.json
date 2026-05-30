@@ -1,0 +1,67 @@
+{
+  "limit": {
+    "num": 1
+  },
+  "price": {
+    "gDiamonds": 150
+  },
+  "shopDisplay": {
+    "dec": "礼包内容描述",
+    "name": "金币大礼包",
+    "icon": "set:g2042_shop.json image:img_0_incubators_1",
+    "originalPrice": 200,
+    "quality": "green"
+  },
+  "reportType": "shopNormal",
+  "rewardParams": {
+    "reason": "buy_hero_1001",
+    "reward": [
+      {
+        "name": "house_auth_1",
+        "type": "Privilege",
+        "rewardIcon": "set:id5_item.json image:img_0_currency_coins",
+        "count": -1
+      },
+      {
+        "name": "ground_01.tga",
+        "type": "Privilege",
+        "rewardIcon": "set:g2042_decoretion.json image:btn_0_recover",
+        "count": -1
+      },
+      {
+        "name": "gold",
+        "type": "Privilege",
+        "rewardIcon": "set:g2042_decoretion.json image:btn_0_recover",
+        "count": -1
+      },
+      {
+        "subKey": "myplugin/fur_chair",
+        "event": "ADD_NEW_FUR",
+        "type": "Event",
+        "rewardIcon": "set:g2042_prehatching.json image:img_0_bg"
+      },
+      {
+        "name": "pet_hatch_002",
+        "type": "Privilege",
+        "rewardIcon": "set:id5_item.json image:img_0_currency_coins",
+        "count": -1
+      },
+      {
+        "bg": "set:id5_common.json image:img_0_currency_coins",
+        "count": 2000,
+        "name": "gold",
+        "type": "Coin"
+      },
+      {
+        "bg": "set:id5_common.json image:img_0_currency_coins",
+        "count": 1000,
+        "name": "gold",
+        "type": "Coin"
+      }
+    ]
+  },
+  "uiParams": {
+    "confirmUIName": "buyConfirm"
+  },
+  "type": "MoneyShop"
+}

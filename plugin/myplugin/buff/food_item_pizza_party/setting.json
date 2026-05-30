@@ -1,0 +1,34 @@
+{
+    "base": "food_item_pizza_test",
+    "sound": {
+        "sound": "/sound/g2042_eat.mp3",
+        "loop": false,
+        "volume": 1
+    },
+    "effect": {
+      "effect": "g2042_box_star.effect",
+      "pos": {
+        "x": 0,
+        "y": 0.5,
+        "z": 0
+      },
+      "yaw": 0
+    },
+    "skin": {
+      "g2042_pizza": "party"
+    },
+    "scale": {
+        "x": 1.5,
+        "y": 1.5,
+        "z": 1.5
+    },
+    "interactionUiOffset": {
+        "x": 0,
+        "y": 0.7,
+        "z": 0
+    },
+    "eyeHeight": 0.2,
+    "textHeight": 0.9,
+    "jumpSpeed": 1,
+    "moveFactor": 0.3
+}

@@ -1,0 +1,172 @@
+{
+  "actorName": "g2042_import_blue_bathroom_bathtub.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "attachPoints": [
+    {
+      "bone": "bip01",
+      "name": "bip01",
+      "position": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -90,
+        "z": 0
+      }
+    },
+    {
+      "bone": "bip01",
+      "name": "bip02",
+      "position": {
+        "x": -1.3,
+        "y": 0.5,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      }
+    }
+  ],
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "ridePos": [
+    {
+      "attachPoint": "bip01",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "g2042_bath_2"
+      },
+      "pos": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0
+      },
+      "rideAction": {
+        "base": "bath"
+      },
+      "view": false,
+      "yaw": 0
+    },
+    {
+      "attachPoint": "bip02",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "g2042_bath_2"
+      },
+      "pos": {
+        "x": -1.3,
+        "y": 0.5,
+        "z": 0
+      },
+      "rideAction": {
+        "base": "bath"
+      },
+      "view": false,
+      "yaw": 0
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 0.3,
+          "y": 1.5,
+          "z": 2
+        },
+        "offset": {
+          "x": -2,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 0.3,
+          "y": 1.5,
+          "z": 2
+        },
+        "offset": {
+          "x": 1.35,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 3.7,
+          "y": 1.5,
+          "z": 0.3
+        },
+        "offset": {
+          "x": -0.3,
+          "y": 0,
+          "z": -0.9
+        },
+        "rotation": { "x": 0, "y": -2, "z": 0 },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 3.7,
+          "y": 1.5,
+          "z": 0.3
+        },
+        "offset": {
+          "x": -0.3,
+          "y": 0,
+          "z": 0.85
+        },
+        "rotation": { "x": 0, "y": 2, "z": 0 },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 3.6,
+          "y": 0.5,
+          "z": 2
+        },
+        "offset": {
+          "x": -0.2,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+          "type": "Cylinder",
+          "radius": 0.5,
+          "height": 3,
+          "offset": { "x": 1.8, "y": 0, "z": 0.7 },
+          "rotation": { "x": 0, "y": 0, "z": 0 }
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

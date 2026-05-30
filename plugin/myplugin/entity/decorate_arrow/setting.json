@@ -1,0 +1,7 @@
+{
+    "base": "decorate_base",
+    "actorName": "g2042_arrow.actor",
+    "collision": false,
+    "isStatic": 0,
+    "canClick": true
+}

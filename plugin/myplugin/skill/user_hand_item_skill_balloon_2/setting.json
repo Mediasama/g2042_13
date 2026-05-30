@@ -1,0 +1,10 @@
+{
+    "base": "myplugin/user_hand_item_skill_base",
+    "buffCfg": "myplugin/hand_item_balloon",
+    "target": "self",
+    "buffTime": 20,
+    "castAction": "idle",
+    "castActionTime": 20,
+    "icon": "set:g2042_operation_button.json image:btn_0_balloon_special",
+    "pushImage" : "set:g2042_operation_button.json image:btn_0_balloon_special"
+}

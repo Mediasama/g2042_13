@@ -1,0 +1,12 @@
+n_id	s_houseCfg	n_editCenterDis	n_editCenterYaw	n_houseCenterDis	n_houseCenterYaw	n_houseYaw	n_decorationMinX	n_decorationMaxX	n_decorationMinZ	n_decorationMaxZ	n_praiseCenterDis	n_praiseCenterYaw	n_praiseYaw	n_petCenterDis	n_petCenterYaw	n_petYaw	s_upgradeCfg	n_upgradeCenterDis	n_upgradeCenterYaw	n_upgradeYaw	n_boxCenterDis	n_boxCenterYaw	n_boxYaw	s_doorCfg	n_doorCenterDis	n_doorCenterYaw	n_doorYaw	n_doorDiffY	s_in_default_fur	n_cameraPosX	n_cameraPosY	n_cameraPosZ	n_cameraPitch	n_cameraDis
+序号	房子模型	编辑站位半径	编辑站位坐标旋转	房子模型相对半径	房子模型坐标旋转	房子旋转角	装饰模型相对最小x	装饰模型相对最大x	装饰模型相对最小z	装饰模型相对最大z	点赞模型半径	点赞模型坐标旋转	点赞旋转角	宠物模型半径	宠物模型坐标旋转	宠物旋转角	装修entity	装修模型半径	装修模型坐标旋转	装修模型旋转角	宝箱模型半径	宝箱模型坐标旋转	宝箱旋转角	入户门entity	入户门半径	入户门坐标旋转	入户门的旋转	入户门高度	室内默认家具(逗号分隔),对应default_furniture.csv/f_id	编辑偏移x	编辑偏移y	编辑偏移z	编辑pitch	摄像机距离
+0	myplugin/house_0	12	0	0	0	0	1	5	-5	-1	8	45	0	9	325	0	myplugin/manor_decoration	7	330	45	7	330	0	myplugin/door_outside_0	0	0	0	0		-3	10	5	45	8
+1	myplugin/house_1	12	0	0	0	0	1	5	-5	-1	8	45	0	9	325	0	myplugin/manor_decoration	7	330	45	7	330	0	myplugin/door_outside_1	4	0	0	0		-3	10	5	45	8
+2	myplugin/house_2	10	0	0	0	0	1	5	-5	-1	9	45	0	11	330	0	myplugin/manor_decoration	9	325	45	7	330	0	myplugin/door_outside_2	4.5	-30	0	0		-3	10	5	45	8
+3	myplugin/house_3	10	0	0	0	0	1	5	-5	-1	8	30	0	9	325	0	myplugin/manor_decoration	7	330	45	7	330	0	myplugin/door_outside_3	3.5	-21	0	0		-3	10	5	45	8
+4	myplugin/house_4	12	0	0	0	0	1	5	-5	-1	9	45	0	9	325	0	myplugin/manor_decoration	7	330	45	7	330	0	myplugin/door_outside_1	4	0	0	0		-3	10	5	45	8
+5	myplugin/house_5	12	0	0	0	0	1	5	-5	-1	10	40	0	10	335	0	myplugin/manor_decoration	8.5	330	45	7	330	0	myplugin/door_outside_4	1	0	0	0		-3	10	5	45	8
+6	myplugin/house_6	10	0	0	0	0	1	5	-5	-1	9	45	0	11	330	0	myplugin/manor_decoration	9	325	45	7	330	0	myplugin/door_outside_6	2.5	0	0	0		-3	10	5	45	8
+7	myplugin/house_7	10	0	0	0	0	1	5	-5	-1	8	45	0	9	325	0	myplugin/manor_decoration	7	330	45	7	330	0	myplugin/door_outside_7	2	0	0	0		-3	10	5	45	8
+8	myplugin/house_8	10	0	0	0	0	1	5	-5	-1	9	45	0	11	330	0	myplugin/manor_decoration	9	325	45	7	330	0	myplugin/door_outside_8	1.5	-50	0	0		-3	10	5	45	8
+101	myplugin/house_101	12	0	0	0	0	1	5	-5	-1	8	45	0	9	325	0	myplugin/manor_decoration	7	330	45	7	330	0	myplugin/door_outside_1	4	0	0	0		-3	10	5	45	8

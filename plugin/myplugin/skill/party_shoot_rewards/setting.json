@@ -1,0 +1,14 @@
+{
+    "type": "Missile",
+    "missileCfg": "myplugin/shot_reward",
+    "missileCount": 16,
+    "startPos": {
+        "x": 0,
+        "y": 4.5,
+        "z": -3.5
+    },
+    "startWait": [ 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120, 130, 140, 150, 160],
+    "startPitch": 0,
+    "startYaw": [ 90, 180, 270, 360, 22.5, 45, 67.5, 112.5, 135, 157.5, 202.5, 225, 247.5, 292.5, 315, 337.5],
+    "targetType": "Self"
+}

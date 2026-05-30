@@ -1,0 +1,7 @@
+{
+    "base" : "action_base_skill",
+    "buffName" : "myplugin/action_empty_buff",
+    "rideIndex" : 1,
+    "castActionTime": 0,
+    "callBackSelfDefineSkill": "castSelfDefineSkillAction"
+}

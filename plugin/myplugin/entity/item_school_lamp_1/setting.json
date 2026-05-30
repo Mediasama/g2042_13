@@ -1,0 +1,33 @@
+{
+  "base": "decorate_base",
+  "actorName": "g2042_school_lamp_1.actor",
+    "clickProps": [
+        {
+            "func": "decorationEdit"
+        }
+    ],
+  "collision": false,
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Box",
+        "extent": {
+          "x": 1,
+          "y": 0.5,
+          "z": 1
+        }
+      }
+    ]
+  }
+}

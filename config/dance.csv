@@ -1,0 +1,20 @@
+n_id	n_type	s_normalIcon	s_selectIcon	s_skillName
+序号	动作类型 1循环 2单次	正常图标	使用时图标	对应技能
+1	1	set:g2042_action.json image:g2042_look	set:g2042_action.json image:g2042_look_on	myplugin/dance_1
+2	1	set:g2042_action.json image:g2042_clap	set:g2042_action.json image:g2042_clap_on	myplugin/dance_2
+3	1	set:g2042_action.json image:g2042_bboy	set:g2042_action.json image:g2042_bboy_on	myplugin/dance_3
+4	1	set:g2042_action.json image:g2042_swing	set:g2042_action.json image:g2042_swing_on	myplugin/dance_4
+5	1	set:g2042_action.json image:g2042_thomas	set:g2042_action.json image:g2042_thomas_on	myplugin/dance_5
+6	1	set:g2042_action.json image:g2042_sway	set:g2042_action.json image:g2042_sway_on	myplugin/dance_6
+7	2	set:g2042_action.json image:g2042_wave	set:g2042_action.json image:g2042_wave_on	myplugin/dance_7
+8	2	set:g2042_action.json image:g2042_money	set:g2042_action.json image:g2042_money_on	myplugin/dance_8
+9	2	set:g2042_action.json image:g2042_heart_left	set:g2042_action.json image:g2042_heart_left_on	myplugin/dance_9
+10	2	set:g2042_action.json image:g2042_heart_right	set:g2042_action.json image:g2042_heart_right_on	myplugin/dance_10
+11	2	set:g2042_action.json image:g2042_hakata	set:g2042_action.json image:g2042_hakata_on	myplugin/dance_11
+12	2	set:g2042_action.json image:g2042_kick	set:g2042_action.json image:g2042_kick_on	myplugin/dance_12
+13	3	set:g2042_action.json image:g2042_dance_face_01	set:g2042_action.json image:g2042_dance_face_01_on	myplugin/dance_face_1
+14	3	set:g2042_action.json image:g2042_dance_face_02	set:g2042_action.json image:g2042_dance_face_02_on	myplugin/dance_face_2
+15	3	set:g2042_action.json image:g2042_dance_face_04	set:g2042_action.json image:g2042_dance_face_04_on	myplugin/dance_face_3
+16	3	set:g2042_action.json image:g2042_dance_face_03	set:g2042_action.json image:g2042_dance_face_03_on	myplugin/dance_face_4
+17	3	set:g2042_action.json image:g2042_dance_face_06	set:g2042_action.json image:g2042_dance_face_06_on	myplugin/dance_face_5
+18	3	set:g2042_action.json image:g2042_dance_face_05	set:g2042_action.json image:g2042_dance_face_05_on	myplugin/dance_face_6

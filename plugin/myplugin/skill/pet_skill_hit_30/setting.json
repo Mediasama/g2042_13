@@ -1,0 +1,6 @@
+{
+    "type":"Buff",
+    "buffCfg": "myplugin/pet_skill_hit_30_buff",
+    "target": "self",
+    "buffTime": 40
+}

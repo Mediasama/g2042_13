@@ -1,0 +1,19 @@
+{
+    "actorName": "g2042_house_0.actor",
+    "base": "base_house",
+    "headTextHeight": 6,
+    "headTextScale": 5,
+	  "editBuff": "myplugin/house_4_decorating_buff",
+	  "headEffect": {
+    "effect": "@g2042_ui_biaodian.effect",
+    "once": false,
+    "pos": {"x":0,"y":11,"z":0},
+    "scale": {"x":4,"y":4,"z":4},
+    "yaw": 0
+  },
+    "name": "",
+    "skin": {
+        "body": "1"
+    },
+  "innerHouseMapName": "map_house_1"
+}

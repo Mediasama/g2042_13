@@ -1,0 +1,67 @@
+{
+  "uiActorLight": {
+    "subLightColor": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "mainLightColor": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "brightness": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "ambientLightColor": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    }
+  },
+  "entity": [
+    {
+      "cfg": "myplugin/door_to_food_map001",
+      "pitch": 0,
+      "pos": {
+        "x": 25,
+        "y": 11,
+        "z": 6
+      },
+      "ry": 0
+    }
+  ],
+  "skyBox": [
+    {
+      "transition": 0,
+      "time": 0,
+      "texture": [
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png",
+        "myplugin/sky/interior.png"
+      ]
+    }
+  ],
+  "region": {
+    "bgm_area": {
+      "regionCfg": "myplugin/bgm_region_public",
+      "box": {
+        "min": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "max": {
+          "x": 511,
+          "y": 511,
+          "z": 511
+        }
+      }
+    }
+  }
+}

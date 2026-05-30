@@ -1,0 +1,17 @@
+{
+  "next_step": 22014,
+  "params": {
+    "openUI": {
+      "uiData": {
+        "detail": "guide_picture_text_3",
+        "img": "set:g2042_newbie_guide.json image:img_0_comic09",
+        "title": "guide_picture_title_3"
+      },
+      "uiName": "graphic"
+    }
+  },
+  "remark": "装修-告知摆放家具图文",
+  "step": 22013,
+  "step_listen_key": "graphic",
+  "step_listen_type": "CloseUI"
+}

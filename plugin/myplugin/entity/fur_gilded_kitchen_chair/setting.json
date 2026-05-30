@@ -1,0 +1,75 @@
+{
+  "actorName": "g2042_gilded_kitchen_chair.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "attachPoints": [
+    {
+      "bone": "s_chair",
+      "name": "s_toilet",
+      "position": {
+        "x": -0.4,
+        "y": 0.8,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      }
+    }
+  ],
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "height": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0.05
+        },
+        "radius": 0.7,
+        "type": "Cylinder"
+      },
+      {
+        "type": "Box",
+        "extent": { "x": 0.9, "y": 1.6, "z": 0.1 },
+        "offset": { "x": 0, "y": 0.8, "z": -0.65 },
+        "rotation": { "x": 0, "y": 0, "z": 0 }
+    }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "ridePos": [
+    {
+      "attachPoint": "s_toilet",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "view": true,
+      "yaw": 0
+    }
+  ],
+  "skin": {
+    "body": 1
+  }
+}

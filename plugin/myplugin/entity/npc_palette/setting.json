@@ -1,0 +1,61 @@
+{
+    "base": "fur_base_outline",
+    "viewDistance": 100,
+    "actorName": "g2042_school_paintingboard.actor",
+    "clickProps": [
+        {
+          "func": "decorationEdit"
+        },
+        {
+          "func": "clickPublicFurniture"
+        }
+      ],
+      "collider": {
+        "type": "Compound",
+        "offset": { "x": 0, "y": 0, "z": 0 },
+        "rotation": { "x": 0, "y": 0, "z": 0 },
+        "child": [
+            {
+                "type": "Box",
+                "extent": { "x": 2.4, "y": 2.25, "z": 0.7 },
+                "offset": { "x": 0, "y": 0, "z": -0.3 },
+                "rotation": { "x": 0, "y": 0, "z": 0 }
+            }
+        ]
+    },
+    "entityType": 8,
+    "sceneUI": {
+        "key": "previewPalette",
+        "width": 4.5,
+        "rotate": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+        },
+        "position": {
+            "x": -0.015,
+            "y": 1.62,
+            "z": 0.34
+        }
+    },
+    "ridePos": [
+        {
+            "ctrl": false,
+            "out": {
+                "x": 0,
+                "y": 0.5,
+                "z": 1
+            },
+            "passengerAction": {
+                "base": "g2042_paint"
+            },
+            "pos": {
+                "x": 0,
+                "y": 0,
+                "z": 0.7
+            },
+            "view": true,
+            "yaw": 180
+        }
+    ]
+}

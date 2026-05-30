@@ -1,0 +1,7 @@
+{
+    "aura": {
+        "buffName": "myplugin/game_pick_buff",
+        "range": 1,
+        "toPlayer": true
+    }
+}

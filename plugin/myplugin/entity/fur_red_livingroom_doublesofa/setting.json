@@ -1,0 +1,162 @@
+{
+  "actorName": "g2042_import_red_livingroom_doublesofa.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "attachPoints": [
+    {
+      "bone": "s_sofa_l",
+      "name": "s_sofa_l",
+      "position": {
+        "x": -0.1,
+        "y": 0.2,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      }
+    },
+    {
+      "bone": "s_sofa_r",
+      "name": "s_sofa_r",
+      "position": {
+        "x": -0.1,
+        "y": 0.2,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      }
+    }
+  ],
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 4.2,
+          "y": 0.8,
+          "z": 1.6
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0.3
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 4.2,
+          "y": 0.4,
+          "z": 1.6
+        },
+        "offset": {
+          "x": 0,
+          "y": 0.7,
+          "z": 0.3
+        },
+        "rotation": {
+          "x": 7,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 4.2,
+          "y": 1.85,
+          "z": 0.6
+        },
+        "offset": {
+          "x": 0,
+          "y": 1,
+          "z": -0.6
+        },
+        "rotation": {
+          "x": -10,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      }
+    ],
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "type": "Compound"
+  },
+  "ridePos": [
+    {
+      "attachPoint": "s_sofa_r",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0
+      },
+      "rideAction": {
+        "base": "sit2"
+      },
+      "view": false,
+      "yaw": 0
+    },
+    {
+      "attachPoint": "s_sofa_l",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "sit2"
+      },
+      "pos": {
+        "x": -1.3,
+        "y": 0.5,
+        "z": 0
+      },
+      "rideAction": {
+        "base": "sit2"
+      },
+      "view": false,
+      "yaw": 0
+    }
+  ],
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

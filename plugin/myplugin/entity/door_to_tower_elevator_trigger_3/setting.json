@@ -1,0 +1,24 @@
+{
+    "actorName": "empty.actor",
+    "name": "",
+    "collider": {
+        "height": 1,
+        "radius": 1,
+        "type": "Cylinder"
+      },
+    "collision": false,
+    "autoRotateColliderBox": true,
+    "checkBlockTouchEvent": false,
+    "checkEnterEvent": true,
+    "checkEntityTouchEvent": false,
+    "checkTouchEvent": false,
+    "disableCheckTouch": true,
+    "disableShadow": true,
+    "collisionGroup": 2,
+    "collisionMask": 1,
+    "entityType": 5,
+    "enterEntityParams": {
+        "functionName": "enterTrigger",
+        "skillName": "myplugin/elevator_up_3"
+    }
+}

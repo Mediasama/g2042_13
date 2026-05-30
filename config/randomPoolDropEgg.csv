@@ -1,0 +1,7 @@
+n_id	n_poolType	n_type	n_num	n_weight
+唯一ID	池子类型	蛋的类型	数量	权重
+1001	PET_EGG	party_random_reward_animal_1	1	1
+1002	PET_EGG	party_random_reward_animal_2	1	1
+1003	PET_EGG	party_random_reward_animal_3	1	5000
+1004	PET_EGG	party_random_reward_animal_4	1	5000
+1005	PET_EGG	party_random_reward_cheap	1	10000

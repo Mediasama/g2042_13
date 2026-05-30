@@ -1,0 +1,49 @@
+{
+  "actorName": "empty.actor",
+  "brightnessScale": 1.3,
+  "checkBlockCollision": false,
+  "checkBlockTouchEvent": false,
+  "checkEnterEvent": false,
+  "checkEnterEventOnClient": false,
+  "checkEnterEventOnServer": false,
+  "checkEntityTouchEvent": false,
+  "checkTouchEvent": false,
+  "collider": {
+    "child": [
+      {
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "radius": 0.1,
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Sphere"
+      }
+    ],
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "type": "Compound"
+  },
+  "collision": false,
+  "collisionGroup": 1,
+  "collisionMask": 2,
+  "disableCheckTouch": true,
+  "disableShadow": true,
+  "entityType": 5,
+  "name": "",
+  "stopChangeYaw": 1,
+  "useStaticCollider": true
+}

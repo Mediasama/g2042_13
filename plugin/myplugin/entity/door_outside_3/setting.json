@@ -1,0 +1,31 @@
+{
+  "actorName": "empty.actor",
+  "autoRotateColliderBox": true,
+  "base": "base_door",
+  "boundingVolume": {
+    "params": [
+      {
+        "params": [
+          2,
+          3,
+          0.5
+        ],
+        "type": "VerticalBox"
+      }
+    ],
+    "type": "Composite"
+  },
+  "canClick": true,
+  "collision": false,
+  "enterEntityParams": {
+    "functionName": "enterHouse",
+    "pos": {
+      "x": 97,
+      "y": 11,
+      "z": 99
+    },
+    "showTransitions": true,
+    "yaw": 180
+  },
+  "name": ""
+}

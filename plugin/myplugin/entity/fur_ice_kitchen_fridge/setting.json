@@ -1,0 +1,35 @@
+{
+  "actorName": "g2042_ice_kitchen_fridge.actor",
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "buyItem",
+      "shopCfg": "myplugin/hand_fridge_1"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 2.2,
+          "y": 3.5,
+          "z": 2.2
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "type": "Box"
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "skin": {
+    "body": 1
+  }
+}

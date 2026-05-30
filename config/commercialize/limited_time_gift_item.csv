@@ -1,0 +1,185 @@
+n_awardId	tag	n_awardType	n_itemId	s_itemName	n_itemCount	n_quality	s_extraParams	s_itemIcon	s_name	s_dec
+奖励物品ID	备注	物品类型 1家具 2宠物 3商店礼包 4星星 5金币	相关货物全名	相关货物全名	奖励物品数	品质	游戏的额外参数	图标	名称	描述
+		各游戏自己定义	物品数据是根据ID读表的	物品数据是根据路径的				是否使用配置图标	配置名称	配置描述
+1		2	47		1		5	set:g2042_pet_icon.json image:pet_icon_47_3	pet_name_47	pet_name_47
+2		2	36		1		5	set:g2042_pet_icon.json image:pet_icon_36_3	pet_name_36	pet_name_36
+3		3	3	myplugin/gift_furniture_ice	1				gift_furniture_ice_name	gift_furniture_ice_dec
+4		1	110007		1					
+5		2	4		1			set:g2042_pet_icon.json image:pet_icon_36_3		
+6		3		myplugin/pet_egg_animal_2	1					
+7		1	220504		1					
+8		1	220508		1					
+9		4			150			set:g2042_common.json image:img_0_star	星星	星星
+10001	黄金壁纸	1	220516		1	5			draw_gift_10001001	guide_picture_title_2
+10002	太空壁纸	1	230909		1	5			draw_gift_10001002	guide_picture_title_2
+10003	黄金地板	1	370518		1	5		set:g2042_wallpaper.json image:g2042_interior_wall_193	draw_gift_10001003	guide_picture_title_2
+10004	太空地板	1	370407		1	5		set:g2042_wallpaper.json image:g2042_interior_wall_181	draw_gift_10001004	guide_picture_title_2
+10005	冰雪床	1	340320		1	5			draw_gift_10001005	guide_picture_title_2
+10006		2	13		1	4	5	set:g2042_pet_icon.json image:pet_icon_13_3	pet_name_13	pet_name_13
+10007		2	14		1	4	5	set:g2042_pet_icon.json image:pet_icon_14_3	pet_name_14	pet_name_14
+10008		2	15		1	4	5	set:g2042_pet_icon.json image:pet_icon_15_3	pet_name_15	pet_name_15
+10009	彩虹壁纸	1	220406		1	4			draw_gift_10001006	guide_picture_title_2
+10010	海洋壁纸	1	241517		1	4			draw_gift_10001007	guide_picture_title_2
+10011	彩虹地板	1	370409		1	4		set:g2042_wallpaper.json image:g2042_interior_wall_196	draw_gift_10001008	guide_picture_title_2
+10012	花纹地板	1	370408		1	4		set:g2042_wallpaper.json image:g2042_interior_wall_191	draw_gift_10001009	guide_picture_title_2
+10013	冰雪桌子	1	310350		1	4			draw_gift_10001010	guide_picture_title_2
+10014		2	12		1	3	5	set:g2042_pet_icon.json image:pet_icon_12_3	pet_name_12	pet_name_12
+10015		2	37		1	3	5	set:g2042_pet_icon.json image:pet_icon_37_3	pet_name_37	pet_name_37
+10016		2	38		1	3	5	set:g2042_pet_icon.json image:pet_icon_38_3	pet_name_38	pet_name_38
+10017	冰雪沙发	1	310310		1	3			draw_gift_10001011	guide_picture_title_2
+10018	冰雪浴室窗户	1	330360		1	3			draw_gift_10001012	guide_picture_title_2
+10019	冰雪卧室窗户	1	340370		1	3			draw_gift_10001013	guide_picture_title_2
+10020	冰雪时钟	1	310360		1	3			draw_gift_10001014	guide_picture_title_2
+10021	冰雪盆栽	1	321262		1	3			draw_gift_10001015	guide_picture_title_2
+10022	冰雪毛巾架	1	330310		1	3			draw_gift_10001016	guide_picture_title_2
+10023		2	58		1	5	5	set:g2042_pet_icon_new.json image:pet_icon_58_3	pet_name_58	pet_name_58
+10024		2	59		1	5	5	set:g2042_pet_icon_new.json image:pet_icon_59_3	pet_name_59	pet_name_59
+10025		2	60		1	5	5	set:g2042_pet_icon_new.json image:pet_icon_60_3	pet_name_60	pet_name_60
+10026	金币*1500	5			1500	3		set:g2042_common.json image:img_0_gold	gold	gold
+20001	金制沙发	1	310610		1	5		set:g2042_furniture.json image:g2042_space_gold_livingroom_sofa_1	Gold sofa	Gold sofa
+20002	金制茶几	1	310650		1	5		set:g2042_furniture.json image:g2042_space_gold_livingroom_table	Gold table	Gold table
+20003	金制淋浴间	1	330670		1	5		set:g2042_furniture.json image:g2042_space_gold_bathroom_shower	Gold shower	Gold shower
+20004	冰晶蛋 [盘角羊]	3		myplugin/pet_egg_cheap_ice	1	3		set:g2042_pet_egg.json image:g2042_pet_egg_cheap_ice	pet_egg_cheap_ice_name	pet_egg_cheap_desc
+20005	派队蛋[熔岩]*1	3		myplugin/party_pet_egg_animal	1	5		set:g2042_pet_egg.json image:g2042_pet_egg_lava_party	myplugin/party_pet_egg_animal	pet_egg_myth_desc
+20006	幻兽蛋*1	3		myplugin/pet_egg_myth	1	5		set:g2042_pet_egg.json image:g2042_pet_egg_myth	pet_egg_myth_name	pet_egg_myth_desc
+20007	野猪[闪光]	2	39		1	4	5	set:g2042_pet_icon.json image:pet_icon_39_3	pet_name_39	pet_name_39
+20008	驯鹿[闪光]	2	40		1	4	5	set:g2042_pet_icon.json image:pet_icon_40_3	pet_name_40	pet_name_40
+20009	370518印花 	1	370518		1	4		set:g2042_ground.json image:g2042_interior_wall_193	Printing	guide_picture_title_2
+20010	金色房子	1	120001		1	4		set:g2042_house.json image:house_101	House	guide_picture_title_2
+20011	金币	5			8000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+20012	星星	4			90	3		set:g2042_star.json image:img_0_star_pbar	star	star
+60011	高级宠物蛋*1	3		myplugin/pet_egg_animal_1	1	3		set:g2042_pet_egg.json image:g2042_pet_egg_1	pet_egg_animal_1_name	pet_egg_animal_1_desc
+60012	金币*300	5			300	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+60021	闪光宠物蛋*1	3		myplugin/pet_egg_animal_3	1	4		set:g2042_pet_egg.json image:g2042_pet_egg_3	pet_egg_animal_3_name	pet_egg_animal_3_desc
+60022	星星*15	4			15	3		set:g2042_star.json image:img_0_star_pbar	star	star
+60023	金币*3000	5			3000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+60031	满级小河马	2	16		1	5	5	set:g2042_pet_icon.json image:pet_icon_16_3	pet_name_16	pet_name_16_desc
+60032	星星*5	4			5	3		set:g2042_star.json image:img_0_star_pbar	star	star
+60033	金币*1000	5			1000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+60041	满级暴龙	2	30		1	5	5	set:g2042_pet_icon.json image:pet_icon_30_3	pet_name_30	pet_name_30_desc
+60051	满级机械龙	2	21		1	5	5	set:g2042_pet_icon.json image:pet_icon_21_3	pet_name_21	pet_name_21_desc
+60131	满级鸵鸟	2	17		1	5	5	set:g2042_pet_icon.json image:pet_icon_17_3	pet_name_17	pet_name_17_desc
+60141	满级贪狼	2	33		1	5	5	set:g2042_pet_icon.json image:pet_icon_33_3	pet_name_33	pet_name_33_desc
+60151	满级机械鳄鱼	2	56		1	5	5	set:g2042_pet_icon_new.json image:pet_icon_56_3	pet_name_56	pet_name_56_desc
+60231	满级狮子	2	18		1	5	5	set:g2042_pet_icon.json image:pet_icon_18_3	pet_name_18	pet_name_18_desc
+60241	满级灵狐	2	35		1	5	5	set:g2042_pet_icon.json image:pet_icon_35_3	pet_name_35	pet_name_35_desc
+60251	满级机械犀牛	2	57		1	5	5	set:g2042_pet_icon_new.json image:pet_icon_57_3	pet_name_57	pet_name_57_desc
+50011	至尊宠物蛋*1	3		myplugin/pet_egg_animal_2	1	3		set:g2042_pet_egg.json image:g2042_pet_egg_2	pet_egg_animal_2_name	pet_egg_animal_2_desc
+50012	金币*500	5			500	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+50021	VIP7天	3		myplugin/privilege_gold	1	5		set:g2042_shop_item.json image:img_0_coin_privilege 	vip_name	vip_desc
+50022	星星*30	4			30	3		set:g2042_star.json image:img_0_star_pbar	star	star
+50023	金币*5000	5			5000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+50031	满级狮子[闪光]	2	42		1	5	5	set:g2042_pet_icon.json image:pet_icon_42_3	pet_name_42	pet_name_42_desc
+50032	星星*10	4			10	3		set:g2042_star.json image:img_0_star_pbar	star	star
+50033	金币*2000	5			2000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+50041	满级野猪[熔岩]	2	45		1	5	5	set:g2042_pet_icon.json image:pet_icon_45_3	pet_name_45	pet_name_45_desc
+50051	满级考拉[冰晶]	2	49		1	5	5	set:g2042_pet_icon.json image:pet_icon_49_3	pet_name_49	pet_name_49_desc
+50131	满级河马[闪光]	2	41		1	5	5	set:g2042_pet_icon.json image:pet_icon_41_3	pet_name_41	pet_name_41_desc
+50141	满级独角兽[熔岩]	2	48		1	5	5	set:g2042_pet_icon.json image:pet_icon_48_3	pet_name_48	pet_name_48_desc
+50151	满级白猫[冰晶]	2	53		1	5	5	set:g2042_pet_icon.json image:pet_icon_53_3	pet_name_53	pet_name_53_desc
+50231	满级驯鹿[闪光]	2	40		1	5	5	set:g2042_pet_icon.json image:pet_icon_40_3	pet_name_40	pet_name_40_desc
+50241	满级柯基[熔岩]	2	43		1	5	5	set:g2042_pet_icon.json image:pet_icon_43_3	pet_name_43	pet_name_43_desc
+50251	满级盘角羊[冰晶]	2	50		1	5	5	set:g2042_pet_icon.json image:pet_icon_50_3	pet_name_50	pet_name_50_desc
+80001	金币*1000	5			1000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+70011	金币*300	5			300	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+70012	至尊宠物蛋*1	3		myplugin/pet_egg_animal_2	1	3		set:g2042_pet_egg.json image:g2042_pet_egg_2	pet_egg_animal_2_name	pet_egg_animal_2_desc
+70013	闪光宠物蛋*1	3		myplugin/pet_egg_animal_3	1	4		set:g2042_pet_egg.json image:g2042_pet_egg_3	pet_egg_animal_3_name	pet_egg_animal_3_desc
+70014	金币*9000	5			9000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+70015	星星*120	4			120	3		set:g2042_star.json image:img_0_star_pbar	star	star
+70016	冰晶蛋*1	3		myplugin/pet_egg_ice	1	5		set:g2042_pet_egg.json image:g2042_pet_egg_ice	pet_egg_ice_name	pet_egg_ice_desc
+70017	狮子[熔岩]	2	46		1	5	5	set:g2042_pet_icon.json image:pet_icon_46_3	pet_name_46	pet_name_46
+70021	星星*15	4			15	3		set:g2042_star.json image:img_0_star_pbar	star	star
+70022	熔岩蛋[野猪]*1	3		myplugin/pet_egg_cheap_1	1	3		set:g2042_pet_egg.json image:g2042_egg_cheap_1	pet_egg_cheap_1_name	pet_egg_cheap_desc
+70023	冰晶蛋 [盘角羊]	3		myplugin/pet_egg_cheap_ice	1	3		set:g2042_pet_egg.json image:g2042_pet_egg_cheap_ice	pet_egg_cheap_ice_name	pet_egg_cheap_desc
+70024	金币*6000	5			6000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+70025	星星*90	4			90	3		set:g2042_star.json image:img_0_star_pbar	star	star
+70026	幻兽蛋*1	3		myplugin/pet_egg_myth	1	5		set:g2042_pet_egg.json image:g2042_pet_egg_myth	pet_egg_myth_name	pet_egg_myth_desc
+70027	狐狸[冰晶]	2	51		1	5	5	set:g2042_pet_icon.json image:pet_icon_51_3	pet_name_51	pet_name_51
+70031	金币*9000	5			300	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+70032	至尊宠物蛋*1	3		myplugin/pet_egg_animal_2	1	3		set:g2042_pet_egg.json image:g2042_pet_egg_2	pet_egg_animal_2_name	pet_egg_animal_2_desc
+70033	闪光宠物蛋*1	3		myplugin/pet_egg_animal_3	1	4		set:g2042_pet_egg.json image:g2042_pet_egg_3	pet_egg_animal_3_name	pet_egg_animal_3_desc
+70034	金币*9000	5			9000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+70035	星星*120	4			120	3		set:g2042_star.json image:img_0_star_pbar	star	star
+70036	派队蛋[熔岩]*1	3		myplugin/party_pet_egg_animal	1	5		set:g2042_pet_egg.json image:g2042_pet_egg_1	myplugin/party_pet_egg_animal	pet_egg_myth_desc
+70037	暴龙[熔岩]	2	47		1	5	5	set:g2042_pet_icon.json image:pet_icon_47_3	pet_name_47	pet_name_47
+70041	星星*15	4			15	3		set:g2042_star.json image:img_0_star_pbar	star	star
+70042	熔岩蛋*1	3		myplugin/pet_egg_cheap	1	3		set:g2042_pet_egg.json image:g2042_pet_egg_lava	pet_egg_cheap_name	pet_egg_cheap_desc
+70043	机械蛋*1	3		myplugin/pet_egg_cheap_machine	1	3		set:g2042_pet_icon_new.json image:g2042_pet_egg_machine	pet_egg_cheap_machine_name	pet_egg_cheap_desc
+70044	金币*6000	5			6000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+70045	星星*90	4			90	3		set:g2042_star.json image:img_0_star_pbar	star	star
+70046	幻兽蛋*1	3		myplugin/pet_egg_myth	1	5		set:g2042_pet_egg.json image:g2042_pet_egg_myth	pet_egg_myth_name	pet_egg_myth_desc
+70047	机械龙[冰晶]	2	52		1	5	5	set:g2042_pet_icon.json image:pet_icon_52_3	pet_name_52	pet_name_52
+70051	金币*300	5			300	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+70052	至尊宠物蛋*1	3		myplugin/pet_egg_animal_2	1	3		set:g2042_pet_egg.json image:g2042_pet_egg_2	pet_egg_animal_2_name	pet_egg_animal_2_desc
+70053	闪光宠物蛋*1	3		myplugin/pet_egg_animal_3	1	4		set:g2042_pet_egg.json image:g2042_pet_egg_3	pet_egg_animal_3_name	pet_egg_animal_3_desc
+70054	金币*9000	5			9000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+70055	星星*120	4			120	3		set:g2042_star.json image:img_0_star_pbar	star	star
+70056	冰晶蛋*1	3		myplugin/pet_egg_ice	1	5		set:g2042_pet_egg.json image:g2042_pet_egg_ice	pet_egg_ice_name	pet_egg_ice_desc
+70057	驯鹿[冰晶]	2	54		1	5	5	set:g2042_pet_icon.json image:pet_icon_54_3	pet_name_54	pet_name_54
+70061	星星*15	4			15	3		set:g2042_star.json image:img_0_star_pbar	star	star
+70062	熔岩蛋[野猪]*1	3		myplugin/pet_egg_cheap_1	1	3		set:g2042_pet_egg.json image:g2042_egg_cheap_1	pet_egg_cheap_1_name	pet_egg_cheap_desc
+70063	冰晶蛋 [盘角羊]	3		myplugin/pet_egg_cheap_ice	1	3		set:g2042_pet_egg.json image:g2042_pet_egg_cheap_ice	pet_egg_cheap_ice_name	pet_egg_cheap_desc
+70064	金币*6000	5			6000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+70065	星星*90	4			90	3		set:g2042_star.json image:img_0_star_pbar	star	star
+70066	幻兽蛋*1	3		myplugin/pet_egg_myth	1	5		set:g2042_pet_egg.json image:g2042_pet_egg_myth	pet_egg_myth_name	pet_egg_myth_desc
+70067	长角牛[熔岩]	2	44		1	5	5	set:g2042_pet_icon.json image:pet_icon_44_3	pet_name_44	pet_name_44
+70071	金币*300	5			300	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+70072	熔岩蛋*1	3		myplugin/pet_egg_cheap	1	3		set:g2042_pet_egg.json image:g2042_pet_egg_lava	pet_egg_cheap_name	pet_egg_cheap_desc
+70073	机械蛋*1	3		myplugin/pet_egg_cheap_machine	1	3		set:g2042_pet_icon_new.json image:g2042_pet_egg_machine	pet_egg_cheap_machine_name	pet_egg_cheap_desc
+70074	派队蛋[熔岩]*1	3		myplugin/party_pet_egg_animal	1	5		set:g2042_pet_egg.json image:g2042_pet_egg_lava	myplugin/party_pet_egg_animal	pet_egg_myth_desc
+70075	幻兽蛋*1	3		myplugin/pet_egg_myth	1	5		set:g2042_pet_egg.json image:g2042_pet_egg_myth	pet_egg_myth_name	pet_egg_myth_desc
+70076	彩虹独角兽	2	36		1	5	5	set:g2042_pet_icon.json image:pet_icon_36_3	pet_name_36	pet_name_36
+70077	冰霜凤凰	2	55		1	5	5	set:g2042_pet_icon.json image:pet_icon_55_3	pet_name_55	pet_name_55
+100001	金币*2000	5			2000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+100002	金币*3000	5			3000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+100003	金币*4000	5			4000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+100004	金币*5000	5			5000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+100005	金币*6000	5			6000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+100006	金币*8000	5			8000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+91101	金币*3000	5			3000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+91102	星星*50	4			50	3		set:g2042_star.json image:img_0_star_pbar	star	star
+92101	金币*9000	5			9000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+92102	星星*150	4			150	3		set:g2042_star.json image:img_0_star_pbar	star	star
+93101	金币*15000	5			15000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+93102	星星*200	4			200	3		set:g2042_star.json image:img_0_star_pbar	star	star
+94101	金币*24000	5			24000	3		set:g2042_common.json image:img_0_gold	gold	guide_lang_work_1
+94102	星星*400	4			400	3		set:g2042_star.json image:img_0_star_pbar	star	star
+91201	闪光宠物蛋*1	3		myplugin/pet_egg_animal_3	1	4		set:g2042_pet_egg.json image:g2042_pet_egg_3	pet_egg_animal_3_name	pet_egg_animal_3_desc
+91202	至尊宠物蛋*2	3		myplugin/pet_egg_animal_2	2	3		set:g2042_pet_egg.json image:g2042_pet_egg_2	pet_egg_animal_2_name	pet_egg_animal_2_desc
+91203	高级宠物蛋*3	3		myplugin/pet_egg_animal_1	3	2		set:g2042_pet_egg.json image:g2042_pet_egg_1	pet_egg_animal_1_name	pet_egg_animal_1_desc
+92201	机械蛋*3	3		myplugin/pet_egg_cheap_machine	3	4		set:g2042_pet_icon_new.json image:g2042_pet_egg_machine	pet_egg_cheap_machine_name	pet_egg_cheap_desc
+92202	冰晶蛋[盘角羊]*3	3		myplugin/pet_egg_cheap_ice	3	4		set:g2042_pet_egg.json image:g2042_pet_egg_cheap_ice	pet_egg_cheap_ice_name	pet_egg_cheap_desc
+92203	熔岩蛋*3	3		myplugin/pet_egg_cheap	3	4		set:g2042_pet_egg.json image:g2042_pet_egg_lava	pet_egg_cheap_name	pet_egg_cheap_desc
+93201	幻兽蛋*1	3		myplugin/pet_egg_myth	1	5		set:g2042_pet_egg.json image:g2042_pet_egg_myth	pet_egg_myth_name	pet_egg_myth_desc
+93202	派队蛋[熔岩]*1	3		myplugin/party_pet_egg_animal	1	5		set:g2042_pet_egg.json image:g2042_pet_egg_lava_party	myplugin/party_pet_egg_animal	pet_egg_myth_desc
+93203	冰晶蛋*1	3		myplugin/pet_egg_ice	1	5		set:g2042_pet_egg.json image:g2042_pet_egg_ice	pet_egg_ice_name	pet_egg_ice_desc
+92301	兔子	2	5		1	3	5	set:g2042_pet_icon.json image:pet_icon_5_3	pet_name_5	pet_name_5
+92302	浣熊	2	6		1	3	5	set:g2042_pet_icon.json image:pet_icon_6_3	pet_name_6	pet_name_6
+92303	狐狸	2	11		1	3	5	set:g2042_pet_icon.json image:pet_icon_11_3	pet_name_11	pet_name_11
+92304	考拉	2	12		1	3	5	set:g2042_pet_icon.json image:pet_icon_12_3	pet_name_12	pet_name_12
+92305	浣熊[闪光]	2	37		1	3	5	set:g2042_pet_icon.json image:pet_icon_37_3	pet_name_37	pet_name_37
+92306	狐狸[闪光]	2	38		1	3	5	set:g2042_pet_icon.json image:pet_icon_38_3	pet_name_38	pet_name_38
+93301	野猪	2	13		1	4	5	set:g2042_pet_icon.json image:pet_icon_13_3	pet_name_13	pet_name_13
+93302	斑马	2	14		1	4	5	set:g2042_pet_icon.json image:pet_icon_14_3	pet_name_14	pet_name_14
+93303	驯鹿	2	15		1	4	5	set:g2042_pet_icon.json image:pet_icon_15_3	pet_name_15	pet_name_15
+93304	野猪[闪光]	2	39		1	4	5	set:g2042_pet_icon.json image:pet_icon_39_3	pet_name_39	pet_name_39
+93305	驯鹿[闪光]	2	40		1	4	5	set:g2042_pet_icon.json image:pet_icon_40_3	pet_name_40	pet_name_40
+94201	河马	2	16		1	5	5	set:g2042_pet_icon.json image:pet_icon_16_3	pet_name_16	pet_name_16
+94202	鸵鸟	2	17		1	5	5	set:g2042_pet_icon.json image:pet_icon_17_3	pet_name_17	pet_name_17
+94203	狮子	2	18		1	5	5	set:g2042_pet_icon.json image:pet_icon_18_3	pet_name_18	pet_name_18
+94204	机械龙	2	21		1	5	5	set:g2042_pet_icon.json image:pet_icon_21_3	pet_name_21	pet_name_21
+94205	暴龙	2	30		1	5	5	set:g2042_pet_icon.json image:pet_icon_30_3	pet_name_30	pet_name_30
+94206	贪狼	2	33		1	5	5	set:g2042_pet_icon.json image:pet_icon_33_3	pet_name_33	pet_name_33
+94207	灵狐	2	35		1	5	5	set:g2042_pet_icon.json image:pet_icon_35_3	pet_name_35	pet_name_35
+94208	彩虹独角兽	2	36		1	5	5	set:g2042_pet_icon.json image:pet_icon_36_3	pet_name_36	pet_name_36
+94209	河马[闪光]	2	41		1	5	5	set:g2042_pet_icon.json image:pet_icon_41_3	pet_name_41	pet_name_41
+94210	狮子[闪光]	2	42		1	5	5	set:g2042_pet_icon.json image:pet_icon_42_3	pet_name_42	pet_name_42
+95101	太空家具礼包	3		myplugin/gift_furniture_space	1	5		set:g2042_house.json image:house_3	gift_furniture_sapce_name	gift_furniture_space_dec
+95102	摩卡家具礼包	3		myplugin/gift_furniture_moka	1	5		set:g2042_house.json image:house_7	gift_furniture_moka_name	gift_furniture_moka_dec
+95103	贵族家具礼包	3		myplugin/gift_furniture_noble	1	5		set:g2042_house.json image:house_8	gift_furniture_noble_name	gift_furniture_noble_dec
+95104	冰雪家具礼包	3		myplugin/gift_furniture_ice	1	5		set:g2042_house.json image:house_4	gift_furniture_ice_name	gift_furniture_ice_dec
+40011	机械虎	2	58		1	5	5	set:g2042_pet_icon_new.json image:pet_icon_58_3	pet_name_58	pet_name_58
+40012	红火龙	2	61		1	5	5	set:g2042_pet_icon_new.json image:pet_icon_61_3	pet_name_61	pet_name_61
+40013	长角牛[熔岩]	2	44		1	5	5	set:g2042_pet_icon.json image:pet_icon_44_3	pet_name_44	pet_name_44
+40014	太空家具礼包	3		myplugin/gift_furniture_space	1	5		set:g2042_house.json image:house_3	gift_furniture_sapce_name	gift_furniture_space_dec
+40015	摩卡家具礼包	3		myplugin/gift_furniture_moka	1	5		set:g2042_house.json image:house_7	gift_furniture_moka_name	gift_furniture_moka_dec

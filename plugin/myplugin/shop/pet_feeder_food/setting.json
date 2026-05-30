@@ -1,0 +1,22 @@
+{
+    "price": {
+        "gold": 150
+    },
+    "rewardParams": {
+        "reason": "fur_buy_pet_feeder_food",
+        "reward": [
+            {
+                "subKey": "myplugin/fur_pet_food_feeder",
+                "event": "ADD_NEW_FUR",
+                "type": "Event",
+                "rewardIcon": "set:g2042_furniture.json image:g2042_space_pet_food",
+                "rewardName": "pet_feeder_food_title",
+                "tab": ["set:g2042_universal_purchase.json image:img_0_feeding"]
+            }
+        ]
+    },
+    "type": "MoneyShop",
+    "uiParams": {
+        "confirmUIName": "buyConfirm"
+    }
+}

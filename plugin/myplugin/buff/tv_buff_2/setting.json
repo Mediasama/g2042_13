@@ -1,0 +1,9 @@
+{
+    "removeBuff": [
+        "myplugin/tv_buff_1",
+        "myplugin/tv_buff_2"
+    ],
+    "skin": {
+        "body": "2"
+      }
+}

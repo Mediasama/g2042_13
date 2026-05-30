@@ -1,0 +1,60 @@
+{
+  "actRadius": {
+    "10": {
+      "buff": {
+        "path": "myplugin/npc_interact_buff"
+      }
+    },
+    "15": {
+      "buff": {
+        "path": "myplugin/npc_sayhi_buff"
+      },
+      "facePlayer": true
+    }
+  },
+  "boundingVolume": {
+    "params": [
+      {
+        "params": [
+          1,
+          2,
+          1
+        ],
+        "type": "Box"
+      }
+    ],
+    "type": "Composite"
+  },
+  "brightnessScale": 1.3,
+  "canAttack": false,
+  "canClick": true,
+  "checkBlockCollision": false,
+  "checkBlockTouchEvent": false,
+  "checkEnterEvent": true,
+  "checkEnterEventOnServer": false,
+  "checkEntityTouchEvent": false,
+  "checkTouchEvent": false,
+  "clickDistance": 5,
+  "clickProps": [
+    {
+      "func": "consumeOrder"
+    }
+  ],
+  "collision": true,
+  "collisionGroup": 2,
+  "collisionMask": 1,
+  "disableCheckTouch": true,
+  "disableShadow": true,
+  "entityType": 3,
+  "followAmbientLight": false,
+  "isClick": true,
+  "name": "",
+  "nameBorder": true,
+  "receiveBuff": {
+    "path": "myplugin/npc_receive_buff",
+    "time": 20
+  },
+  "stopChangeYaw": 1,
+  "useStaticCollider": true,
+  "viewDistance": 400
+}

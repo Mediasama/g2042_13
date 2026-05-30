@@ -1,0 +1,42 @@
+{
+  "actorName": "g2042_school_pizza_food.actor",
+  "base": "fur_base_outline",
+  "name": "",
+  "skin": {
+    "body": 5
+  },
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "addPizzaSkin",
+      "addBuffCfg": "myplugin/food_buff_changzai_5",
+      "preBuffCfg": "myplugin/food_buff_pizza",
+      "errorTips": "gui_need_get_pizza_tips_1"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "type": "Box",
+        "extent": {
+          "x": 1.55,
+          "y": 0.15,
+          "z": 2
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ],
+    "type": "Compound"
+  }
+}

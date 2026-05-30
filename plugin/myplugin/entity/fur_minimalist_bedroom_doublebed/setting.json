@@ -1,0 +1,151 @@
+{
+  "actorName": "g2042_minimalist_bedroom_doublebed.actor",
+  "passengerUseAttachPointBuff": "myplugin/use_attach_point_index_1",
+  "attachPoints": [
+    {
+      "bone": "s_shuangrenchuang_l",
+      "name": "s_shuangrenchuang_l",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "bone": "s_shuangrenchuang_r",
+      "name": "s_shuangrenchuang_r",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  ],
+  "base": "fur_base_outline",
+  "clickProps": [
+    {
+      "func": "decorationEdit"
+    },
+    {
+      "func": "clickPublicFurniture"
+    }
+  ],
+  "collider": {
+    "child": [
+      {
+        "extent": {
+          "x": 4.4,
+          "y": 0.85,
+          "z": 5.4
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0.1
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 4.4,
+          "y": 2.1,
+          "z": 0.5
+        },
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -2.7
+        },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 4.4,
+          "y": 1.5,
+          "z": 0.5
+        },
+        "offset": {
+          "x": 0,
+          "y": 0.6,
+          "z": -2.2
+        },
+        "rotation": { "x": -19, "y": 0, "z": 0 },
+        "type": "Box"
+      },
+      {
+        "extent": {
+          "x": 3.8,
+          "y": 0.5,
+          "z": 1.3
+        },
+        "offset": {
+          "x": 0,
+          "y": 0.85,
+          "z": -1.4
+        },
+        "type": "Box"
+      }
+    ],
+    "type": "Compound"
+  },
+  "name": "",
+  "ridePos": [
+    {
+      "attachPoint": "s_sofa_l",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "g2042_lie"
+      },
+      "pos": {
+        "x": 0.9,
+        "y": 0.3,
+        "z": 0.1
+      },
+      "rideAction": {
+        "idle": "g2042_lie"
+      },
+      "view": false,
+      "yaw": 0
+    },
+    {
+      "attachPoint": "s_sofa_r",
+      "ctrl": false,
+      "out": {
+        "x": 0,
+        "y": 0.2,
+        "z": 0
+      },
+      "passengerAction": {
+        "base": "g2042_lie"
+      },
+      "pos": {
+        "x": -0.9,
+        "y": 0.3,
+        "z": 0.1
+      },
+      "rideAction": {
+        "idle": "g2042_lie"
+      },
+      "view": false,
+      "yaw": 0
+    }
+  ],
+  "skin": {
+    "body": 1
+  }
+}

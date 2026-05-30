@@ -1,0 +1,18 @@
+{
+  "next_step": 23010,
+  "params": {
+    "openUI": {
+      "uiData": [
+        {
+          "detailText": "guide_lang_pet_training_1",
+          "name": "gui_lang_pilot"
+        }
+      ],
+      "uiName": "npcDialog"
+    }
+  },
+  "remark": "宠物店-NPC对话2-恭喜语录",
+  "step": 23006,
+  "step_listen_key": "npcDialog",
+  "step_listen_type": "CloseUI"
+}

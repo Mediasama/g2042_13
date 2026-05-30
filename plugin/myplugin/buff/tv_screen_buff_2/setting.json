@@ -1,0 +1,9 @@
+{
+    "actionMap": {
+        "idle": "run"
+    },
+    "removeBuff": [
+        "myplugin/tv_screen_buff_1",
+        "myplugin/tv_screen_buff_2"
+    ]
+}

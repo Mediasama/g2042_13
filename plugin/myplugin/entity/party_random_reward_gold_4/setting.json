@@ -1,0 +1,23 @@
+{
+    "base": "party_random_reward_base",
+    "actorName": "g2042_gold.actor",
+    "shopCfg": "myplugin/party_random_reward_gold_4",
+    "passiveBuffs": [
+        {
+            "name": "myplugin/change_scale_partyitem_gold"
+        }
+    ],
+    "collider": {
+        "type": "Compound",
+        "offset": { "x": 0, "y": -0.2, "z": 0 },
+        "rotation": { "x": 0, "y": 0, "z": 0 },
+        "child": [
+            {
+                "type": "Sphere",
+                "radius": 0.9,
+                "offset": { "x": 0, "y": 0, "z": 0 },
+                "rotation": { "x": 0, "y": 0, "z": 0 }
+            }
+        ]
+    }
+}

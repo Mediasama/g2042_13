@@ -1,0 +1,52 @@
+
+
+language_start:party
+
+ui_party_create_room_name=Glückliches Fest
+ui_party_create_room_desc=Bitte komm und spiel mit mir!
+ui_create_a_party=[Party]▢FF39F3FF{.}▢FF39F3FF hat eine Party kreiert, kommt und spielt zusammen!
+tip_party_new_egg=[Party]▢FF39F3FF{.}▢FF39F3FF öffnet▢FFFF8400 Lava Egg▢FF39F3FF, hol dir dasFFFF8400 Geschenk▢FF39F3FF!
+ui_party_player_max=Die Party ist voll
+ui_party_over=Die party ist vorbei
+ui_party_almost_over=Die Party ist in einer Minute vorbei
+ui_party_host=Hausbesitzer
+ui_party_kick=Rausschmeißen
+tip_party_leave_confirm=Möchten Sie die Party wirklich verlassen?
+tip_party_no_party=Komm und gründe deine eigene Party!
+gui_party_map_name=Japanische heiße Quelle
+gui_party_remain_time=Verbleibende Partyzeit: {.}min
+
+ui_create_party_fail_3=Erstellung fehlgeschlagen, Fehler: {.}
+
+ui_lang_show=Sprache: {.}
+gui_partying_tip=Teilnahme an der Party von <▢FFFFD700{.}▢FFFFFFFF>
+ui_party_main_title2=Beliebte Partys
+ui_party_main_title1=Beste Party
+ui_party_main_title3=Freundesparty
+ui_party_main_title5=Finde eine Party
+ui_party_main_create_party=erstellen
+ui_party_main_setting_party=Einrichten
+ui_party_main_join_btn=Beitreten
+ui_party_help_title=Spieleinführung
+ui_party_help_content=1. Nimm an der Party teil und triff mehr neue Freunde! \n2. Erstelle eine Party und lade Freunde ein, zusammen zu spielen! \n3. Öffne die feierbegrenzten Haustiereier und teile das Glück mit deinen Freunden!
+ui_party_create_title1=Erstellen Sie eine Party
+ui_party_create_title2=Parteinamen
+ui_party_create_title3=Partybeschreibung
+ui_party_setting_title=Partyeinstellungen
+
+gui_give_love_fail=Wie gescheitert, kann man nur einmal am Tag liken!
+ui_inability_give_love=Dein Insellevel muss Level 10 sein, bevor es dir gefällt!
+gui_give_love_success=Wie Erfolg!
+ui_create_party_fail_1=Schon in meiner eigenen Party
+ui_create_party_fail_2=Party-Erstellung fehlgeschlagen
+ui_abnormal_exit_1=Sie wurden gebeten, die Party zu verlassen! Automatisch in {.} Sekunden beenden
+ui_abnormal_exit_2=Die Party ist vorbei und Sie sind wieder zu Hause!
+gui_join_party_fail_1=Die Party hat die Obergrenze erreicht, bitte versuchen Sie es später!
+gui_join_party_fail_2=Teilnahme fehlgeschlagen, die Party ist vorbei!
+gui_join_party_fail_3=Beitreten fehlgeschlagen
+
+tip_party_master_jump_confirm=Wenn der Partybesitzer ausscheidet, endet die aktuelle Party vorzeitig
+ui_party_main_back_party=Kehre zu meiner Party zurück
+ui_party_over_manual=Der Partybesitzer hat die Party vorzeitig geschlossen
+
+language_end:party

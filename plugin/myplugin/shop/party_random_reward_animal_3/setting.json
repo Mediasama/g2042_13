@@ -1,0 +1,20 @@
+{
+    "base": "party_random_reward_base",
+    "actorName": "g2042_pet_egg_animal.actor",
+    "skin": {
+        "body": "1"
+    },
+    "randomReward": {
+        "num": 1,
+        "ifReduce": false,
+        "randomPool": true,
+        "obtainRecords": true,
+        "sparePool": "egg_animal_2_spare",
+        "normalPool": "egg_animal_2_all",
+        "poolType": "egg_animal_2"
+    },
+    "pickType": "PET_EGG",
+    "uiParams": {
+        "successOpenUI": "petHatchingDialog"
+    }
+}

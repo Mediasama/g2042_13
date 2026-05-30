@@ -1,0 +1,36 @@
+{
+  "base": "decorate_base",
+  "actorName": "g2042_school_screen.actor",
+    "clickProps": [
+        {
+            "func": "decorationEdit"
+        },
+        {
+            "func": "clickPublicFurniture"
+        }
+    ],
+  "collision": true,
+  "collider": {
+    "type": "Compound",
+    "offset": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "child": [
+      {
+        "type": "Box",
+        "extent": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      }
+    ]
+  }
+}

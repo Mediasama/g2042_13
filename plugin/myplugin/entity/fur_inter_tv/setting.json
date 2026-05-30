@@ -1,0 +1,39 @@
+{
+  "actorName": "g2020_fru_chairs3.actor",
+  "base": "fur_base_inter",
+  "boundingVolume": {
+    "params": [
+      {
+        "params": [
+          1.2,
+          1.8,
+          0.215,
+          -1.2,
+          0,
+          0
+        ],
+        "type": "VerticalBox"
+      },
+      {
+        "params": [
+          1.47,
+          0.49,
+          0.675,
+          -1.47,
+          0,
+          -0.5
+        ],
+        "type": "VerticalBox"
+      }
+    ],
+    "type": "Composite"
+  },
+  "name": "",
+  "skin": {
+    "body": 2034
+  },
+  "tvBuffList": [
+    "myplugin/tv_screen_buff_1",
+    "myplugin/tv_screen_buff_2"
+  ]
+}
