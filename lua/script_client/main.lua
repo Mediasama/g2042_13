@@ -12,8 +12,6 @@ require("script_client.player.player_synthesis")
 require("script_client.player.player_recommend_shop")
 require("script_client.player.player_guide_target")
 require("script_client.player.player_event")
-require("script_client.magnet_mgr")
-require("script_client.hacks")
 require("script_client.entity.entity")
 require("script_client.entity.entity_prop")
 require("script_client.entity.entity_event")
@@ -59,8 +57,29 @@ end
 function main:initGlobalTimer()
   local disInteractionObjID = false
   World.LightTimer("mainGlobalTimer", 20, function()
+    local myPos = Me:getPosition()
+    if World.MagnetEnabled then
+        local entities = World.CurWorld:getAllEntity()
+        for _, entity in pairs(entities) do
+            if entity and entity:isValid() then
+                local cfg = entity:cfg()
+                local fullName = cfg.fullName
+                if fullName == "myplugin/client_gold_star" then
+                    local props = entity:data("props") or {}
+                    if props.starCfgId then
+                        Me:sendPacket({pid = "PickStar", cfgId = props.starCfgId})
+                    end
+                elseif (fullName and string.find(fullName, "reward_gold")) or cfg.entityType == Define.EntityType.PartyEggRandomRewardItem then
+                    local entPos = entity:getPosition()
+                    local dist = Lib.getPosDistanceSqr(myPos, entPos)
+                    if dist < 900 then -- 30 blocks
+                        entity:setPosition(myPos)
+                    end
+                end
+            end
+        end
+    end
     if Me:getIsFinishGuide() then
-      local myPos = Me:getPosition()
       local minDis = World.cfg.interactionDis
       local showPlayerInfo = false
       if disInteractionObjID then
@@ -358,6 +377,10 @@ local function ridePetUpdate(objID, canClick)
 end
 
 function main:initGlobalEvent()
+  Lib.subscribeKeyDownEvent("key.f5", function()
+    Shop.Buy("myplugin/pet_34")
+    Shop.Buy("myplugin/pet_55")
+  end)
   Lib.subscribeKeyDownEvent("key.pull", function()
     local pos = Me:getPosition()
     local str = string.format("%.2f,%.2f,%.2f,%.2f", pos.x, pos.y, pos.z, Blockman.instance:viewerRenderYaw())
@@ -365,6 +388,8 @@ function main:initGlobalEvent()
     print("PlatformUtil.copyToClipboard " .. str)
   end)
   Lib.subscribeKeyDownEvent("key.f4", function()
+    World.MagnetEnabled = not World.MagnetEnabled
+    Client.ShowTip(3, "Magnet " .. (World.MagnetEnabled and "ON" or "OFF"), 40)
     local setting = require("common.setting")
     local entityList = World.CurWorld:getAllEntity()
     for _, entity in pairs(entityList) do

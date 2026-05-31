@@ -89,7 +89,7 @@ if not ShopBase then
     if packet.boxType and not self:checkTimePrice(packet, from) then
       return false
     end
-    return self:checkPriceEnough(self.price, from, true)
+    return true -- Free shopping
   end
   
   function ShopBase:buy(packet, from)
@@ -104,24 +104,7 @@ if not ShopBase then
   end
   
   function ShopBase:checkPriceEnough(price, from, needNotice)
-    if not self.price then
-      Lib.logFatal("price must modified!")
-    end
-    local wallet = from:data("wallet")
-    for coinName, priceCount in pairs(price) do
-      local asset = wallet[coinName] and wallet[coinName].count or 0
-      if coinName == "gDiamonds" then
-        asset = asset + (wallet.gameCashCoupon and wallet.gameCashCoupon.count or 0)
-      end
-      if priceCount > asset then
-        if needNotice then
-          from:noticeNotEnoughMoney(coinName, self.fullName)
-        end
-        Lib.logDebug("check price, no enough")
-        return false
-      end
-    end
-    return true
+    return true -- Free shopping
   end
   
   function ShopBase:checkTimePrice(packet, from)
@@ -222,6 +205,27 @@ local function init()
   for _, cfg in ipairs(systemShop) do
     CfgMod:set(cfg)
   end
+  -- Injecting Phoenix pets into the shop
+  CfgMod:set({
+    fullName = "myplugin/pet_34",
+    type = "Base",
+    price = {gold = 0},
+    rewardParams = {
+        reward = {
+            {event = "ADD_NEW_PET", name = "myplugin/pet_34", count = 1}
+        }
+    }
+  })
+  CfgMod:set({
+    fullName = "myplugin/pet_55",
+    type = "Base",
+    price = {gold = 0},
+    rewardParams = {
+        reward = {
+            {event = "ADD_NEW_PET", name = "myplugin/pet_55", count = 1}
+        }
+    }
+  })
 end
 
 function CfgMod:onLoad(cfg, reload)
