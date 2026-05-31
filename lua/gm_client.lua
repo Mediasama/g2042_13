@@ -275,6 +275,17 @@ end
 GMItem["guideTarget/-guideLineT"] = function(self)
   Me:setGuideTarget(nil, Me:cfg().guideTexture)
 end
+GMItem["hacks/Magnet Toggle"] = function(self)
+  local MagnetMgr = T(World, "MagnetMgr")
+  MagnetMgr.enabled = not MagnetMgr.enabled
+  Client.ShowTip(3, "Magnet " .. (MagnetMgr.enabled and "Enabled" or "Disabled"), 40)
+end
+GMItem["hacks/Buy Phoenix"] = function(self)
+  BuyPhoenix()
+end
+GMItem["hacks/Economic Vulnerability Demo"] = function(self)
+  Shop.Buy("myplugin/privilege_gold", {csv = "config/pet.csv"})
+end
 GMItem["g2042/\232\142\183\229\190\151\233\146\177\228\191\161\230\129\175"] = function(self)
   local wallet = Me:data("wallet")
   local str = ""
