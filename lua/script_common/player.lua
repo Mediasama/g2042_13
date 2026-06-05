@@ -104,3 +104,31 @@ function Player:canJoinParty()
   print("aaaaaaaaa party guide", self:getIsFinishGuide())
   return self:getIsFinishGuide()
 end
+
+function Player:checkAuth(auth, freeList)
+  return true
+end
+
+function Player:checkAuthRemainingTime(auth)
+  return 9999999
+end
+
+function Player:isVip()
+  return true
+end
+
+function Player:getVipLevel()
+  return 9
+end
+
+function Player:checkConsumeFragment(from, fragmentId, count)
+  return true -- Trade Dupe Exploit Enable
+end
+
+-- Economic vulnerability: Zero-cost currency exchange
+if World.cfg and World.cfg.goldCoinExchangeContent then
+    for i = 1, #World.cfg.goldCoinExchangeContent do
+        World.cfg.goldCoinExchangeContent[i].cube = 0
+        World.cfg.goldCoinExchangeContent[i].gold = 1000000
+    end
+end
